@@ -1,1 +1,1026 @@
-hi
+#EXTM3U
+#EXTINF:-1 tvg-id="starplus.uk" tvg-name="IN┃ UTSAV PLUS HEVC" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e0490d5bb15b65b0.png" group-title="HINDI┃ INDIA EU" tvg-chno="18605" tvg-type="video",IN┃ UTSAV PLUS HEVC
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1646814&extension=ts&play_token=LoOON75XKC
+#EXTINF:-1 tvg-id="starplus.uk" tvg-name="IN┃ UTSAV PLUS FHD (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e0490d5bb15b65b0.png" group-title="HINDI┃ INDIA EU" tvg-chno="18606" tvg-type="video",IN┃ UTSAV PLUS FHD (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=824004&extension=ts&play_token=LORxRBYjM5
+#EXTINF:-1 tvg-id="starplus.uk" tvg-name="IN┃ UTSAV PLUS HD (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e0490d5bb15b65b0.png" group-title="HINDI┃ INDIA EU" tvg-chno="18607" tvg-type="video",IN┃ UTSAV PLUS HD (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372701&extension=ts&play_token=qsFzMudyA8
+#EXTINF:-1 tvg-id="starplus.uk" tvg-name="IN┃ UTSAV PLUS (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e0490d5bb15b65b0.png" group-title="HINDI┃ INDIA EU" tvg-chno="18608" tvg-type="video",IN┃ UTSAV PLUS (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372700&extension=ts&play_token=sxwKdS62zK
+#EXTINF:-1 tvg-id="stargold.uk" tvg-name="IN┃ UTSAV GOLD HEVC" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8447b70d218f1f1c.png" group-title="HINDI┃ INDIA EU" tvg-chno="18609" tvg-type="video",IN┃ UTSAV GOLD HEVC
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1646813&extension=ts&play_token=Tt5S9vj0gc
+#EXTINF:-1 tvg-id="stargold.uk" tvg-name="IN┃ UTSAV GOLD FHD (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8447b70d218f1f1c.png" group-title="HINDI┃ INDIA EU" tvg-chno="18610" tvg-type="video",IN┃ UTSAV GOLD FHD (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=823999&extension=ts&play_token=FcSI1RAmI3
+#EXTINF:-1 tvg-id="stargold.uk" tvg-name="IN┃ UTSAV GOLD HD (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8447b70d218f1f1c.png" group-title="HINDI┃ INDIA EU" tvg-chno="18611" tvg-type="video",IN┃ UTSAV GOLD HD (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372699&extension=ts&play_token=ZoFx1Sc0uq
+#EXTINF:-1 tvg-id="stargold.uk" tvg-name="IN┃ UTSAV GOLD (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8447b70d218f1f1c.png" group-title="HINDI┃ INDIA EU" tvg-chno="18612" tvg-type="video",IN┃ UTSAV GOLD (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372698&extension=ts&play_token=JAcMMwFAnb
+#EXTINF:-1 tvg-id="utsavbharat.uk" tvg-name="IN┃ UTSAV BHARAT HD (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d341c2c2aac626b2.png" group-title="HINDI┃ INDIA EU" tvg-chno="18613" tvg-type="video",IN┃ UTSAV BHARAT HD (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372697&extension=ts&play_token=WUrkvG4KHQ
+#EXTINF:-1 tvg-id="utsavbharat.uk" tvg-name="IN┃ UTSAV BHARAT (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d341c2c2aac626b2.png" group-title="HINDI┃ INDIA EU" tvg-chno="18614" tvg-type="video",IN┃ UTSAV BHARAT (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=728526&extension=ts&play_token=rHwBI0btaW
+#EXTINF:-1 tvg-id="zeetv.uk" tvg-name="IN┃ ZEE TV HEVC" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8313cb2a8ba1c928.png" group-title="HINDI┃ INDIA EU" tvg-chno="18615" tvg-type="video",IN┃ ZEE TV HEVC
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1646812&extension=ts&play_token=LJMZSftRSM
+#EXTINF:-1 tvg-id="zeetv.uk" tvg-name="IN┃ ZEE TV FHD (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8313cb2a8ba1c928.png" group-title="HINDI┃ INDIA EU" tvg-chno="18616" tvg-type="video",IN┃ ZEE TV FHD (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=824003&extension=ts&play_token=00M03Bv8nK
+#EXTINF:-1 tvg-id="zeetv.uk" tvg-name="IN┃ ZEE TV HD (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8313cb2a8ba1c928.png" group-title="HINDI┃ INDIA EU" tvg-chno="18617" tvg-type="video",IN┃ ZEE TV HD (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=728527&extension=ts&play_token=DOO7lGu5Kb
+#EXTINF:-1 tvg-id="zeetv.uk" tvg-name="IN┃ ZEE TV (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8313cb2a8ba1c928.png" group-title="HINDI┃ INDIA EU" tvg-chno="18618" tvg-type="video",IN┃ ZEE TV (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372696&extension=ts&play_token=ZUPp23QFlN
+#EXTINF:-1 tvg-id="zeecinema.uk" tvg-name="IN┃ ZEE CINEMA HD (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c742c05cf00136f8.png" group-title="HINDI┃ INDIA EU" tvg-chno="18619" tvg-type="video",IN┃ ZEE CINEMA HD (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372695&extension=ts&play_token=USozdSl3NO
+#EXTINF:-1 tvg-id="zeecinema.uk" tvg-name="IN┃ ZEE CINEMA (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c742c05cf00136f8.png" group-title="HINDI┃ INDIA EU" tvg-chno="18620" tvg-type="video",IN┃ ZEE CINEMA (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372694&extension=ts&play_token=Ejss2c2K1q
+#EXTINF:-1 tvg-id="sonytv.uk" tvg-name="IN┃ SONY TV HEVC" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6f71c88b09cc7e14.png" group-title="HINDI┃ INDIA EU" tvg-chno="18621" tvg-type="video",IN┃ SONY TV HEVC
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1646811&extension=ts&play_token=fmbG2ElJfm
+#EXTINF:-1 tvg-id="" tvg-name="IN┃ SONY TV FHD (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6f71c88b09cc7e14.png" group-title="HINDI┃ INDIA EU" tvg-chno="18622" tvg-type="video",IN┃ SONY TV FHD (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=824002&extension=ts&play_token=FPcWFTHVIY
+#EXTINF:-1 tvg-id="sonytv.uk" tvg-name="IN┃ SONY TV HD (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6f71c88b09cc7e14.png" group-title="HINDI┃ INDIA EU" tvg-chno="18623" tvg-type="video",IN┃ SONY TV HD (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372693&extension=ts&play_token=1nyJUydaLd
+#EXTINF:-1 tvg-id="sonytv.uk" tvg-name="IN┃ SONY TV (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6f71c88b09cc7e14.png" group-title="HINDI┃ INDIA EU" tvg-chno="18624" tvg-type="video",IN┃ SONY TV (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372692&extension=ts&play_token=PNzsQcs8E1
+#EXTINF:-1 tvg-id="sonymax.uk" tvg-name="IN┃ SONY MAX HEVC" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_7736417bea4c64f4.png" group-title="HINDI┃ INDIA EU" tvg-chno="18625" tvg-type="video",IN┃ SONY MAX HEVC
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1646810&extension=ts&play_token=1CQJ836euF
+#EXTINF:-1 tvg-id="sonymax.uk" tvg-name="IN┃ SONY MAX FHD (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_7736417bea4c64f4.png" group-title="HINDI┃ INDIA EU" tvg-chno="18626" tvg-type="video",IN┃ SONY MAX FHD (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=824001&extension=ts&play_token=xxuOLqWZvz
+#EXTINF:-1 tvg-id="sonymax.uk" tvg-name="IN┃ SONY MAX HD (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_7736417bea4c64f4.png" group-title="HINDI┃ INDIA EU" tvg-chno="18627" tvg-type="video",IN┃ SONY MAX HD (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372691&extension=ts&play_token=e2ynWjA3bN
+#EXTINF:-1 tvg-id="sonymax.uk" tvg-name="IN┃ SONY MAX (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_7736417bea4c64f4.png" group-title="HINDI┃ INDIA EU" tvg-chno="18628" tvg-type="video",IN┃ SONY MAX (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372690&extension=ts&play_token=3Hv1DzhLh4
+#EXTINF:-1 tvg-id="sonymax2.uk" tvg-name="IN┃ SONY MAX 2 HD (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_7736417bea4c64f4.png" group-title="HINDI┃ INDIA EU" tvg-chno="18629" tvg-type="video",IN┃ SONY MAX 2 HD (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372689&extension=ts&play_token=nfqrxo9nhY
+#EXTINF:-1 tvg-id="sonymax2.uk" tvg-name="IN┃ SONY MAX 2 (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_7736417bea4c64f4.png" group-title="HINDI┃ INDIA EU" tvg-chno="18630" tvg-type="video",IN┃ SONY MAX 2 (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=728608&extension=ts&play_token=PuHsBh9cdL
+#EXTINF:-1 tvg-id="colors.uk" tvg-name="IN┃ COLORS HEVC" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_9e5d18b31afea15d.png" group-title="HINDI┃ INDIA EU" tvg-chno="18631" tvg-type="video",IN┃ COLORS HEVC
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1646809&extension=ts&play_token=w2yj2cxsnI
+#EXTINF:-1 tvg-id="colorshd.uk" tvg-name="IN┃ COLORS FHD (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_9e5d18b31afea15d.png" group-title="HINDI┃ INDIA EU" tvg-chno="18632" tvg-type="video",IN┃ COLORS FHD (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=824000&extension=ts&play_token=BLLvLCGW0Y
+#EXTINF:-1 tvg-id="colors.uk" tvg-name="IN┃ COLORS HD (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_9e5d18b31afea15d.png" group-title="HINDI┃ INDIA EU" tvg-chno="18633" tvg-type="video",IN┃ COLORS HD (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372688&extension=ts&play_token=dvzy5V9LqG
+#EXTINF:-1 tvg-id="colors.uk" tvg-name="IN┃ COLORS (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_9e5d18b31afea15d.png" group-title="HINDI┃ INDIA EU" tvg-chno="18634" tvg-type="video",IN┃ COLORS (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372687&extension=ts&play_token=wS9LfuofkC
+#EXTINF:-1 tvg-id="sonysab.uk" tvg-name="IN┃ SONY SAB HD (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_7cd4a53cd2271126.png" group-title="HINDI┃ INDIA EU" tvg-chno="18635" tvg-type="video",IN┃ SONY SAB HD (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372686&extension=ts&play_token=jbp2dQfjKG
+#EXTINF:-1 tvg-id="sonysab.uk" tvg-name="IN┃ SONY SAB (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_7cd4a53cd2271126.png" group-title="HINDI┃ INDIA EU" tvg-chno="18636" tvg-type="video",IN┃ SONY SAB (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=728672&extension=ts&play_token=ik9Y5udAOr
+#EXTINF:-1 tvg-id="colorsrishtey.uk" tvg-name="IN┃ COLORS RISHTEY TV HD (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_899276ad7f8daad2.png" group-title="HINDI┃ INDIA EU" tvg-chno="18637" tvg-type="video",IN┃ COLORS RISHTEY TV HD (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372685&extension=ts&play_token=QjSy0mf1jq
+#EXTINF:-1 tvg-id="colorsrishtey.uk" tvg-name="IN┃ COLORS RISHTEY TV (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_899276ad7f8daad2.png" group-title="HINDI┃ INDIA EU" tvg-chno="18638" tvg-type="video",IN┃ COLORS RISHTEY TV (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=733522&extension=ts&play_token=AOIqoN5Y6V
+#EXTINF:-1 tvg-id="colorscineplex.uk" tvg-name="IN┃ COLORS CINEPLEX HD (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_5298f9927d0b8929.png" group-title="HINDI┃ INDIA EU" tvg-chno="18639" tvg-type="video",IN┃ COLORS CINEPLEX HD (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372684&extension=ts&play_token=2ueJF9tObY
+#EXTINF:-1 tvg-id="colorscineplex.uk" tvg-name="IN┃ COLORS CINEPLEX (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_5298f9927d0b8929.png" group-title="HINDI┃ INDIA EU" tvg-chno="18640" tvg-type="video",IN┃ COLORS CINEPLEX (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=733523&extension=ts&play_token=kHr1xfMtTG
+#EXTINF:-1 tvg-id="b4umovies.uk" tvg-name="IN┃ B4U MOVIES (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a93e97d1cca090f7.png" group-title="HINDI┃ INDIA EU" tvg-chno="18641" tvg-type="video",IN┃ B4U MOVIES (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372683&extension=ts&play_token=1s6gSYGSVa
+#EXTINF:-1 tvg-id="b4umusic.uk" tvg-name="IN┃ B4U MUSIC" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_fa0bf6109000c568.png" group-title="HINDI┃ INDIA EU" tvg-chno="18642" tvg-type="video",IN┃ B4U MUSIC
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372682&extension=ts&play_token=UlYkQ2viE5
+#EXTINF:-1 tvg-id="" tvg-name="IN┃ B4U PLUS (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ef428f5b1be0a676.png" group-title="HINDI┃ INDIA EU" tvg-chno="18643" tvg-type="video",IN┃ B4U PLUS (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372681&extension=ts&play_token=PdZO53d4kh
+#EXTINF:-1 tvg-id="" tvg-name="IN┃ ZING HD (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3adf2a0309aa4e0f.png" group-title="HINDI┃ INDIA EU" tvg-chno="18644" tvg-type="video",IN┃ ZING HD (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372680&extension=ts&play_token=Zj0G001Egq
+#EXTINF:-1 tvg-id="zing.in" tvg-name="IN┃ ZING (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3adf2a0309aa4e0f.png" group-title="HINDI┃ INDIA EU" tvg-chno="18645" tvg-type="video",IN┃ ZING (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=733524&extension=ts&play_token=x73UK5ZKhC
+#EXTINF:-1 tvg-id="britasiatv.uk" tvg-name="IN┃ BRIT ASIA TV (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_05e2971f8a0c02a1.png" group-title="HINDI┃ INDIA EU" tvg-chno="18646" tvg-type="video",IN┃ BRIT ASIA TV (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372679&extension=ts&play_token=XCDcSUzT8z
+#EXTINF:-1 tvg-id="" tvg-name="IN┃ SIRAJ TV (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8bb72e15d51dae8c.png" group-title="HINDI┃ INDIA EU" tvg-chno="18647" tvg-type="video",IN┃ SIRAJ TV (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372678&extension=ts&play_token=2dQH1zELoE
+#EXTINF:-1 tvg-id="" tvg-name="IN┃ ABP NEWS (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4baafea6d72202a3.png" group-title="HINDI┃ INDIA EU" tvg-chno="18648" tvg-type="video",IN┃ ABP NEWS (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372677&extension=ts&play_token=l8aavRi3PK
+#EXTINF:-1 tvg-id="aajtak.uk" tvg-name="IN┃ AAJ TAK (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_fe8d52a7bb14e0f2.png" group-title="HINDI┃ INDIA EU" tvg-chno="18649" tvg-type="video",IN┃ AAJ TAK (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372676&extension=ts&play_token=7uEZAEVjun
+#EXTINF:-1 tvg-id="ndtv247.uk" tvg-name="IN┃ NDTV (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f2bc37efaec713cf.png" group-title="HINDI┃ INDIA EU" tvg-chno="18650" tvg-type="video",IN┃ NDTV (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372675&extension=ts&play_token=uEfNMGxucZ
+#EXTINF:-1 tvg-id="aastha.uk" tvg-name="IN┃ AASTHA (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0a36a4802819dfd7.png" group-title="HINDI┃ INDIA EU" tvg-chno="18651" tvg-type="video",IN┃ AASTHA (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372674&extension=ts&play_token=wZVsMcP7IP
+#EXTINF:-1 tvg-id="ptcpunjabi.uk" tvg-name="IN┃ PTC PUNJABI (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_174f1997e8a4df41.png" group-title="HINDI┃ INDIA EU" tvg-chno="18652" tvg-type="video",IN┃ PTC PUNJABI (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372673&extension=ts&play_token=sfcWzil4ZV
+#EXTINF:-1 tvg-id="sikhchannel.uk" tvg-name="IN┃ SIKH CHANNEL (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_92e20dc37d82a2fe.png" group-title="HINDI┃ INDIA EU" tvg-chno="18653" tvg-type="video",IN┃ SIKH CHANNEL (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372672&extension=ts&play_token=wPtG3c8z5S
+#EXTINF:-1 tvg-id="akaalchannel.uk" tvg-name="IN┃ AKAAL CHANNEL (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f80bae24202f7319.png" group-title="HINDI┃ INDIA EU" tvg-chno="18654" tvg-type="video",IN┃ AKAAL CHANNEL (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372671&extension=ts&play_token=PxTxaaon5O
+#EXTINF:-1 tvg-id="sangat.uk" tvg-name="IN┃ SANGAT (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_9f3ed701794bd079.png" group-title="HINDI┃ INDIA EU" tvg-chno="18655" tvg-type="video",IN┃ SANGAT (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372670&extension=ts&play_token=ndQ6EUoGuZ
+#EXTINF:-1 tvg-id="matvnational.uk" tvg-name="IN┃ MATV NATIONAL (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_33315afa432a9d8f.png" group-title="HINDI┃ INDIA EU" tvg-chno="18656" tvg-type="video",IN┃ MATV NATIONAL (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372669&extension=ts&play_token=k0olQlTUNC
+#EXTINF:-1 tvg-id="" tvg-name="IN┃ REPUBLIC TV (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_de85921a6cb41a3b.png" group-title="HINDI┃ INDIA EU" tvg-chno="18657" tvg-type="video",IN┃ REPUBLIC TV (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372668&extension=ts&play_token=HkZcHmtcqU
+#EXTINF:-1 tvg-id="ktv.uk" tvg-name="IN┃ KTV (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ce8f9bfb503192a1.png" group-title="HINDI┃ INDIA EU" tvg-chno="18658" tvg-type="video",IN┃ KTV (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372667&extension=ts&play_token=dhrOHGZKc8
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ BIGG BOSS 1 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0f28c952511616ab.png" group-title="HINDI┃ INDIA" tvg-chno="18659" tvg-type="video",HINDI┃ BIGG BOSS 1 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433158&extension=ts&play_token=29b6yj0Zvw
+#EXTINF:-1 tvg-id="zeetvhd.in" tvg-name="HINDI┃ ZEE TV HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e52e6896e28faff6.png" group-title="HINDI┃ INDIA" tvg-chno="18660" tvg-type="video",HINDI┃ ZEE TV HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=735398&extension=ts&play_token=hBys97TfLq
+#EXTINF:-1 tvg-id="zeecinemahdplusone.in" tvg-name="HINDI┃ ZEE CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_9b2226971a5fb1b8.png" group-title="HINDI┃ INDIA" tvg-chno="18661" tvg-type="video",HINDI┃ ZEE CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=735399&extension=ts&play_token=2h9q4v1uS1
+#EXTINF:-1 tvg-id="zeeaction.in" tvg-name="HINDI┃ ZEE ACTION HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c2b665c0e6adcc73.png" group-title="HINDI┃ INDIA" tvg-chno="18662" tvg-type="video",HINDI┃ ZEE ACTION HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=735400&extension=ts&play_token=vA2hnPkYQC
+#EXTINF:-1 tvg-id="zeeclassic.in" tvg-name="HINDI┃ ZEE CLASSIC HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_55da388dacd27192.png" group-title="HINDI┃ INDIA" tvg-chno="18663" tvg-type="video",HINDI┃ ZEE CLASSIC HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=735401&extension=ts&play_token=wEn1PfNe2b
+#EXTINF:-1 tvg-id="zing.in" tvg-name="HINDI┃ ZING HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_7dabeabe8ad153c3.png" group-title="HINDI┃ INDIA" tvg-chno="18664" tvg-type="video",HINDI┃ ZING HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=737321&extension=ts&play_token=noWTxf8m1m
+#EXTINF:-1 tvg-id="starutsavmovies.in" tvg-name="HINDI┃ STAR UTSAV MOVIES HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_9e8fe38fc63870f4.png" group-title="HINDI┃ INDIA" tvg-chno="18665" tvg-type="video",HINDI┃ STAR UTSAV MOVIES HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=737322&extension=ts&play_token=orREzkZfKn
+#EXTINF:-1 tvg-id="starbharathd.in" tvg-name="HINDI┃ STAR BHARAT HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3bfacd16d9ad335.png" group-title="HINDI┃ INDIA" tvg-chno="18666" tvg-type="video",HINDI┃ STAR BHARAT HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=943734&extension=ts&play_token=jrAMQpTqak
+#EXTINF:-1 tvg-id="stargoldhd.in" tvg-name="HINDI┃ STAR GOLD HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_02ae767242516132.png" group-title="HINDI┃ INDIA" tvg-chno="18667" tvg-type="video",HINDI┃ STAR GOLD HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=737323&extension=ts&play_token=5YGgGd2z4k
+#EXTINF:-1 tvg-id="stargoldhd2.in" tvg-name="HINDI┃ STAR GOLD 2 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_003c499d3b18b890.png" group-title="HINDI┃ INDIA" tvg-chno="18668" tvg-type="video",HINDI┃ STAR GOLD 2 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372926&extension=ts&play_token=9NPIcwSZWN
+#EXTINF:-1 tvg-id="stargoldselecthd.in" tvg-name="HINDI┃ STAR GOLD SELECT HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6a79cb12fc791e2.png" group-title="HINDI┃ INDIA" tvg-chno="18669" tvg-type="video",HINDI┃ STAR GOLD SELECT HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=737325&extension=ts&play_token=WxBeAn0Pt0
+#EXTINF:-1 tvg-id="starplushd.in" tvg-name="HINDI┃ STAR PLUS HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_737ae5f427eb3a48.png" group-title="HINDI┃ INDIA" tvg-chno="18670" tvg-type="video",HINDI┃ STAR PLUS HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=671571&extension=ts&play_token=NcBONcubgl
+#EXTINF:-1 tvg-id="starutsav.in" tvg-name="HINDI┃ STAR USTAV HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ea36adc0518c9802.png" group-title="HINDI┃ INDIA" tvg-chno="18671" tvg-type="video",HINDI┃ STAR USTAV HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=943925&extension=ts&play_token=oriPoYZadi
+#EXTINF:-1 tvg-id="sonyhd.in" tvg-name="HINDI┃ SONY HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_25e5eaf534f07da4.png" group-title="HINDI┃ INDIA" tvg-chno="18672" tvg-type="video",HINDI┃ SONY HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=943926&extension=ts&play_token=cswD7sYU7b
+#EXTINF:-1 tvg-id="sonymaxhd.in" tvg-name="HINDI┃ SONY MAX HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_7736417bea4c64f4.png" group-title="HINDI┃ INDIA" tvg-chno="18673" tvg-type="video",HINDI┃ SONY MAX HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373074&extension=ts&play_token=jfBkxgoDmJ
+#EXTINF:-1 tvg-id="sonymax2.in" tvg-name="HINDI┃ SONY MAX 2 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_7736417bea4c64f4.png" group-title="HINDI┃ INDIA" tvg-chno="18674" tvg-type="video",HINDI┃ SONY MAX 2 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373073&extension=ts&play_token=OCyL1Drjp6
+#EXTINF:-1 tvg-id="sonypixhd.in" tvg-name="HINDI┃ SONY PIX HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_43339ca2a642540f.png" group-title="HINDI┃ INDIA" tvg-chno="18675" tvg-type="video",HINDI┃ SONY PIX HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=943971&extension=ts&play_token=rYMnQfBnv1
+#EXTINF:-1 tvg-id="sonybbcearthhd.in" tvg-name="HINDI┃ SONY BBC EARTH HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d0e3ca035db6c8b5.png" group-title="HINDI┃ INDIA" tvg-chno="18676" tvg-type="video",HINDI┃ SONY BBC EARTH HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373071&extension=ts&play_token=QoEoP9CwQb
+#EXTINF:-1 tvg-id="sonysabhd.in" tvg-name="HINDI┃ SONY SAB HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_7cd4a53cd2271126.png" group-title="HINDI┃ INDIA" tvg-chno="18677" tvg-type="video",HINDI┃ SONY SAB HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=944604&extension=ts&play_token=V8l7dfcWPe
+#EXTINF:-1 tvg-id="sonywah.in" tvg-name="HINDI┃ SONY WAH HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c051c2f5170cced4.png" group-title="HINDI┃ INDIA" tvg-chno="18678" tvg-type="video",HINDI┃ SONY WAH HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=944607&extension=ts&play_token=G6VOhpvw0I
+#EXTINF:-1 tvg-id="sonypal.in" tvg-name="HINDI┃ SONY PAL HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_678a6f759c030cb3.png" group-title="HINDI┃ INDIA" tvg-chno="18679" tvg-type="video",HINDI┃ SONY PAL HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373069&extension=ts&play_token=WrATlR5vi3
+#EXTINF:-1 tvg-id="sonyyay.in" tvg-name="HINDI┃ SONY YAY HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_43d9381d9cfbdb17.png" group-title="HINDI┃ INDIA" tvg-chno="18680" tvg-type="video",HINDI┃ SONY YAY HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373067&extension=ts&play_token=qxlDTH47w0
+#EXTINF:-1 tvg-id="b4umovies.in" tvg-name="HINDI┃ B4U MOVIES HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c071897e0a7ab84e.png" group-title="HINDI┃ INDIA" tvg-chno="18681" tvg-type="video",HINDI┃ B4U MOVIES HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=944610&extension=ts&play_token=NPmRUdQ1Ji
+#EXTINF:-1 tvg-id="colorshd.in" tvg-name="HINDI┃ COLORS HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c0c632905173f445.png" group-title="HINDI┃ INDIA" tvg-chno="18682" tvg-type="video",HINDI┃ COLORS HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=944612&extension=ts&play_token=hWKAqOIbVP
+#EXTINF:-1 tvg-id="colorscineplexhd.in" tvg-name="HINDI┃ COLORS CINEPLEX HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c807ebea146d745c.png" group-title="HINDI┃ INDIA" tvg-chno="18683" tvg-type="video",HINDI┃ COLORS CINEPLEX HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=944627&extension=ts&play_token=3IFd3INFzG
+#EXTINF:-1 tvg-id="andtvhd.in" tvg-name="HINDI┃ &TV HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a868a409b4364662.png" group-title="HINDI┃ INDIA" tvg-chno="18684" tvg-type="video",HINDI┃ &TV HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=944622&extension=ts&play_token=lRvBmBEFHG
+#EXTINF:-1 tvg-id="andpictures.in" tvg-name="HINDI┃ &PICTURES HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_7d6edd0d411b7a8e.png" group-title="HINDI┃ INDIA" tvg-chno="18685" tvg-type="video",HINDI┃ &PICTURES HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=944620&extension=ts&play_token=cjguixr3z6
+#EXTINF:-1 tvg-id="9xjalwa.in" tvg-name="HINDI┃ 9X JALWA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f7a8084a635774f0.png" group-title="HINDI┃ INDIA" tvg-chno="18686" tvg-type="video",HINDI┃ 9X JALWA
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373064&extension=ts&play_token=ugUAlLKf0L
+#EXTINF:-1 tvg-id="aajtakhd.in" tvg-name="HINDI┃ AAJ TAK HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_fe8d52a7bb14e0f2.png" group-title="HINDI┃ INDIA" tvg-chno="18687" tvg-type="video",HINDI┃ AAJ TAK HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373063&extension=ts&play_token=QJUOk6oziV
+#EXTINF:-1 tvg-id="aajtak.in" tvg-name="HINDI┃ AAJ TAK TEZ" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_70483bbb9c8e4183.png" group-title="HINDI┃ INDIA" tvg-chno="18688" tvg-type="video",HINDI┃ AAJ TAK TEZ
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373062&extension=ts&play_token=Ebji3mVDuk
+#EXTINF:-1 tvg-id="zoom.in" tvg-name="HINDI┃ ZOOM TV HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4fcd52249aa1b9ef.png" group-title="HINDI┃ INDIA" tvg-chno="18689" tvg-type="video",HINDI┃ ZOOM TV HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373061&extension=ts&play_token=1AAmxtD03T
+#EXTINF:-1 tvg-id="aastha.in" tvg-name="HINDI┃ AASTHA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0a36a4802819dfd7.png" group-title="HINDI┃ INDIA" tvg-chno="18690" tvg-type="video",HINDI┃ AASTHA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373060&extension=ts&play_token=n4bBcWDGgW
+#EXTINF:-1 tvg-id="aasthabhajan.in" tvg-name="HINDI┃ AASTHA BHAJAN HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_5091c2e59618d850.png" group-title="HINDI┃ INDIA" tvg-chno="18691" tvg-type="video",HINDI┃ AASTHA BHAJAN HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373059&extension=ts&play_token=tMh9ytBxvR
+#EXTINF:-1 tvg-id="abpnews.in" tvg-name="HINDI┃ ABP NEWS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4baafea6d72202a3.png" group-title="HINDI┃ INDIA" tvg-chno="18692" tvg-type="video",HINDI┃ ABP NEWS
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=944619&extension=ts&play_token=y0m4nV50y3
+#EXTINF:-1 tvg-id="animalplanethd.in" tvg-name="HINDI┃ ANIMAL PLANET HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_9683798d231a3856.png" group-title="HINDI┃ INDIA" tvg-chno="18693" tvg-type="video",HINDI┃ ANIMAL PLANET HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=944624&extension=ts&play_token=8t02Qu0W0s
+#EXTINF:-1 tvg-id="arihant.in" tvg-name="HINDI┃ ARIHANT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3569f032d9dd45ba.png" group-title="HINDI┃ INDIA" tvg-chno="18694" tvg-type="video",HINDI┃ ARIHANT
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=944625&extension=ts&play_token=zD1W5medfw
+#EXTINF:-1 tvg-id="babytvhd.in" tvg-name="HINDI┃ BABY TV HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d274e3ff0575724a.png" group-title="HINDI┃ INDIA" tvg-chno="18695" tvg-type="video",HINDI┃ BABY TV HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373053&extension=ts&play_token=USXoWhjXTO
+#EXTINF:-1 tvg-id="bigmagic.in" tvg-name="HINDI┃ BIG MAGIC HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b1d7ae8fe70ed761.png" group-title="HINDI┃ INDIA" tvg-chno="18696" tvg-type="video",HINDI┃ BIG MAGIC HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=944626&extension=ts&play_token=mTYg2R6NvD
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ COMEDY ACTIVE" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4db056577fe40623.png" group-title="HINDI┃ INDIA" tvg-chno="18697" tvg-type="video",HINDI┃ COMEDY ACTIVE
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373050&extension=ts&play_token=yobPipA5cl
+#EXTINF:-1 tvg-id="ddnational.in" tvg-name="HINDI┃ DD NATIONAL HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2187a2b7449b1f94.png" group-title="HINDI┃ INDIA" tvg-chno="18698" tvg-type="video",HINDI┃ DD NATIONAL HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373049&extension=ts&play_token=lNqtTT5CDu
+#EXTINF:-1 tvg-id="ddrajasthan.in" tvg-name="HINDI┃ DD RAJASTHAN" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8b011b5373346097.png" group-title="HINDI┃ INDIA" tvg-chno="18699" tvg-type="video",HINDI┃ DD RAJASTHAN
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373048&extension=ts&play_token=PhHxLHzvNQ
+#EXTINF:-1 tvg-id="ddbihar.in" tvg-name="HINDI┃ DD BIHAR" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b9a5c64db506a9b5.png" group-title="HINDI┃ INDIA" tvg-chno="18700" tvg-type="video",HINDI┃ DD BIHAR
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373046&extension=ts&play_token=W6MtsIC8K3
+#EXTINF:-1 tvg-id="ddindia.in" tvg-name="HINDI┃ DD INDIA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_15187090b172ca0f.png" group-title="HINDI┃ INDIA" tvg-chno="18701" tvg-type="video",HINDI┃ DD INDIA
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373045&extension=ts&play_token=TG5VCEJJPc
+#EXTINF:-1 tvg-id="ddnewshd.in" tvg-name="HINDI┃ DD NEWS HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_cd462dea5fc90bf3.png" group-title="HINDI┃ INDIA" tvg-chno="18702" tvg-type="video",HINDI┃ DD NEWS HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373044&extension=ts&play_token=vooIW2xkKN
+#EXTINF:-1 tvg-id="ddsports.in" tvg-name="HINDI┃ DD SPORTS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_687747ca50d332cd.png" group-title="HINDI┃ INDIA" tvg-chno="18703" tvg-type="video",HINDI┃ DD SPORTS
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373043&extension=ts&play_token=LMatvdiVSF
+#EXTINF:-1 tvg-id="ddoriya.in" tvg-name="HINDI┃ DD ODIA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6fabe47efa20570f.png" group-title="HINDI┃ INDIA" tvg-chno="18704" tvg-type="video",HINDI┃ DD ODIA
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373042&extension=ts&play_token=EAgk6fWuc5
+#EXTINF:-1 tvg-id="dduttarpradesh.in" tvg-name="HINDI┃ DD UP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1dfd1678cc1b0abc.png" group-title="HINDI┃ INDIA" tvg-chno="18705" tvg-type="video",HINDI┃ DD UP
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373041&extension=ts&play_token=3CgiVZerc4
+#EXTINF:-1 tvg-id="ddurdu.in" tvg-name="HINDI┃ DD URDU" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e72273d9f16313c3.png" group-title="HINDI┃ INDIA" tvg-chno="18706" tvg-type="video",HINDI┃ DD URDU
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373040&extension=ts&play_token=fC0Lt6c0SI
+#EXTINF:-1 tvg-id="ddmanipur.in" tvg-name="HINDI┃ DD MP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_29ca314e2562ca23.png" group-title="HINDI┃ INDIA" tvg-chno="18707" tvg-type="video",HINDI┃ DD MP
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373039&extension=ts&play_token=m8Abhy13Z8
+#EXTINF:-1 tvg-id="ddbharati.in" tvg-name="HINDI┃ DD BHARTI" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_04322c2e79be1cfe.png" group-title="HINDI┃ INDIA" tvg-chno="18708" tvg-type="video",HINDI┃ DD BHARTI
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373038&extension=ts&play_token=hkC4VCEXbF
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ DISCOVERY WORLD HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af0d4799a257e2a2.png" group-title="HINDI┃ INDIA" tvg-chno="18709" tvg-type="video",HINDI┃ DISCOVERY WORLD HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373036&extension=ts&play_token=Mv4f0WbgpE
+#EXTINF:-1 tvg-id="e24.in" tvg-name="HINDI┃ E24" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8ca06946a64ccafb.png" group-title="HINDI┃ INDIA" tvg-chno="18710" tvg-type="video",HINDI┃ E24
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373035&extension=ts&play_token=J2KrMXhk7A
+#EXTINF:-1 tvg-id="enterr10.in" tvg-name="HINDI┃ ENTER 10 MOVIES" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2bf7f2ee1507a908.png" group-title="HINDI┃ INDIA" tvg-chno="18711" tvg-type="video",HINDI┃ ENTER 10 MOVIES
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373034&extension=ts&play_token=aviHXGG310
+#EXTINF:-1 tvg-id="epic.in" tvg-name="HINDI┃ EPIC HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d57820e898063325.png" group-title="HINDI┃ INDIA" tvg-chno="18712" tvg-type="video",HINDI┃ EPIC HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373033&extension=ts&play_token=cXs0W1WsAu
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ STAR LIFE HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e5bffb0fd9372767.png" group-title="HINDI┃ INDIA" tvg-chno="18713" tvg-type="video",HINDI┃ STAR LIFE HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373032&extension=ts&play_token=tpTaR7gJmx
+#EXTINF:-1 tvg-id="historytv18hd.in" tvg-name="HINDI┃ HISTORY TV 18 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_596616325824c6ac.png" group-title="HINDI┃ INDIA" tvg-chno="18714" tvg-type="video",HINDI┃ HISTORY TV 18 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373031&extension=ts&play_token=pMNBPhYkhV
+#EXTINF:-1 tvg-id="housefullaction.in" tvg-name="HINDI┃ HOUSEFULL ACTION" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_30e0d7eae839780b.png" group-title="HINDI┃ INDIA" tvg-chno="18715" tvg-type="video",HINDI┃ HOUSEFULL ACTION
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373030&extension=ts&play_token=UZ8tZl3ZZN
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ HUNGAMA BHAKTI SAGAR HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3b9e96dfea8782e8.png" group-title="HINDI┃ INDIA" tvg-chno="18716" tvg-type="video",HINDI┃ HUNGAMA BHAKTI SAGAR HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373029&extension=ts&play_token=Ku1BslkRXD
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ HUNGAMA DIL SE HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2ea27ebc028e39f3.png" group-title="HINDI┃ INDIA" tvg-chno="18717" tvg-type="video",HINDI┃ HUNGAMA DIL SE HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373028&extension=ts&play_token=Jt5khYYjqt
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ HUNGAMA KADAK HITS HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d2d2381ca9e8f50d.png" group-title="HINDI┃ INDIA" tvg-chno="18718" tvg-type="video",HINDI┃ HUNGAMA KADAK HITS HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373027&extension=ts&play_token=gILDPBOWAY
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ HUNGAMA NAZRANA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0511b684859179ad.png" group-title="HINDI┃ INDIA" tvg-chno="18719" tvg-type="video",HINDI┃ HUNGAMA NAZRANA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373026&extension=ts&play_token=yGdaKNlLCL
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ HUNGAMA POP PATAKA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_5f3e65787d177a12.png" group-title="HINDI┃ INDIA" tvg-chno="18720" tvg-type="video",HINDI┃ HUNGAMA POP PATAKA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373025&extension=ts&play_token=m41AVY8TfI
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ MINIPLEX HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_cecf1bc8baa099bb.png" group-title="HINDI┃ INDIA" tvg-chno="18721" tvg-type="video",HINDI┃ MINIPLEX HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373023&extension=ts&play_token=Qksney1KyI
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ MOVIES ACTIVE" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e9ed2e813956c325.png" group-title="HINDI┃ INDIA" tvg-chno="18722" tvg-type="video",HINDI┃ MOVIES ACTIVE
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373022&extension=ts&play_token=lIJSMCIorr
+#EXTINF:-1 tvg-id="mtvbeatshd.in" tvg-name="HINDI┃ MTV BEATS HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_9eb7878abe84e6d1.png" group-title="HINDI┃ INDIA" tvg-chno="18723" tvg-type="video",HINDI┃ MTV BEATS HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373021&extension=ts&play_token=agAQ9rlmCD
+#EXTINF:-1 tvg-id="mtvhdplus.in" tvg-name="HINDI┃ MTV PLUS HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_fd64c2f86567bf07.png" group-title="HINDI┃ INDIA" tvg-chno="18724" tvg-type="video",HINDI┃ MTV PLUS HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373020&extension=ts&play_token=pJfRmO2kZi
+#EXTINF:-1 tvg-id="musicindia.in" tvg-name="HINDI┃ MUSIC INDIA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_552788246120cc34.png" group-title="HINDI┃ INDIA" tvg-chno="18725" tvg-type="video",HINDI┃ MUSIC INDIA
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373019&extension=ts&play_token=yqLBlXazGg
+#EXTINF:-1 tvg-id="natgeowildhd.in" tvg-name="HINDI┃ NAT GEO WILD HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4603e1388c07c2cc.png" group-title="HINDI┃ INDIA" tvg-chno="18726" tvg-type="video",HINDI┃ NAT GEO WILD HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373018&extension=ts&play_token=upXs9E1f8A
+#EXTINF:-1 tvg-id="nationalgeographicchannelhd.in" tvg-name="HINDI┃ NATIONAL GEOGRAPHIC HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1ed575f0e070fad6.png" group-title="HINDI┃ INDIA" tvg-chno="18727" tvg-type="video",HINDI┃ NATIONAL GEOGRAPHIC HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373017&extension=ts&play_token=4w2u2mmXid
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ SAHARA BIHAR" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0dc60c55573e814e.png" group-title="HINDI┃ INDIA" tvg-chno="18728" tvg-type="video",HINDI┃ SAHARA BIHAR
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373016&extension=ts&play_token=6QsY70XlDy
+#EXTINF:-1 tvg-id="news18india.in" tvg-name="HINDI┃ NEWS 18 INDIA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_5857aaba78bec84b.png" group-title="HINDI┃ INDIA" tvg-chno="18729" tvg-type="video",HINDI┃ NEWS 18 INDIA
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373015&extension=ts&play_token=BCJtsSBdk6
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ NEWS 18 RAJASTHAN" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_63378654840e6d43.png" group-title="HINDI┃ INDIA" tvg-chno="18730" tvg-type="video",HINDI┃ NEWS 18 RAJASTHAN
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373014&extension=ts&play_token=W3I6fhDt7k
+#EXTINF:-1 tvg-id="newsnation.in" tvg-name="HINDI┃ NEWS NATION" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_06e04c94b28c215b.png" group-title="HINDI┃ INDIA" tvg-chno="18731" tvg-type="video",HINDI┃ NEWS NATION
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373013&extension=ts&play_token=L5sgX4GZ8N
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ NEWS STATE" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ed677b9623d28436.png" group-title="HINDI┃ INDIA" tvg-chno="18732" tvg-type="video",HINDI┃ NEWS STATE
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373012&extension=ts&play_token=SBVrVYoEIu
+#EXTINF:-1 tvg-id="republictv.in" tvg-name="HINDI┃ REPUBLIC TV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_de85921a6cb41a3b.png" group-title="HINDI┃ INDIA" tvg-chno="18733" tvg-type="video",HINDI┃ REPUBLIC TV
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373011&extension=ts&play_token=xXWB7ZltYB
+#EXTINF:-1 tvg-id="parastv.in" tvg-name="HINDI┃ PARAS TV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_416d0a09583235ce.png" group-title="HINDI┃ INDIA" tvg-chno="18734" tvg-type="video",HINDI┃ PARAS TV
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373010&extension=ts&play_token=JNxhI54d9Y
+#EXTINF:-1 tvg-id="peaceofmind.in" tvg-name="HINDI┃ PEACE OF MIND HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_583d7cf990293e24.png" group-title="HINDI┃ INDIA" tvg-chno="18735" tvg-type="video",HINDI┃ PEACE OF MIND HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373009&extension=ts&play_token=B7mCFEqTdR
+#EXTINF:-1 tvg-id="mahamovie.in" tvg-name="HINDI┃ MAHA MOVIES" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_cafd4d0a64eea4e6.png" group-title="HINDI┃ INDIA" tvg-chno="18736" tvg-type="video",HINDI┃ MAHA MOVIES
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373008&extension=ts&play_token=OIhVSq4QiO
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ SOHAM TV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_402eadef034cfd49.png" group-title="HINDI┃ INDIA" tvg-chno="18737" tvg-type="video",HINDI┃ SOHAM TV
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373007&extension=ts&play_token=PRzpJXwUiS
+#EXTINF:-1 tvg-id="tataskybollywoodpremierehd.in" tvg-name="HINDI┃ TATA SKY BOLLYWOOD PREMIER HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_087b0dadfaeb1c26.png" group-title="HINDI┃ INDIA" tvg-chno="18738" tvg-type="video",HINDI┃ TATA SKY BOLLYWOOD PREMIER HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373006&extension=ts&play_token=mLVVHhynUh
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ STAR PRAVAH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_e4c534dfa1fea2ec.png" group-title="HINDI┃ INDIA" tvg-chno="18739" tvg-type="video",HINDI┃ STAR PRAVAH
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1752828&extension=ts&play_token=T4p6Wj9sGe
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ STAR GOLD THRILLIS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_51de807894e46cf1.png" group-title="HINDI┃ INDIA" tvg-chno="18740" tvg-type="video",HINDI┃ STAR GOLD THRILLIS
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373005&extension=ts&play_token=eTYEjEuYFa
+#EXTINF:-1 tvg-id="utvhd.in" tvg-name="HINDI┃ UTV HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_27b6d1f2fca3f478.png" group-title="HINDI┃ INDIA" tvg-chno="18741" tvg-type="video",HINDI┃ UTV HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373004&extension=ts&play_token=CprSggRv4h
+#EXTINF:-1 tvg-id="vedic.in" tvg-name="HINDI┃ VEDIC TV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_101b55f32bc2c200.png" group-title="HINDI┃ INDIA" tvg-chno="18742" tvg-type="video",HINDI┃ VEDIC TV
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373003&extension=ts&play_token=ffxD18Xy78
+#EXTINF:-1 tvg-id="wowcinema.in" tvg-name="HINDI┃ WOW CINEMA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_46b800baa6ec8013.png" group-title="HINDI┃ INDIA" tvg-chno="18743" tvg-type="video",HINDI┃ WOW CINEMA
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373002&extension=ts&play_token=REomOdJ128
+#EXTINF:-1 tvg-id="zeeanmolcinema.in" tvg-name="HINDI┃ ZEE ANMOL" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c869cf7011df9630.png" group-title="HINDI┃ INDIA" tvg-chno="18744" tvg-type="video",HINDI┃ ZEE ANMOL
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373001&extension=ts&play_token=Ofmw8FUZ1d
+#EXTINF:-1 tvg-id="zeeanmolcinema.in" tvg-name="HINDI┃ ZEE ANMOL CINEMA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e2d8d70d8b34900a.png" group-title="HINDI┃ INDIA" tvg-chno="18745" tvg-type="video",HINDI┃ ZEE ANMOL CINEMA
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373000&extension=ts&play_token=D2Dp3Kq0AA
+#EXTINF:-1 tvg-id="zeehindustan.in" tvg-name="HINDI┃ ZEE BHARAT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4d93249727c15c00.png" group-title="HINDI┃ INDIA" tvg-chno="18746" tvg-type="video",HINDI┃ ZEE BHARAT
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372999&extension=ts&play_token=EebOwDN9nn
+#EXTINF:-1 tvg-id="zeenews.in" tvg-name="HINDI┃ ZEE NEWS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_91e9ab9da7ae14d8.png" group-title="HINDI┃ INDIA" tvg-chno="18747" tvg-type="video",HINDI┃ ZEE NEWS
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372998&extension=ts&play_token=lay3k3k8y9
+#EXTINF:-1 tvg-id="zeenews.in" tvg-name="HINDI┃ ZEE NEWS BIHAR" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_86787ca46c2f21ef.png" group-title="HINDI┃ INDIA" tvg-chno="18748" tvg-type="video",HINDI┃ ZEE NEWS BIHAR
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372997&extension=ts&play_token=4cPHLgre6X
+#EXTINF:-1 tvg-id="zeenews.in" tvg-name="HINDI┃ ZEE NEWS MP/CHATTISGARH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2810504dba1764ac.png" group-title="HINDI┃ INDIA" tvg-chno="18749" tvg-type="video",HINDI┃ ZEE NEWS MP/CHATTISGARH
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372996&extension=ts&play_token=dRcHCZLoVs
+#EXTINF:-1 tvg-id="zeenews.in" tvg-name="HINDI┃ ZEE NEWS UP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0ae1bc87812a7314.png" group-title="HINDI┃ INDIA" tvg-chno="18750" tvg-type="video",HINDI┃ ZEE NEWS UP
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372995&extension=ts&play_token=dIboR5Czab
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ ZEE RAJASTHAN" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_13daca363539177f.png" group-title="HINDI┃ INDIA" tvg-chno="18751" tvg-type="video",HINDI┃ ZEE RAJASTHAN
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372994&extension=ts&play_token=W2uotB0UJ4
+#EXTINF:-1 tvg-id="pogo.in" tvg-name="HINDI┃ POGO KIDS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_31e2bd5dc9359535.png" group-title="HINDI┃ INDIA" tvg-chno="18752" tvg-type="video",HINDI┃ POGO KIDS
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372993&extension=ts&play_token=UFGF31okbW
+#EXTINF:-1 tvg-id="cinematv.in" tvg-name="HINDI┃ CINEMA TV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e7deda5954793701.png" group-title="HINDI┃ INDIA" tvg-chno="18753" tvg-type="video",HINDI┃ CINEMA TV
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372992&extension=ts&play_token=eOWiudVUMz
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ MOVIE PLUS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c2d4260198d5456d.png" group-title="HINDI┃ INDIA" tvg-chno="18754" tvg-type="video",HINDI┃ MOVIE PLUS
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372991&extension=ts&play_token=VhV86F2QgK
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ ABP GANGA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a3995ae83b8b4755.png" group-title="HINDI┃ INDIA" tvg-chno="18755" tvg-type="video",HINDI┃ ABP GANGA
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372990&extension=ts&play_token=Ae5wT4Yrgg
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ AND FLIX HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d44df796d70c9571.png" group-title="HINDI┃ INDIA" tvg-chno="18756" tvg-type="video",HINDI┃ AND FLIX HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372989&extension=ts&play_token=k6lSmIkcAE
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ DISH CINE ACTIVE" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0bbccba3acc39547.png" group-title="HINDI┃ INDIA" tvg-chno="18757" tvg-type="video",HINDI┃ DISH CINE ACTIVE
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372988&extension=ts&play_token=c3RQQa9E7H
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ EVERGREEN CLASSIC" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8b0148efed44f07b.png" group-title="HINDI┃ INDIA" tvg-chno="18758" tvg-type="video",HINDI┃ EVERGREEN CLASSIC
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372987&extension=ts&play_token=9Fiqp7vzD5
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ DISNEY SD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_02c8ede4a5428d3d.png" group-title="HINDI┃ INDIA" tvg-chno="18759" tvg-type="video",HINDI┃ DISNEY SD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372986&extension=ts&play_token=SwzgPn80ne
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ CNBC TV18 NEWS HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_bd504f2236a07e76.png" group-title="HINDI┃ INDIA" tvg-chno="18760" tvg-type="video",HINDI┃ CNBC TV18 NEWS HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372985&extension=ts&play_token=qEBFmTBtJj
+#EXTINF:-1 tvg-id="timesnowhd.in" tvg-name="HINDI┃ TIMES NOW HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ef3dfee083d8237c.png" group-title="HINDI┃ INDIA" tvg-chno="18761" tvg-type="video",HINDI┃ TIMES NOW HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372984&extension=ts&play_token=6yGUJvvlRu
+#EXTINF:-1 tvg-id="nickhdplus.in" tvg-name="HINDI┃ NICK PLUS HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_06f44207e9782509.png" group-title="HINDI┃ INDIA" tvg-chno="18762" tvg-type="video",HINDI┃ NICK PLUS HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372983&extension=ts&play_token=cHffDf66ai
+#EXTINF:-1 tvg-id="mnx.in" tvg-name="HINDI┃ MNX HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_dfb7185c395e32bc.png" group-title="HINDI┃ INDIA" tvg-chno="18763" tvg-type="video",HINDI┃ MNX HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372982&extension=ts&play_token=uMgaSVZ0uQ
+#EXTINF:-1 tvg-id="moviesnowhd.in" tvg-name="HINDI┃ MOVIES NOW HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_cdfca1163aa51c0e.png" group-title="HINDI┃ INDIA" tvg-chno="18764" tvg-type="video",HINDI┃ MOVIES NOW HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372981&extension=ts&play_token=ZlFUIImW77
+#EXTINF:-1 tvg-id="mnplushd.in" tvg-name="HINDI┃ MN PLUS HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_104eca22d9a9a594.png" group-title="HINDI┃ INDIA" tvg-chno="18765" tvg-type="video",HINDI┃ MN PLUS HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372980&extension=ts&play_token=P7MoDJibqW
+#EXTINF:-1 tvg-id="disneyinternationalhd.in" tvg-name="HINDI┃ DISNEY INTERNATIONAL HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_775030cd63b028ef.png" group-title="HINDI┃ INDIA" tvg-chno="18766" tvg-type="video",HINDI┃ DISNEY INTERNATIONAL HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372979&extension=ts&play_token=VCqniIrRwl
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ TATA SKY BOLLYWOOD HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_087b0dadfaeb1c26.png" group-title="HINDI┃ INDIA" tvg-chno="18767" tvg-type="video",HINDI┃ TATA SKY BOLLYWOOD HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372978&extension=ts&play_token=44hZ05PMh8
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ CN PLUS HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4fdad37d3375589f.png" group-title="HINDI┃ INDIA" tvg-chno="18768" tvg-type="video",HINDI┃ CN PLUS HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372977&extension=ts&play_token=sqAqTFBjOF
+#EXTINF:-1 tvg-id="bindass.in" tvg-name="HINDI┃ BINDAS MOVIES" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_313f8639c283338b.png" group-title="HINDI┃ INDIA" tvg-chno="18769" tvg-type="video",HINDI┃ BINDAS MOVIES
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372976&extension=ts&play_token=8DHRa4AHV1
+#EXTINF:-1 tvg-id="utvmovies.in" tvg-name="HINDI┃ UTV MOVIES" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b7e823ee809ebe4b.png" group-title="HINDI┃ INDIA" tvg-chno="18770" tvg-type="video",HINDI┃ UTV MOVIES
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372975&extension=ts&play_token=2AwYFX6DxM
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ DISNEY XD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c482bf6d73314efe.png" group-title="HINDI┃ INDIA" tvg-chno="18771" tvg-type="video",HINDI┃ DISNEY XD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372974&extension=ts&play_token=MvkWsukCW8
+#EXTINF:-1 tvg-id="ishwartv.in" tvg-name="HINDI┃ ISHWAR TV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3c4d9b338faf9ef6.png" group-title="HINDI┃ INDIA" tvg-chno="18772" tvg-type="video",HINDI┃ ISHWAR TV
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372973&extension=ts&play_token=zxaSRI7YHI
+#EXTINF:-1 tvg-id="cartoonnetwork.in" tvg-name="HINDI┃ CARTOON NETWORK" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_fcd57ac774e00be9.png" group-title="HINDI┃ INDIA" tvg-chno="18773" tvg-type="video",HINDI┃ CARTOON NETWORK
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372972&extension=ts&play_token=DVwJAIRzrT
+#EXTINF:-1 tvg-id="republictv.in" tvg-name="HINDI┃ REPUBLIC BHARAT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_805d70711abaafb5.png" group-title="HINDI┃ INDIA" tvg-chno="18774" tvg-type="video",HINDI┃ REPUBLIC BHARAT
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372971&extension=ts&play_token=9MBomOHIYa
+#EXTINF:-1 tvg-id="b4umusic.in" tvg-name="HINDI┃ B4U MUSIC" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_fa0bf6109000c568.png" group-title="HINDI┃ INDIA" tvg-chno="18775" tvg-type="video",HINDI┃ B4U MUSIC
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372970&extension=ts&play_token=G2SKW22cgW
+#EXTINF:-1 tvg-id="indianews.in" tvg-name="HINDI┃ INDIA NEWS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0797d1db654d06d5.png" group-title="HINDI┃ INDIA" tvg-chno="18776" tvg-type="video",HINDI┃ INDIA NEWS
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372969&extension=ts&play_token=3nAJZNjB3f
+#EXTINF:-1 tvg-id="indiatv.in" tvg-name="HINDI┃ INDIA TV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_68659786bc029664.png" group-title="HINDI┃ INDIA" tvg-chno="18777" tvg-type="video",HINDI┃ INDIA TV
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372968&extension=ts&play_token=EBA7BUNH9A
+#EXTINF:-1 tvg-id="dangal.in" tvg-name="HINDI┃ DANGAL" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f2a077194f83c015.png" group-title="HINDI┃ INDIA" tvg-chno="18778" tvg-type="video",HINDI┃ DANGAL
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372967&extension=ts&play_token=j9lQ8w6Hs7
+#EXTINF:-1 tvg-id="mastiii.in" tvg-name="HINDI┃ MASTII" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_91e4a86bbf542015.png" group-title="HINDI┃ INDIA" tvg-chno="18779" tvg-type="video",HINDI┃ MASTII
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372966&extension=ts&play_token=Ff9oErie22
+#EXTINF:-1 tvg-id="ndtvindia.in" tvg-name="HINDI┃ NDTV INDIA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_29f32363671f35c0.png" group-title="HINDI┃ INDIA" tvg-chno="18780" tvg-type="video",HINDI┃ NDTV INDIA
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372965&extension=ts&play_token=JLMAZ0Bxgj
+#EXTINF:-1 tvg-id="indianewsmpch.in" tvg-name="HINDI┃ INDIA NEWS MP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_fbfbf9fc6b36a875.png" group-title="HINDI┃ INDIA" tvg-chno="18781" tvg-type="video",HINDI┃ INDIA NEWS MP
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372964&extension=ts&play_token=647s0YA7nm
+#EXTINF:-1 tvg-id="indianewsupuk.in" tvg-name="HINDI┃ INDIA NEWS UP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_91e9ab9da7ae14d8.png" group-title="HINDI┃ INDIA" tvg-chno="18782" tvg-type="video",HINDI┃ INDIA NEWS UP
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372963&extension=ts&play_token=ualzOtQP2R
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ ZEE DELHI HARYANA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_966a4e3404530349.png" group-title="HINDI┃ INDIA" tvg-chno="18783" tvg-type="video",HINDI┃ ZEE DELHI HARYANA
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372962&extension=ts&play_token=HVkkhAygwV
+#EXTINF:-1 tvg-id="newsx.in" tvg-name="HINDI┃ NEWS X" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_aa6d064ce627e995.png" group-title="HINDI┃ INDIA" tvg-chno="18784" tvg-type="video",HINDI┃ NEWS X
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372961&extension=ts&play_token=K7b5SfMNeH
+#EXTINF:-1 tvg-id="indianewsraj.in" tvg-name="HINDI┃ INDIA NEWS RAJASTHAN" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_9beb3f2df71395e9.png" group-title="HINDI┃ INDIA" tvg-chno="18785" tvg-type="video",HINDI┃ INDIA NEWS RAJASTHAN
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372960&extension=ts&play_token=wXJtfWPtab
+#EXTINF:-1 tvg-id="sudarshannews.in" tvg-name="HINDI┃ SUDARSHAN NEWS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c56bcce117c5aa42.png" group-title="HINDI┃ INDIA" tvg-chno="18786" tvg-type="video",HINDI┃ SUDARSHAN NEWS
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372959&extension=ts&play_token=zViVHV0pFh
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ MAHA NEWS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_973b01674632ac2c.png" group-title="HINDI┃ INDIA" tvg-chno="18787" tvg-type="video",HINDI┃ MAHA NEWS
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372958&extension=ts&play_token=bDyxxO1fAc
+#EXTINF:-1 tvg-id="ndtvgoodtimes.in" tvg-name="HINDI┃ NDTV GOOD TIMES" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_830d73e837bb6147.png" group-title="HINDI┃ INDIA" tvg-chno="18788" tvg-type="video",HINDI┃ NDTV GOOD TIMES
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372949&extension=ts&play_token=UQE7dpm194
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ OM SHANTI" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a7f2d0a620beb983.png" group-title="HINDI┃ INDIA" tvg-chno="18789" tvg-type="video",HINDI┃ OM SHANTI
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372948&extension=ts&play_token=TxCnBAhEMy
+#EXTINF:-1 tvg-id="ibc24.in" tvg-name="HINDI┃ IBC 24" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_bdb2500a97d45add.png" group-title="HINDI┃ INDIA" tvg-chno="18790" tvg-type="video",HINDI┃ IBC 24
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372947&extension=ts&play_token=eLKz6GQlRz
+#EXTINF:-1 tvg-id="news24.in" tvg-name="HINDI┃ NEWS 24" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ebb31e7aa1de40ef.png" group-title="HINDI┃ INDIA" tvg-chno="18791" tvg-type="video",HINDI┃ NEWS 24
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372946&extension=ts&play_token=lnY2gIjZ0O
+#EXTINF:-1 tvg-id="shubhtv.in" tvg-name="HINDI┃ SHUBH TV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_fb6411dd77a4b570.png" group-title="HINDI┃ INDIA" tvg-chno="18792" tvg-type="video",HINDI┃ SHUBH TV
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372945&extension=ts&play_token=SWjI6Zl49a
+#EXTINF:-1 tvg-id="ramdhenutv.in" tvg-name="HINDI┃ RAMDHENU" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ba0c356043249b38.png" group-title="HINDI┃ INDIA" tvg-chno="18793" tvg-type="video",HINDI┃ RAMDHENU
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372944&extension=ts&play_token=23acTISJhf
+#EXTINF:-1 tvg-id="rengonitv.in" tvg-name="HINDI┃ RENGONI" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2d6d0442263dcaee.png" group-title="HINDI┃ INDIA" tvg-chno="18794" tvg-type="video",HINDI┃ RENGONI
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372943&extension=ts&play_token=WAs9BN8ZCv
+#EXTINF:-1 tvg-id="foodfood.in" tvg-name="HINDI┃ FOOD FOOD HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_5d9cdb9d45df4ac8.png" group-title="HINDI┃ INDIA" tvg-chno="18795" tvg-type="video",HINDI┃ FOOD FOOD HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372942&extension=ts&play_token=NOWqaWqx2Q
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ HARE KRSNA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_48cf6c9ad525ba27.png" group-title="HINDI┃ INDIA" tvg-chno="18796" tvg-type="video",HINDI┃ HARE KRSNA
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372941&extension=ts&play_token=afNUqwB1aU
+#EXTINF:-1 tvg-id="aajtak.in" tvg-name="HINDI┃ DILLI AAJ TAKK" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1bcc841b71eec8c2.png" group-title="HINDI┃ INDIA" tvg-chno="18797" tvg-type="video",HINDI┃ DILLI AAJ TAKK
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372940&extension=ts&play_token=0FvdAQ6s4e
+#EXTINF:-1 tvg-id="prag.in" tvg-name="HINDI┃ PRAG NEWS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_09cdc6fc440f5359.png" group-title="HINDI┃ INDIA" tvg-chno="18798" tvg-type="video",HINDI┃ PRAG NEWS
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372939&extension=ts&play_token=ZBH1mifq9B
+#EXTINF:-1 tvg-id="rangtv.in" tvg-name="HINDI┃ RANG" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_eb4646cfcdc29685.png" group-title="HINDI┃ INDIA" tvg-chno="18799" tvg-type="video",HINDI┃ RANG
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372938&extension=ts&play_token=NLfAbw2Azu
+#EXTINF:-1 tvg-id="news18india.in" tvg-name="HINDI┃ NEWS 18 LIVE" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_5857aaba78bec84b.png" group-title="HINDI┃ INDIA" tvg-chno="18800" tvg-type="video",HINDI┃ NEWS 18 LIVE
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372937&extension=ts&play_token=j8g6Kc2P0M
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ NDTV PROFIT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_070d9bac7bdb2cec.png" group-title="HINDI┃ INDIA" tvg-chno="18801" tvg-type="video",HINDI┃ NDTV PROFIT
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372936&extension=ts&play_token=eT7wVVIsis
+#EXTINF:-1 tvg-id="ndtv24x7.in" tvg-name="HINDI┃ NDTV 24x7" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_345eda772fdece80.png" group-title="HINDI┃ INDIA" tvg-chno="18802" tvg-type="video",HINDI┃ NDTV 24x7
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372935&extension=ts&play_token=gzbRoewht0
+#EXTINF:-1 tvg-id="indiatoday.in" tvg-name="HINDI┃ INDIA TODAY" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_33c1358687521435.png" group-title="HINDI┃ INDIA" tvg-chno="18803" tvg-type="video",HINDI┃ INDIA TODAY
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372934&extension=ts&play_token=oDtxgDe3c1
+#EXTINF:-1 tvg-id="9xm.in" tvg-name="HINDI┃ 9X MUSIC" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e5e13d85dc8e3d15.png" group-title="HINDI┃ INDIA" tvg-chno="18804" tvg-type="video",HINDI┃ 9X MUSIC
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372933&extension=ts&play_token=Gqd96BOcxW
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ E NEWS 24" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b8d4320c38dd2936.png" group-title="HINDI┃ INDIA" tvg-chno="18805" tvg-type="video",HINDI┃ E NEWS 24
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372932&extension=ts&play_token=CXyHWTy6pg
+#EXTINF:-1 tvg-id="zeebusiness.in" tvg-name="HINDI┃ ZEE BUSINESS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c80864231ba8cb24.png" group-title="HINDI┃ INDIA" tvg-chno="18806" tvg-type="video",HINDI┃ ZEE BUSINESS
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372931&extension=ts&play_token=dysHq7nVcr
+#EXTINF:-1 tvg-id="sanskartv.in" tvg-name="HINDI┃ SANSKAR TV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2090c352c113884e.png" group-title="HINDI┃ INDIA" tvg-chno="18807" tvg-type="video",HINDI┃ SANSKAR TV
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372930&extension=ts&play_token=fBdpYdcBXX
+#EXTINF:-1 tvg-id="satsang.in" tvg-name="HINDI┃ SATSANG TV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_bb8529cf81450dd4.png" group-title="HINDI┃ INDIA" tvg-chno="18808" tvg-type="video",HINDI┃ SATSANG TV
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372929&extension=ts&play_token=G7ve4kJ7Wm
+#EXTINF:-1 tvg-id="discoverykids.in" tvg-name="HINDI┃ DISCOVERY KIDS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c8bc31a76d2016f4.png" group-title="HINDI┃ INDIA" tvg-chno="18809" tvg-type="video",HINDI┃ DISCOVERY KIDS
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372928&extension=ts&play_token=txgku1dnpc
+#EXTINF:-1 tvg-id="channelwin.in" tvg-name="HINDI┃ CHANNEL WIN" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a210d7e2f1229400.png" group-title="HINDI┃ INDIA" tvg-chno="18810" tvg-type="video",HINDI┃ CHANNEL WIN
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372927&extension=ts&play_token=oBLJvu54BU
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ AND XPLOR HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0432c375c752e941.png" group-title="HINDI┃ INDIA" tvg-chno="18811" tvg-type="video",HINDI┃ AND XPLOR HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372925&extension=ts&play_token=6tvXcTp9Xx
+#EXTINF:-1 tvg-id="zeebollywood.in" tvg-name="HINDI┃ ZEE BOLLYWOOD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_7d37326fef4de814.png" group-title="HINDI┃ INDIA" tvg-chno="18812" tvg-type="video",HINDI┃ ZEE BOLLYWOOD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372924&extension=ts&play_token=F1FAkt172O
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ BOL HADIPPA PUNJABI HITS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_21caa60e89a77878.png" group-title="HINDI┃ INDIA" tvg-chno="18813" tvg-type="video",HINDI┃ BOL HADIPPA PUNJABI HITS
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372923&extension=ts&play_token=MGx7f8kZsO
+#EXTINF:-1 tvg-id="mirrornow.in" tvg-name="HINDI┃ MIRROR NOW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6163bf55007674ff.png" group-title="HINDI┃ INDIA" tvg-chno="18814" tvg-type="video",HINDI┃ MIRROR NOW
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372922&extension=ts&play_token=XxJk17qJZi
+#EXTINF:-1 tvg-id="zeeyuva.in" tvg-name="HINDI┃ ZEE YUVA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_758fadb4424111b3.png" group-title="HINDI┃ INDIA" tvg-chno="18815" tvg-type="video",HINDI┃ ZEE YUVA
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372921&extension=ts&play_token=DiO35leBcS
+#EXTINF:-1 tvg-id="prarthanatv.in" tvg-name="HINDI┃ PRARTHANA BHAWAN" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_7d9f99c0fee48b14.png" group-title="HINDI┃ INDIA" tvg-chno="18816" tvg-type="video",HINDI┃ PRARTHANA BHAWAN
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372920&extension=ts&play_token=QYzroJ52o0
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ ZEE RAJASTHAN NEWS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a0e0200b10a0dee1.png" group-title="HINDI┃ INDIA" tvg-chno="18817" tvg-type="video",HINDI┃ ZEE RAJASTHAN NEWS
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372919&extension=ts&play_token=SqbqxRwXTr
+#EXTINF:-1 tvg-id="republictv.in" tvg-name="HINDI┃ REPUBLIC NEWS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0c313815671bd790.png" group-title="HINDI┃ INDIA" tvg-chno="18818" tvg-type="video",HINDI┃ REPUBLIC NEWS
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372918&extension=ts&play_token=6rZjp8RS8V
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ LOKSHAHI NEWS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3006b0ccff3734d9.png" group-title="HINDI┃ INDIA" tvg-chno="18819" tvg-type="video",HINDI┃ LOKSHAHI NEWS
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372917&extension=ts&play_token=63mvp4bPG3
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ ZEE NEWS MP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_91e9ab9da7ae14d8.png" group-title="HINDI┃ INDIA" tvg-chno="18820" tvg-type="video",HINDI┃ ZEE NEWS MP
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372915&extension=ts&play_token=EGC2b4lsEw
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ DIVYA TV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b4541a94e4a16573.png" group-title="HINDI┃ INDIA" tvg-chno="18821" tvg-type="video",HINDI┃ DIVYA TV
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372914&extension=ts&play_token=MeeoTmqPEq
+#EXTINF:-1 tvg-id="tarangtv.in" tvg-name="HINDI┃ TARANG TV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0e2131f792b5d5fb.png" group-title="HINDI┃ INDIA" tvg-chno="18822" tvg-type="video",HINDI┃ TARANG TV
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372913&extension=ts&play_token=SQvGyf71cm
+#EXTINF:-1 tvg-id="alankar.in" tvg-name="HINDI┃ ALANKAR TV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_16d45af830fdf48d.png" group-title="HINDI┃ INDIA" tvg-chno="18823" tvg-type="video",HINDI┃ ALANKAR TV
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372912&extension=ts&play_token=oTvjvBX5mh
+#EXTINF:-1 tvg-id="tarangmusic.in" tvg-name="HINDI┃ TARANG MUSIC" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2df73b0dfb8baca2.png" group-title="HINDI┃ INDIA" tvg-chno="18824" tvg-type="video",HINDI┃ TARANG MUSIC
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372911&extension=ts&play_token=CTOoZxk3nh
+#EXTINF:-1 tvg-id="zeesarthak.in" tvg-name="HINDI┃ ZEE SARTHAK" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_5f8e74b924a32d71.png" group-title="HINDI┃ INDIA" tvg-chno="18825" tvg-type="video",HINDI┃ ZEE SARTHAK
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=372910&extension=ts&play_token=JZAUvdHmda
+#EXTINF:-1 tvg-id="9xtashan.in" tvg-name="HINDI┃ 9X TASHAN" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6d10f19ea6e734d4.png" group-title="HINDI┃ INDIA" tvg-chno="18826" tvg-type="video",HINDI┃ 9X TASHAN
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433234&extension=ts&play_token=aJcC8J4qbj
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ ABZY MOVIES" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_cbbe57a33a38791b.png" group-title="HINDI┃ INDIA" tvg-chno="18827" tvg-type="video",HINDI┃ ABZY MOVIES
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433207&extension=ts&play_token=i8oQNxbD2H
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ AIRTEL COMEDY MASALA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2c06753d4042ae09.png" group-title="HINDI┃ INDIA" tvg-chno="18828" tvg-type="video",HINDI┃ AIRTEL COMEDY MASALA
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433174&extension=ts&play_token=OfnJCT4N6Z
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ AIRTEL HOLLYWOOD MASALA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2c06753d4042ae09.png" group-title="HINDI┃ INDIA" tvg-chno="18829" tvg-type="video",HINDI┃ AIRTEL HOLLYWOOD MASALA
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433173&extension=ts&play_token=8j0o2h7Gel
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ ANAADI TV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f7dc20dc289541ea.png" group-title="HINDI┃ INDIA" tvg-chno="18830" tvg-type="video",HINDI┃ ANAADI TV
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433206&extension=ts&play_token=w9d8LjKNoK
+#EXTINF:-1 tvg-id="apn.in" tvg-name="HINDI┃ APN NEWS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e992889dd8d23b54.png" group-title="HINDI┃ INDIA" tvg-chno="18831" tvg-type="video",HINDI┃ APN NEWS
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433229&extension=ts&play_token=BlM404WCCS
+#EXTINF:-1 tvg-id="b4ukadak.in" tvg-name="HINDI┃ B4U KADAK" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a39ea53f346d3b78.png" group-title="HINDI┃ INDIA" tvg-chno="18832" tvg-type="video",HINDI┃ B4U KADAK
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433208&extension=ts&play_token=JbUsoXpYrS
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ BFLIX HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6dfcbc04d0b6363a.png" group-title="HINDI┃ INDIA" tvg-chno="18833" tvg-type="video",HINDI┃ BFLIX HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433210&extension=ts&play_token=UznTMbxouj
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ BHAKTI SAGAR HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ac41826348ae4b23.png" group-title="HINDI┃ INDIA" tvg-chno="18834" tvg-type="video",HINDI┃ BHAKTI SAGAR HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433230&extension=ts&play_token=m7TzQrNbtv
+#EXTINF:-1 tvg-id="cnbcawaaz.in" tvg-name="HINDI┃ CNBC AAWAZ" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ef2d1f74850e66f1.png" group-title="HINDI┃ INDIA" tvg-chno="18835" tvg-type="video",HINDI┃ CNBC AAWAZ
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433236&extension=ts&play_token=OxY0ZcSbmT
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ CNBC TV 18" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_9e823d5196b606b3.png" group-title="HINDI┃ INDIA" tvg-chno="18836" tvg-type="video",HINDI┃ CNBC TV 18
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433190&extension=ts&play_token=iA2UPcrodq
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ DABANGG" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_96eab437f8972653.png" group-title="HINDI┃ INDIA" tvg-chno="18837" tvg-type="video",HINDI┃ DABANGG
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433215&extension=ts&play_token=cHlsysjLFg
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ DANGAL 2 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0a46b0626c009a1a.png" group-title="HINDI┃ INDIA" tvg-chno="18838" tvg-type="video",HINDI┃ DANGAL 2 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433166&extension=ts&play_token=AenxbsdFI6
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ DD CHATTISGARH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_250d26f7dba7ec44.png" group-title="HINDI┃ INDIA" tvg-chno="18839" tvg-type="video",HINDI┃ DD CHATTISGARH
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433189&extension=ts&play_token=pvGZ7ZBeKV
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ DD GOA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_5baf709e9971d04e.png" group-title="HINDI┃ INDIA" tvg-chno="18840" tvg-type="video",HINDI┃ DD GOA
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433188&extension=ts&play_token=gBx4jtZ5ND
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ DD HARYANA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0206c7f657145be4.png" group-title="HINDI┃ INDIA" tvg-chno="18841" tvg-type="video",HINDI┃ DD HARYANA
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433186&extension=ts&play_token=3Sp7C4ijn2
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ DD HIMACHAL PARDESH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3c3cb72f1e4040ca.png" group-title="HINDI┃ INDIA" tvg-chno="18842" tvg-type="video",HINDI┃ DD HIMACHAL PARDESH
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433187&extension=ts&play_token=9zIZO1EWH5
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ DD JHARKHAND" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_25901a8d17d0fdf0.png" group-title="HINDI┃ INDIA" tvg-chno="18843" tvg-type="video",HINDI┃ DD JHARKHAND
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433185&extension=ts&play_token=PPKDBC0Xxu
+#EXTINF:-1 tvg-id="ddkisan.in" tvg-name="HINDI┃ DD KISAN" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2b0f9103cc64076f.png" group-title="HINDI┃ INDIA" tvg-chno="18844" tvg-type="video",HINDI┃ DD KISAN
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433184&extension=ts&play_token=sTI8Gx4qF6
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ DD KISHAR" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_9782e94333082b50.png" group-title="HINDI┃ INDIA" tvg-chno="18845" tvg-type="video",HINDI┃ DD KISHAR
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433183&extension=ts&play_token=dtIo9IYj8t
+#EXTINF:-1 tvg-id="ddmanipur.in" tvg-name="HINDI┃ DD MANIPUR" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b4abcd549be731da.png" group-title="HINDI┃ INDIA" tvg-chno="18846" tvg-type="video",HINDI┃ DD MANIPUR
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433182&extension=ts&play_token=vmHSqDjkl8
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ DD MEGHALAYA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b308637434e0df82.png" group-title="HINDI┃ INDIA" tvg-chno="18847" tvg-type="video",HINDI┃ DD MEGHALAYA
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433181&extension=ts&play_token=Jmsl3mOpME
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ DD MEZORAM" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_500cbdeb46897d76.png" group-title="HINDI┃ INDIA" tvg-chno="18848" tvg-type="video",HINDI┃ DD MEZORAM
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433180&extension=ts&play_token=xzIXa9VFrQ
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ DD NAGALAND" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3a7331fc176e2b2e.png" group-title="HINDI┃ INDIA" tvg-chno="18849" tvg-type="video",HINDI┃ DD NAGALAND
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433179&extension=ts&play_token=mgThZWMZJ4
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ DD RETRO" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_babe3583cccbbf5a.png" group-title="HINDI┃ INDIA" tvg-chno="18850" tvg-type="video",HINDI┃ DD RETRO
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433238&extension=ts&play_token=mNuxg9axVn
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ DD SAPTIGIRI" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_eadaf13d093607f7.png" group-title="HINDI┃ INDIA" tvg-chno="18851" tvg-type="video",HINDI┃ DD SAPTIGIRI
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433177&extension=ts&play_token=B9s3EAso2B
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ DD TRIPURA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4be7d7c6a9d4a8ad.png" group-title="HINDI┃ INDIA" tvg-chno="18852" tvg-type="video",HINDI┃ DD TRIPURA
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433178&extension=ts&play_token=n2406Wg9Dx
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ DD UTTARAKHAND" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a32e603b477e11dc.png" group-title="HINDI┃ INDIA" tvg-chno="18853" tvg-type="video",HINDI┃ DD UTTARAKHAND
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433176&extension=ts&play_token=ZjHv95Tfa3
+#EXTINF:-1 tvg-id="ddyadagiri.in" tvg-name="HINDI┃ DD YADAGIRI" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_67390ccec5eb557f.png" group-title="HINDI┃ INDIA" tvg-chno="18854" tvg-type="video",HINDI┃ DD YADAGIRI
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433175&extension=ts&play_token=YWASCj3qqC
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ DHINCHAK 2 MOVIES" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_18c630d11f681384.png" group-title="HINDI┃ INDIA" tvg-chno="18855" tvg-type="video",HINDI┃ DHINCHAK 2 MOVIES
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433193&extension=ts&play_token=6c96CPYyJJ
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ DISCOVERY ID HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b5ace9a1a67d7a2a.png" group-title="HINDI┃ INDIA" tvg-chno="18856" tvg-type="video",HINDI┃ DISCOVERY ID HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433213&extension=ts&play_token=AxA8JBQRZV
+#EXTINF:-1 tvg-id="disneyjunior.in" tvg-name="HINDI┃ DISNEY JUNIOR" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c4ecb08427bcb50c.png" group-title="HINDI┃ INDIA" tvg-chno="18857" tvg-type="video",HINDI┃ DISNEY JUNIOR
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433165&extension=ts&play_token=BgzEMBmbqh
+#EXTINF:-1 tvg-id="enterr10.in" tvg-name="HINDI┃ ENTER 10" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c6803dc55c60afc7.png" group-title="HINDI┃ INDIA" tvg-chno="18858" tvg-type="video",HINDI┃ ENTER 10
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433198&extension=ts&play_token=fapkcAPyfP
+#EXTINF:-1 tvg-id="etnow.in" tvg-name="HINDI┃ ET NOW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_018e84dbde358e0e.png" group-title="HINDI┃ INDIA" tvg-chno="18859" tvg-type="video",HINDI┃ ET NOW
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433246&extension=ts&play_token=y2otVwxW2T
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ FIRANGI" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_9655b97be04f24b4.png" group-title="HINDI┃ INDIA" tvg-chno="18860" tvg-type="video",HINDI┃ FIRANGI
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433205&extension=ts&play_token=z6jdwFhO9s
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ FIRST INDIA NEWS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c48b7616f938a5c6.png" group-title="HINDI┃ INDIA" tvg-chno="18861" tvg-type="video",HINDI┃ FIRST INDIA NEWS
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433197&extension=ts&play_token=4VdMazM1sX
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ GOLDMINE MOVIES" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_be274ad4afcfa22d.png" group-title="HINDI┃ INDIA" tvg-chno="18862" tvg-type="video",HINDI┃ GOLDMINE MOVIES
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433194&extension=ts&play_token=ohP33biWi0
+#EXTINF:-1 tvg-id="hindikhabar.in" tvg-name="HINDI┃ HINDI KHABAR" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e3eba7e1e5402e29.png" group-title="HINDI┃ INDIA" tvg-chno="18863" tvg-type="video",HINDI┃ HINDI KHABAR
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433224&extension=ts&play_token=gxAQcZjc7J
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ HINDI TIMES" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3332f4ca5813ebd1.png" group-title="HINDI┃ INDIA" tvg-chno="18864" tvg-type="video",HINDI┃ HINDI TIMES
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433160&extension=ts&play_token=kxVwE4FTs2
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ HUNGAMA KIDS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_41d051cb4c86131f.png" group-title="HINDI┃ INDIA" tvg-chno="18865" tvg-type="video",HINDI┃ HUNGAMA KIDS
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433211&extension=ts&play_token=0SoyZ3XzPs
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ IDN LOKMAT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0d2c0907d24e1526.png" group-title="HINDI┃ INDIA" tvg-chno="18866" tvg-type="video",HINDI┃ IDN LOKMAT
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433169&extension=ts&play_token=IhAq0BZhZK
+#EXTINF:-1 tvg-id="indianewsharyana.in" tvg-name="HINDI┃ INDIA NEWS HARYANA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d5134e83694daa85.png" group-title="HINDI┃ INDIA" tvg-chno="18867" tvg-type="video",HINDI┃ INDIA NEWS HARYANA
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433167&extension=ts&play_token=j0Nj5yGsVv
+#EXTINF:-1 tvg-id="indiavoice.in" tvg-name="HINDI┃ INDIA VOICE" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_71bab98392d1e564.png" group-title="HINDI┃ INDIA" tvg-chno="18868" tvg-type="video",HINDI┃ INDIA VOICE
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433228&extension=ts&play_token=Emydbq9cGa
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ INDIA WIZ" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_aad9bf0cf5718bcd.png" group-title="HINDI┃ INDIA" tvg-chno="18869" tvg-type="video",HINDI┃ INDIA WIZ
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433209&extension=ts&play_token=FldTYTr6sJ
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ ISHAARA TV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e0ceef1545b08730.png" group-title="HINDI┃ INDIA" tvg-chno="18870" tvg-type="video",HINDI┃ ISHAARA TV
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433191&extension=ts&play_token=obo5d4DGE8
+#EXTINF:-1 tvg-id="jantatv.in" tvg-name="HINDI┃ JANTA TV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_12bc46559db175be.png" group-title="HINDI┃ INDIA" tvg-chno="18871" tvg-type="video",HINDI┃ JANTA TV
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433226&extension=ts&play_token=iM74UgmAYL
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ JAN TV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_72a55f9d19393e1b.png" group-title="HINDI┃ INDIA" tvg-chno="18872" tvg-type="video",HINDI┃ JAN TV
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433239&extension=ts&play_token=aYtbAR01uP
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ KRISHNA VANI HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_9c8f003a37b4519a.png" group-title="HINDI┃ INDIA" tvg-chno="18873" tvg-type="video",HINDI┃ KRISHNA VANI HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433168&extension=ts&play_token=LF6iStBoPf
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ MANORANJAN GRAND" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_44e0a3d8af1211d7.png" group-title="HINDI┃ INDIA" tvg-chno="18874" tvg-type="video",HINDI┃ MANORANJAN GRAND
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433196&extension=ts&play_token=TAswClVP2u
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ MH1 NEWS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_5bedcce61d086464.png" group-title="HINDI┃ INDIA" tvg-chno="18875" tvg-type="video",HINDI┃ MH1 NEWS
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433237&extension=ts&play_token=Aikqwa7zTw
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ MH1 SHRADDHA 4" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_86e65f56aa95f1e7.png" group-title="HINDI┃ INDIA" tvg-chno="18876" tvg-type="video",HINDI┃ MH1 SHRADDHA 4
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433199&extension=ts&play_token=S4RltsvAWh
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ MTUNES PLUS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_5aa22b7ae3462d34.png" group-title="HINDI┃ INDIA" tvg-chno="18877" tvg-type="video",HINDI┃ MTUNES PLUS
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433225&extension=ts&play_token=T7X5sTeY8d
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ MTV PLUS HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_7ba9945728685387.png" group-title="HINDI┃ INDIA" tvg-chno="18878" tvg-type="video",HINDI┃ MTV PLUS HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433162&extension=ts&play_token=3uVq0NEV2Y
+#EXTINF:-1 tvg-id="mtvhdplus.in" tvg-name="HINDI┃ MTV PLUS HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_7ba9945728685387.png" group-title="HINDI┃ INDIA" tvg-chno="18879" tvg-type="video",HINDI┃ MTV PLUS HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433242&extension=ts&play_token=8LPb7NKotZ
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ NAZARA TV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_39898007b1a66bf2.png" group-title="HINDI┃ INDIA" tvg-chno="18880" tvg-type="video",HINDI┃ NAZARA TV
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433235&extension=ts&play_token=65tnLFMYRj
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ NEWS 18 BIHAR" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f7ac12245612d062.png" group-title="HINDI┃ INDIA" tvg-chno="18881" tvg-type="video",HINDI┃ NEWS 18 BIHAR
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433231&extension=ts&play_token=jrVs8xUotK
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ NEWS 18 MP & CHATTISGARH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f1f7aaf002579c4b.png" group-title="HINDI┃ INDIA" tvg-chno="18882" tvg-type="video",HINDI┃ NEWS 18 MP & CHATTISGARH
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433232&extension=ts&play_token=qDrtUrX0Qb
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ NEWS 18 UP & UK" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_07e6811a264a1b59.png" group-title="HINDI┃ INDIA" tvg-chno="18883" tvg-type="video",HINDI┃ NEWS 18 UP & UK
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433233&extension=ts&play_token=5yTNan47D5
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ NEWS INDIA 24x7" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6573328e49067ab8.png" group-title="HINDI┃ INDIA" tvg-chno="18884" tvg-type="video",HINDI┃ NEWS INDIA 24x7
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433204&extension=ts&play_token=8pqUle1vpz
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ NEWS STATE MP CHG" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_153b9bd283d6a9fe.png" group-title="HINDI┃ INDIA" tvg-chno="18885" tvg-type="video",HINDI┃ NEWS STATE MP CHG
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433202&extension=ts&play_token=DrbZktGW8S
+#EXTINF:-1 tvg-id="newsstateupuk.in" tvg-name="HINDI┃ NEWS STATE UP UK" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_58925da71522f731.png" group-title="HINDI┃ INDIA" tvg-chno="18886" tvg-type="video",HINDI┃ NEWS STATE UP UK
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433201&extension=ts&play_token=HiG5cnzxKg
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ NICK PLUS HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_cbcd68d907213ada.png" group-title="HINDI┃ INDIA" tvg-chno="18887" tvg-type="video",HINDI┃ NICK PLUS HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433214&extension=ts&play_token=aTN3JIEP8p
+#EXTINF:-1 tvg-id="patrikatvrajasthan.in" tvg-name="HINDI┃ RAJASTHAN PATRIKA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b5a97e230046b1fb.png" group-title="HINDI┃ INDIA" tvg-chno="18888" tvg-type="video",HINDI┃ RAJASTHAN PATRIKA
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433245&extension=ts&play_token=HMmj5NZUku
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ SADHNA PRIME NEWS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_65c6cc57e7fa8743.png" group-title="HINDI┃ INDIA" tvg-chno="18889" tvg-type="video",HINDI┃ SADHNA PRIME NEWS
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433195&extension=ts&play_token=EC9RqNo2RX
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ SAHARA FILMY" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4bfd44ab4e833aa2.png" group-title="HINDI┃ INDIA" tvg-chno="18890" tvg-type="video",HINDI┃ SAHARA FILMY
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433223&extension=ts&play_token=A0GtN3zdus
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ SAHARA MP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6aa2b344aabb4b10.png" group-title="HINDI┃ INDIA" tvg-chno="18891" tvg-type="video",HINDI┃ SAHARA MP
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433218&extension=ts&play_token=zvPUUjr8KF
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ SAHARA MUMBAI" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6aa2b344aabb4b10.png" group-title="HINDI┃ INDIA" tvg-chno="18892" tvg-type="video",HINDI┃ SAHARA MUMBAI
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433219&extension=ts&play_token=Qq2jemCmOV
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ SAHARA NCR" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6aa2b344aabb4b10.png" group-title="HINDI┃ INDIA" tvg-chno="18893" tvg-type="video",HINDI┃ SAHARA NCR
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433220&extension=ts&play_token=bFz4fGcEFv
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ SAHARA NEWS NATIONAL" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_421dc037f04bf0cf.png" group-title="HINDI┃ INDIA" tvg-chno="18894" tvg-type="video",HINDI┃ SAHARA NEWS NATIONAL
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433216&extension=ts&play_token=pM5fmNwDyi
+#EXTINF:-1 tvg-id="saharaone.in" tvg-name="HINDI┃ SAHARA ONE" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1408f24ef7697c9a.png" group-title="HINDI┃ INDIA" tvg-chno="18895" tvg-type="video",HINDI┃ SAHARA ONE
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433217&extension=ts&play_token=3KmaFXnEXC
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ SAHARA SAMAY ALAMI" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b1129c5fe4d00bf1.png" group-title="HINDI┃ INDIA" tvg-chno="18896" tvg-type="video",HINDI┃ SAHARA SAMAY ALAMI
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433222&extension=ts&play_token=GkbkKMkXgD
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ SAHARA UP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b8711f4f14d9aecf.png" group-title="HINDI┃ INDIA" tvg-chno="18897" tvg-type="video",HINDI┃ SAHARA UP
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433221&extension=ts&play_token=z8kkvnspa8
+#EXTINF:-1 tvg-id="showbox.in" tvg-name="HINDI┃ SHOWBOX" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_81ea5c9a34722b60.png" group-title="HINDI┃ INDIA" tvg-chno="18898" tvg-type="video",HINDI┃ SHOWBOX
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433227&extension=ts&play_token=v58W0SFy54
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ SHUBH CINEMA TV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ff7f1c29270ad26a.png" group-title="HINDI┃ INDIA" tvg-chno="18899" tvg-type="video",HINDI┃ SHUBH CINEMA TV
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433200&extension=ts&play_token=v2bdwHbvHv
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ STAR GOLD ROMANCE" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_809a000b9c13891b.png" group-title="HINDI┃ INDIA" tvg-chno="18900" tvg-type="video",HINDI┃ STAR GOLD ROMANCE
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433164&extension=ts&play_token=qDbtkmA9ko
+#EXTINF:-1 tvg-id="svbc.in" tvg-name="HINDI┃ SVBC" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_10d8e1cda0a39671.png" group-title="HINDI┃ INDIA" tvg-chno="18901" tvg-type="video",HINDI┃ SVBC
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433212&extension=ts&play_token=M5lNIesbE1
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ TATA PLAY CLASSIC CINEMA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3a780a6493623060.png" group-title="HINDI┃ INDIA" tvg-chno="18902" tvg-type="video",HINDI┃ TATA PLAY CLASSIC CINEMA
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433240&extension=ts&play_token=uO3SlUP6Gy
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ TATA PLAY CLASSIC TV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a1c411df9c1a623d.png" group-title="HINDI┃ INDIA" tvg-chno="18903" tvg-type="video",HINDI┃ TATA PLAY CLASSIC TV
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433171&extension=ts&play_token=Gi7AmbQEOf
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ TATA PLAY SOUTH TALKIES" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0f547bc5761124c5.png" group-title="HINDI┃ INDIA" tvg-chno="18904" tvg-type="video",HINDI┃ TATA PLAY SOUTH TALKIES
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433172&extension=ts&play_token=Th1LWn1eqA
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ TATA PLAY THEATRE HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0f58c8a91252d8c4.png" group-title="HINDI┃ INDIA" tvg-chno="18905" tvg-type="video",HINDI┃ TATA PLAY THEATRE HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433241&extension=ts&play_token=MWnZJ8A03k
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ THE Q YOU HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8ebc345f795a25d3.png" group-title="HINDI┃ INDIA" tvg-chno="18906" tvg-type="video",HINDI┃ THE Q YOU HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433243&extension=ts&play_token=248ytC6Lgz
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ TIMES NOW NAVBHARAT HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b312f0bf9aab7166.png" group-title="HINDI┃ INDIA" tvg-chno="18907" tvg-type="video",HINDI┃ TIMES NOW NAVBHARAT HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433192&extension=ts&play_token=72uQHf8nMP
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ TOTAL TV HARYANA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_64cf22f9b4c899b2.png" group-title="HINDI┃ INDIA" tvg-chno="18908" tvg-type="video",HINDI┃ TOTAL TV HARYANA
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433203&extension=ts&play_token=5tfymBrUwo
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ VTV CANADA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_7c692edc84b2f411.png" group-title="HINDI┃ INDIA" tvg-chno="18909" tvg-type="video",HINDI┃ VTV CANADA
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433244&extension=ts&play_token=WCUJgsMxU5
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ ZEE CINEMA INTERNATIONAL" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_54789195e1127bda.png" group-title="HINDI┃ INDIA" tvg-chno="18910" tvg-type="video",HINDI┃ ZEE CINEMA INTERNATIONAL
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433247&extension=ts&play_token=kt0BEAGj7X
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ ZEE GANGA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_db8d56a5f04ccb4f.png" group-title="HINDI┃ INDIA" tvg-chno="18911" tvg-type="video",HINDI┃ ZEE GANGA
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433163&extension=ts&play_token=QDQDqAmp17
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ ZEE KALINGA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c68beaa3b876f466.png" group-title="HINDI┃ INDIA" tvg-chno="18912" tvg-type="video",HINDI┃ ZEE KALINGA
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433170&extension=ts&play_token=eFIwHCU2YW
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ ZEE ZEST HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_55a978f2e115337e.png" group-title="HINDI┃ INDIA" tvg-chno="18913" tvg-type="video",HINDI┃ ZEE ZEST HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=1433161&extension=ts&play_token=fMtEVBdg2F
+#EXTINF:-1 tvg-id="arydigital.pk" tvg-name="PK┃ ARY DIGITAL (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_13b4f4a71cc0f18b.png" group-title="PK┃ PAKISTAN EU" tvg-chno="19037" tvg-type="video",PK┃ ARY DIGITAL (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373103&extension=ts&play_token=RkLs8NqRse
+#EXTINF:-1 tvg-id="geotv.pk" tvg-name="PK┃ GEO TV (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_97f79fbc16c25ccb.png" group-title="PK┃ PAKISTAN EU" tvg-chno="19038" tvg-type="video",PK┃ GEO TV (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373102&extension=ts&play_token=Ac6HK07QC3
+#EXTINF:-1 tvg-id="geonews.pk" tvg-name="PK┃ GEO NEWS (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_96a89452fef55ca6.png" group-title="PK┃ PAKISTAN EU" tvg-chno="19039" tvg-type="video",PK┃ GEO NEWS (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373101&extension=ts&play_token=jjHWdoJtx1
+#EXTINF:-1 tvg-id="" tvg-name="PK┃ GEO KAHANI (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_9d9489543a07b4f9.png" group-title="PK┃ PAKISTAN EU" tvg-chno="19040" tvg-type="video",PK┃ GEO KAHANI (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373100&extension=ts&play_token=PMCBUiBBuj
+#EXTINF:-1 tvg-id="humtv.pk" tvg-name="PK┃ HUM TV (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_34d1396902b58f30.png" group-title="PK┃ PAKISTAN EU" tvg-chno="19041" tvg-type="video",PK┃ HUM TV (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373099&extension=ts&play_token=OeEGTruAuR
+#EXTINF:-1 tvg-id="humnews.pk" tvg-name="PK┃ HUM NEWS (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_eb81d97b92200983.png" group-title="PK┃ PAKISTAN EU" tvg-chno="19042" tvg-type="video",PK┃ HUM NEWS (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373097&extension=ts&play_token=0TLXf4bfs6
+#EXTINF:-1 tvg-id="samaatv.pk" tvg-name="PK┃ SAMAA (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_424205d9d836051a.png" group-title="PK┃ PAKISTAN EU" tvg-chno="19043" tvg-type="video",PK┃ SAMAA (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373096&extension=ts&play_token=BDj8uh4XD2
+#EXTINF:-1 tvg-id="dunyanews.pk" tvg-name="PK┃ DUNYA NEWS (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d50990db0cb2952f.png" group-title="PK┃ PAKISTAN EU" tvg-chno="19044" tvg-type="video",PK┃ DUNYA NEWS (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373095&extension=ts&play_token=y9ReVygODa
+#EXTINF:-1 tvg-id="92news.pk" tvg-name="PK┃ 92 NEWS (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_7023413f88def217.png" group-title="PK┃ PAKISTAN EU" tvg-chno="19045" tvg-type="video",PK┃ 92 NEWS (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373094&extension=ts&play_token=4OOr4AF1z2
+#EXTINF:-1 tvg-id="" tvg-name="PK┃ TAKBEER (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_266d78d3e333c614.png" group-title="PK┃ PAKISTAN EU" tvg-chno="19046" tvg-type="video",PK┃ TAKBEER (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373092&extension=ts&play_token=dE0bYVQdDx
+#EXTINF:-1 tvg-id="ptvglobal.pk" tvg-name="PK┃ PTV GLOBAL (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_689d8b78f9f68c65.png" group-title="PK┃ PAKISTAN EU" tvg-chno="19047" tvg-type="video",PK┃ PTV GLOBAL (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373091&extension=ts&play_token=pZhPtdO4rS
+#EXTINF:-1 tvg-id="noortv.pk" tvg-name="PK┃ NOOR TV (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f8f08e9bb403f472.png" group-title="PK┃ PAKISTAN EU" tvg-chno="19048" tvg-type="video",PK┃ NOOR TV (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373090&extension=ts&play_token=lQPiVlNSOr
+#EXTINF:-1 tvg-id="" tvg-name="PK┃ IQRA TV (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_85b13349c6f76df9.png" group-title="PK┃ PAKISTAN EU" tvg-chno="19049" tvg-type="video",PK┃ IQRA TV (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373089&extension=ts&play_token=KTG01OG6GR
+#EXTINF:-1 tvg-id="" tvg-name="PK┃ ISLAM CHANNEL" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1f3992d2a8de0242.png" group-title="PK┃ PAKISTAN EU" tvg-chno="19050" tvg-type="video",PK┃ ISLAM CHANNEL
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373088&extension=ts&play_token=XmAmPSAlg9
+#EXTINF:-1 tvg-id="" tvg-name="PK┃ MTA MUSLIM (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_524c47796eb92d5d.png" group-title="PK┃ PAKISTAN EU" tvg-chno="19051" tvg-type="video",PK┃ MTA MUSLIM (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373087&extension=ts&play_token=iEOFmUwaI3
+#EXTINF:-1 tvg-id="" tvg-name="PK┃ MADANI CHANNEL (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d01b800cf1e7a41d.png" group-title="PK┃ PAKISTAN EU" tvg-chno="19052" tvg-type="video",PK┃ MADANI CHANNEL (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373086&extension=ts&play_token=15YTCgFyDU
+#EXTINF:-1 tvg-id="" tvg-name="PK┃ PEACE TV (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_18127f2d6f1d682e.png" group-title="PK┃ PAKISTAN EU" tvg-chno="19053" tvg-type="video",PK┃ PEACE TV (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373085&extension=ts&play_token=2o3bun2Aal
+#EXTINF:-1 tvg-id="" tvg-name="PK┃ PEACE TV URDU (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_18127f2d6f1d682e.png" group-title="PK┃ PAKISTAN EU" tvg-chno="19054" tvg-type="video",PK┃ PEACE TV URDU (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373084&extension=ts&play_token=rXi1MNzHHk
+#EXTINF:-1 tvg-id="" tvg-name="PK┃ BRITISH MUSLIM (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_5f923dc0bb62f3f2.png" group-title="PK┃ PAKISTAN EU" tvg-chno="19055" tvg-type="video",PK┃ BRITISH MUSLIM (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373083&extension=ts&play_token=KR6MN8k9gf
+#EXTINF:-1 tvg-id="" tvg-name="PK┃ ISLAM CHANNEL URDU (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1f3992d2a8de0242.png" group-title="PK┃ PAKISTAN EU" tvg-chno="19056" tvg-type="video",PK┃ ISLAM CHANNEL URDU (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373082&extension=ts&play_token=veoqOSCzVn
+#EXTINF:-1 tvg-id="" tvg-name="PK┃ AHLULBAYT TV (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_5819976e736fd4b4.png" group-title="PK┃ PAKISTAN EU" tvg-chno="19057" tvg-type="video",PK┃ AHLULBAYT TV (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373081&extension=ts&play_token=wKc5MqZJDT
+#EXTINF:-1 tvg-id="" tvg-name="PK┃ AHLEBAIT TV (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_5819976e736fd4b4.png" group-title="PK┃ PAKISTAN EU" tvg-chno="19058" tvg-type="video",PK┃ AHLEBAIT TV (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373080&extension=ts&play_token=1srCz5RRrT
+#EXTINF:-1 tvg-id="" tvg-name="PK┃ HIDAYAT TV (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e4c44aa925627e73.png" group-title="PK┃ PAKISTAN EU" tvg-chno="19059" tvg-type="video",PK┃ HIDAYAT TV (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373079&extension=ts&play_token=WpUpn0ubOt
+#EXTINF:-1 tvg-id="" tvg-name="PK┃ HYDER TV (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_17b24901a882d7bb.png" group-title="PK┃ PAKISTAN EU" tvg-chno="19060" tvg-type="video",PK┃ HYDER TV (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373078&extension=ts&play_token=O6efGzBgrk
+#EXTINF:-1 tvg-id="" tvg-name="PK┃ EMAN CHANNEL (UK)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_bb3d43e6efe95d7e.png" group-title="PK┃ PAKISTAN EU" tvg-chno="19061" tvg-type="video",PK┃ EMAN CHANNEL (UK)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373077&extension=ts&play_token=XrSQBSXTak
+#EXTINF:-1 tvg-id="arydigital.pk" tvg-name="PK┃ ARY DIGITAL" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_13b4f4a71cc0f18b.png" group-title="PK┃ PAKISTAN" tvg-chno="19062" tvg-type="video",PK┃ ARY DIGITAL
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373192&extension=ts&play_token=0kCcC3EuOS
+#EXTINF:-1 tvg-id="humtv.pk" tvg-name="PK┃ HUM TV FHD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e18ea8b27106079c.png" group-title="PK┃ PAKISTAN" tvg-chno="19063" tvg-type="video",PK┃ HUM TV FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373189&extension=ts&play_token=erEOGbq5by
+#EXTINF:-1 tvg-id="humtv.pk" tvg-name="PK┃ HUM HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e18ea8b27106079c.png" group-title="PK┃ PAKISTAN" tvg-chno="19064" tvg-type="video",PK┃ HUM HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=911353&extension=ts&play_token=nP1Resb9bG
+#EXTINF:-1 tvg-id="humsitaray.pk" tvg-name="PK┃ HUM SITARY" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_7213d9621bd3289e.png" group-title="PK┃ PAKISTAN" tvg-chno="19065" tvg-type="video",PK┃ HUM SITARY
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373188&extension=ts&play_token=Y5uYXpn6HN
+#EXTINF:-1 tvg-id="hummasala.pk" tvg-name="PK┃ HUM MASALA TV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_34d1396902b58f30.png" group-title="PK┃ PAKISTAN" tvg-chno="19066" tvg-type="video",PK┃ HUM MASALA TV
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373187&extension=ts&play_token=kEi2CORnG0
+#EXTINF:-1 tvg-id="" tvg-name="PK┃ AAJ ENTERTAINMENT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1bb9a8b2f5ffb739.png" group-title="PK┃ PAKISTAN" tvg-chno="19067" tvg-type="video",PK┃ AAJ ENTERTAINMENT
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373183&extension=ts&play_token=W8P1LMvQkD
+#EXTINF:-1 tvg-id="expressentertainment.pk" tvg-name="PK┃ EXPRESS ENTERTAINMENT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3d56c7e4c083af7a.png" group-title="PK┃ PAKISTAN" tvg-chno="19068" tvg-type="video",PK┃ EXPRESS ENTERTAINMENT
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373182&extension=ts&play_token=mEPdDwb6lS
+#EXTINF:-1 tvg-id="" tvg-name="PK┃ ATV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8efd2a5b6873a686.png" group-title="PK┃ PAKISTAN" tvg-chno="19069" tvg-type="video",PK┃ ATV
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373180&extension=ts&play_token=368PbYCDx4
+#EXTINF:-1 tvg-id="" tvg-name="PK┃ ARY ZINDAGI" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_545db96e54fe6983.png" group-title="PK┃ PAKISTAN" tvg-chno="19070" tvg-type="video",PK┃ ARY ZINDAGI
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373179&extension=ts&play_token=W1YqpwpSZg
+#EXTINF:-1 tvg-id="" tvg-name="PK┃ A PLUS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_10806aa6ef4761a2.png" group-title="PK┃ PAKISTAN" tvg-chno="19071" tvg-type="video",PK┃ A PLUS
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373178&extension=ts&play_token=tsN8iW6NQp
+#EXTINF:-1 tvg-id="" tvg-name="PK┃ A PLUS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b8b59d8efbd708c2.png" group-title="PK┃ PAKISTAN" tvg-chno="19072" tvg-type="video",PK┃ A PLUS
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=911349&extension=ts&play_token=IoiFy7iBhK
+#EXTINF:-1 tvg-id="" tvg-name="PK┃ AAN HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3871b3fd6f00e53.png" group-title="PK┃ PAKISTAN" tvg-chno="19073" tvg-type="video",PK┃ AAN HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=911348&extension=ts&play_token=SysJ68BUQq
+#EXTINF:-1 tvg-id="" tvg-name="PK┃ AUR LIFE" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_9e03c3c937a24c07.png" group-title="PK┃ PAKISTAN" tvg-chno="19074" tvg-type="video",PK┃ AUR LIFE
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=911350&extension=ts&play_token=7S83o3Nbef
+#EXTINF:-1 tvg-id="" tvg-name="PK┃ BOL ENTERTAINMENT HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_adb5a9e34193f76b.png" group-title="PK┃ PAKISTAN" tvg-chno="19075" tvg-type="video",PK┃ BOL ENTERTAINMENT HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=911351&extension=ts&play_token=pu0g6pJfEf
+#EXTINF:-1 tvg-id="" tvg-name="PK┃ DISCOVER PAKISTAN" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d3e8bb47327df5e2.png" group-title="PK┃ PAKISTAN" tvg-chno="19076" tvg-type="video",PK┃ DISCOVER PAKISTAN
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=911352&extension=ts&play_token=OheblcTUuy
+#EXTINF:-1 tvg-id="humworldhd.pk" tvg-name="PK┃ HUM WORLD HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1c48da15107bf3c3.png" group-title="PK┃ PAKISTAN" tvg-chno="19077" tvg-type="video",PK┃ HUM WORLD HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=911354&extension=ts&play_token=HJx31HF0pn
+#EXTINF:-1 tvg-id="" tvg-name="PK┃ MUN TV HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_73ecff79b1dbaeff.png" group-title="PK┃ PAKISTAN" tvg-chno="19078" tvg-type="video",PK┃ MUN TV HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=911355&extension=ts&play_token=V10J1dBOGn
+#EXTINF:-1 tvg-id="" tvg-name="PK┃ SEE TV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e7f3b4db61bd25cb.png" group-title="PK┃ PAKISTAN" tvg-chno="19079" tvg-type="video",PK┃ SEE TV
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=911356&extension=ts&play_token=eSRAywWREr
+#EXTINF:-1 tvg-id="urdu1.pk" tvg-name="PK┃ URDU 1 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2d4398829875e35f.png" group-title="PK┃ PAKISTAN" tvg-chno="19080" tvg-type="video",PK┃ URDU 1 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373177&extension=ts&play_token=5uVGf2NS10
+#EXTINF:-1 tvg-id="geokahani.pk" tvg-name="PK┃ GEO KAHANI" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_9d9489543a07b4f9.png" group-title="PK┃ PAKISTAN" tvg-chno="19081" tvg-type="video",PK┃ GEO KAHANI
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373175&extension=ts&play_token=JHLKYyC9CC
+#EXTINF:-1 tvg-id="" tvg-name="PK┃ GEO ENTERTAINMENT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_7b302158aa54f5e6.png" group-title="PK┃ PAKISTAN" tvg-chno="19082" tvg-type="video",PK┃ GEO ENTERTAINMENT
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373174&extension=ts&play_token=NSpgPrLH35
+#EXTINF:-1 tvg-id="" tvg-name="PK┃ GTV HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1bc011856d4bd54e.png" group-title="PK┃ PAKISTAN" tvg-chno="19083" tvg-type="video",PK┃ GTV HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373169&extension=ts&play_token=dS7sN22IZo
+#EXTINF:-1 tvg-id="" tvg-name="PK┃ CAPITAL TV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6c0d06502b20da10.png" group-title="PK┃ PAKISTAN" tvg-chno="19084" tvg-type="video",PK┃ CAPITAL TV
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373168&extension=ts&play_token=TZUboeSyhF
+#EXTINF:-1 tvg-id="" tvg-name="PK┃ GNN HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c916aa7ed1c7d02a.png" group-title="PK┃ PAKISTAN" tvg-chno="19085" tvg-type="video",PK┃ GNN HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373165&extension=ts&play_token=7uikLCyraM
+#EXTINF:-1 tvg-id="" tvg-name="PK┃ GREEN ENTERTAINMENT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_09becee57cef384a.png" group-title="PK┃ PAKISTAN" tvg-chno="19086" tvg-type="video",PK┃ GREEN ENTERTAINMENT
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373158&extension=ts&play_token=wysPOOVyeb
+#EXTINF:-1 tvg-id="" tvg-name="PK┃ FILMAZIA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_672ad35547981512.png" group-title="PK┃ PAKISTAN" tvg-chno="19087" tvg-type="video",PK┃ FILMAZIA
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373156&extension=ts&play_token=NKao7UXOCK
+#EXTINF:-1 tvg-id="" tvg-name="PK┃ AVT KHYBER" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_7540bdcc7a367df4.png" group-title="PK┃ PAKISTAN" tvg-chno="19088" tvg-type="video",PK┃ AVT KHYBER
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373155&extension=ts&play_token=0lMVUMo0z8
+#EXTINF:-1 tvg-id="" tvg-name="PK┃ APNA CHANNEL" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f5c0617a24b8a59a.png" group-title="PK┃ PAKISTAN" tvg-chno="19089" tvg-type="video",PK┃ APNA CHANNEL
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373154&extension=ts&play_token=BszQEWEgT8
+#EXTINF:-1 tvg-id="ptvglobal.pk" tvg-name="PK┃ PTV GLOBAL" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_689d8b78f9f68c65.png" group-title="PK┃ PAKISTAN" tvg-chno="19090" tvg-type="video",PK┃ PTV GLOBAL
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373149&extension=ts&play_token=4pS25D3pua
+#EXTINF:-1 tvg-id="" tvg-name="PK┃ ROHI TV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_fa99518fad39202b.png" group-title="PK┃ PAKISTAN" tvg-chno="19091" tvg-type="video",PK┃ ROHI TV
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373148&extension=ts&play_token=YNS2xqfC0N
+#EXTINF:-1 tvg-id="" tvg-name="PK┃ METRO 1" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3d3334b9eb48ce1a.png" group-title="PK┃ PAKISTAN" tvg-chno="19092" tvg-type="video",PK┃ METRO 1
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373147&extension=ts&play_token=GAlk3nx8DW
+#EXTINF:-1 tvg-id="tvone.pk" tvg-name="PK┃ TV ONE" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_77512e1f8b13b3bf.png" group-title="PK┃ PAKISTAN" tvg-chno="19093" tvg-type="video",PK┃ TV ONE
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373143&extension=ts&play_token=bR3jfiFR4Y
+#EXTINF:-1 tvg-id="" tvg-name="PK┃ CARTOON NETWORK HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_5ac9f03ba61a242f.png" group-title="PK┃ PAKISTAN" tvg-chno="19094" tvg-type="video",PK┃ CARTOON NETWORK HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373140&extension=ts&play_token=b2QEzseAhW
+#EXTINF:-1 tvg-id="" tvg-name="PK┃ POP+" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_00a226f66598b60b.png" group-title="PK┃ PAKISTAN" tvg-chno="19095" tvg-type="video",PK┃ POP+
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373138&extension=ts&play_token=m9rDPwGtm5
+#EXTINF:-1 tvg-id="" tvg-name="PK┃ POP MAX" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_dd4bcdaa1fbac6e6.png" group-title="PK┃ PAKISTAN" tvg-chno="19096" tvg-type="video",PK┃ POP MAX
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373137&extension=ts&play_token=2VF3zXWn3K
+#EXTINF:-1 tvg-id="" tvg-name="PK┃ NICK" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_77e635cba573765c.png" group-title="PK┃ PAKISTAN" tvg-chno="19097" tvg-type="video",PK┃ NICK
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373136&extension=ts&play_token=lW7WiJ9uMe
+#EXTINF:-1 tvg-id="" tvg-name="PK┃ KASHISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8b00edf14fb9697f.png" group-title="PK┃ PAKISTAN" tvg-chno="19098" tvg-type="video",PK┃ KASHISH
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373129&extension=ts&play_token=MpX5XTQETD
+#EXTINF:-1 tvg-id="" tvg-name="PK┃ BOL ENTERTAINMENT FHD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_adb5a9e34193f76b.png" group-title="PK┃ PAKISTAN" tvg-chno="19099" tvg-type="video",PK┃ BOL ENTERTAINMENT FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373127&extension=ts&play_token=ATzf6g0WTd
+#EXTINF:-1 tvg-id="" tvg-name="PK┃ SINDH ENTERTAINMENT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2153e388e4519ea2.png" group-title="PK┃ PAKISTAN" tvg-chno="19100" tvg-type="video",PK┃ SINDH ENTERTAINMENT
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373126&extension=ts&play_token=gEE4hLfW2l
+#EXTINF:-1 tvg-id="" tvg-name="PK┃ KTN ENTERTAINMENT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_9fb31eb78d1ff73b.png" group-title="PK┃ PAKISTAN" tvg-chno="19101" tvg-type="video",PK┃ KTN ENTERTAINMENT
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373125&extension=ts&play_token=XMRB8VgpnT
+#EXTINF:-1 tvg-id="" tvg-name="PK┃ PTV BOLAN" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ad8e60545a328098.png" group-title="PK┃ PAKISTAN" tvg-chno="19102" tvg-type="video",PK┃ PTV BOLAN
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373124&extension=ts&play_token=P81lhaNj6M
+#EXTINF:-1 tvg-id="ptvhome.pk" tvg-name="PK┃ PTV HOME" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af88b41d4fb42bb9.png" group-title="PK┃ PAKISTAN" tvg-chno="19103" tvg-type="video",PK┃ PTV HOME
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373123&extension=ts&play_token=dxaFZTUwnO
+#EXTINF:-1 tvg-id="ptvworld.pk" tvg-name="PK┃ PTV WORLD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_689d8b78f9f68c65.png" group-title="PK┃ PAKISTAN" tvg-chno="19104" tvg-type="video",PK┃ PTV WORLD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373122&extension=ts&play_token=hZQ3s4a2O4
+#EXTINF:-1 tvg-id="" tvg-name="PK┃ ARY MUSIK" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2a34c89db6f8768b.png" group-title="PK┃ PAKISTAN" tvg-chno="19105" tvg-type="video",PK┃ ARY MUSIK
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373117&extension=ts&play_token=NuK4xitDbx
+#EXTINF:-1 tvg-id="" tvg-name="PK┃ JALWA MUSIC" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0ec9d66d28008397.png" group-title="PK┃ PAKISTAN" tvg-chno="19106" tvg-type="video",PK┃ JALWA MUSIC
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373116&extension=ts&play_token=krhk1KHKU2
+#EXTINF:-1 tvg-id="" tvg-name="PK┃ 8XM HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_38ad1fb323b282b8.png" group-title="PK┃ PAKISTAN" tvg-chno="19107" tvg-type="video",PK┃ 8XM HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373115&extension=ts&play_token=RPK8Vz39JA
+#EXTINF:-1 tvg-id="" tvg-name="PK┃ FILMWORLD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c341587ad10a6d7b.png" group-title="PK┃ PAKISTAN" tvg-chno="19108" tvg-type="video",PK┃ FILMWORLD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373114&extension=ts&play_token=v4N8WgxNO7
+#EXTINF:-1 tvg-id="" tvg-name="PK┃ LTN FAMILY" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3366f90608a68c46.png" group-title="PK┃ PAKISTAN" tvg-chno="19109" tvg-type="video",PK┃ LTN FAMILY
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373113&extension=ts&play_token=KEOuO6N0Qc
+#EXTINF:-1 tvg-id="" tvg-name="PK┃ PASHTOO 1" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_dd83f988d49d3722.png" group-title="PK┃ PAKISTAN" tvg-chno="19110" tvg-type="video",PK┃ PASHTOO 1
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373112&extension=ts&play_token=tV99lCJdKV
+#EXTINF:-1 tvg-id="" tvg-name="PK┃ PLAY TV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8ddb87b4080dbae9.png" group-title="PK┃ PAKISTAN" tvg-chno="19111" tvg-type="video",PK┃ PLAY TV
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373109&extension=ts&play_token=SiG0UlNk1i
+#EXTINF:-1 tvg-id="" tvg-name="PK┃ WASEEB TV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3385b0cb20db51ab.png" group-title="PK┃ PAKISTAN" tvg-chno="19112" tvg-type="video",PK┃ WASEEB TV
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373108&extension=ts&play_token=AinRX4Y23K
+#EXTINF:-1 tvg-id="" tvg-name="PK┃ RAAVI" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_9d82ce33fbb087b4.png" group-title="PK┃ PAKISTAN" tvg-chno="19113" tvg-type="video",PK┃ RAAVI
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373107&extension=ts&play_token=dHACiKCIiF
+#EXTINF:-1 tvg-id="" tvg-name="PK┃ K-21" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d3b996424fea3751.png" group-title="PK┃ PAKISTAN" tvg-chno="19114" tvg-type="video",PK┃ K-21
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373106&extension=ts&play_token=DEYvJW3JNV
+#EXTINF:-1 tvg-id="" tvg-name="PK┃ KAY-2" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f78d4e6403008b98.png" group-title="PK┃ PAKISTAN" tvg-chno="19115" tvg-type="video",PK┃ KAY-2
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373105&extension=ts&play_token=U1DwJqnz4u
+#EXTINF:-1 tvg-id="" tvg-name="PK┃ CHANNEL 24 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6c5bcc82a7fb1560.png" group-title="PK┃ PAKISTAN" tvg-chno="19116" tvg-type="video",PK┃ CHANNEL 24 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373157&extension=ts&play_token=rq2q97HjOj
+#EXTINF:-1 tvg-id="" tvg-name="PK┃ CHANNEL 5" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_79c9652a12ecb1b6.png" group-title="PK┃ PAKISTAN" tvg-chno="19117" tvg-type="video",PK┃ CHANNEL 5
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373144&extension=ts&play_token=yC2O8wm5gJ
+#EXTINF:-1 tvg-id="" tvg-name="PK┃ GEO TEZZ" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_dbdf4b6e1987cffd.png" group-title="PK┃ PAKISTAN" tvg-chno="19118" tvg-type="video",PK┃ GEO TEZZ
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373145&extension=ts&play_token=K2URhySB1p
+#EXTINF:-1 tvg-id="" tvg-name="PK┃ LAHROE RANG HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a4d1b17bff512fbc.png" group-title="PK┃ PAKISTAN" tvg-chno="19119" tvg-type="video",PK┃ LAHROE RANG HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373146&extension=ts&play_token=Q12w5NOnTN
+
+#EXTINF:-1 tvg-id="" tvg-name="PB┃ ABP SANJHA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_08e3b76b426bee0f.png" group-title="ASIA┃ PUNJABI" tvg-chno="19203" tvg-type="video",PB┃ ABP SANJHA
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908617&extension=ts&play_token=ApSMIYzZmg
+#EXTINF:-1 tvg-id="" tvg-name="PB┃ BRIT ASIA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a023343a2dd3081e.png" group-title="ASIA┃ PUNJABI" tvg-chno="19204" tvg-type="video",PB┃ BRIT ASIA
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908644&extension=ts&play_token=SH2u17TNRT
+#EXTINF:-1 tvg-id="" tvg-name="PB┃ CHARDIKALAH TIMES TV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_045cb774645aea85.png" group-title="ASIA┃ PUNJABI" tvg-chno="19205" tvg-type="video",PB┃ CHARDIKALAH TIMES TV
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908645&extension=ts&play_token=JfcVTH5SdP
+#EXTINF:-1 tvg-id="" tvg-name="PB┃ CHARDIKLA TIMES TV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8923a8125a62b1a6.png" group-title="ASIA┃ PUNJABI" tvg-chno="19206" tvg-type="video",PB┃ CHARDIKLA TIMES TV
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908622&extension=ts&play_token=GeAjp8RPiq
+#EXTINF:-1 tvg-id="" tvg-name="PB┃ DD PUNJABI" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d0aa59b10b4df29d.png" group-title="ASIA┃ PUNJABI" tvg-chno="19207" tvg-type="video",PB┃ DD PUNJABI
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908623&extension=ts&play_token=xEd0GpUIrE
+#EXTINF:-1 tvg-id="" tvg-name="PB┃ DESI CHANNEL" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4d2f4e1bdd93f3ec.png" group-title="ASIA┃ PUNJABI" tvg-chno="19208" tvg-type="video",PB┃ DESI CHANNEL
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908646&extension=ts&play_token=cIc13zSk1m
+#EXTINF:-1 tvg-id="" tvg-name="PB┃ FATEH TV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_71b6399f633cf002.png" group-title="ASIA┃ PUNJABI" tvg-chno="19209" tvg-type="video",PB┃ FATEH TV
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908642&extension=ts&play_token=5CFFIpEfTJ
+#EXTINF:-1 tvg-id="" tvg-name="PB┃ GLOBAL FHD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b60e01e742b56eaa.png" group-title="ASIA┃ PUNJABI" tvg-chno="19210" tvg-type="video",PB┃ GLOBAL FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908614&extension=ts&play_token=CliOl6wtIA
+#EXTINF:-1 tvg-id="" tvg-name="PB┃ INDIA NEWS PUNJAB" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_cbaa2f9442421d2a.png" group-title="ASIA┃ PUNJABI" tvg-chno="19211" tvg-type="video",PB┃ INDIA NEWS PUNJAB
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908624&extension=ts&play_token=VmfRC92JKl
+#EXTINF:-1 tvg-id="" tvg-name="PB┃ JUS ONE" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2eeaa40a3523426e.png" group-title="ASIA┃ PUNJABI" tvg-chno="19212" tvg-type="video",PB┃ JUS ONE
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908643&extension=ts&play_token=AGQtqYfu3p
+#EXTINF:-1 tvg-id="" tvg-name="PB┃ KTV INDIA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e6db83893de990ab.png" group-title="ASIA┃ PUNJABI" tvg-chno="19213" tvg-type="video",PB┃ KTV INDIA
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908621&extension=ts&play_token=rQyuGuYTSP
+#EXTINF:-1 tvg-id="" tvg-name="PB┃ LIVE PUNJABI HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8065ccbb8084bde1.png" group-title="ASIA┃ PUNJABI" tvg-chno="19214" tvg-type="video",PB┃ LIVE PUNJABI HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908615&extension=ts&play_token=ztQVaH4RYb
+#EXTINF:-1 tvg-id="" tvg-name="PB┃ LIVING INDIA NEWS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e7125eac04a4c902.png" group-title="ASIA┃ PUNJABI" tvg-chno="19215" tvg-type="video",PB┃ LIVING INDIA NEWS
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908648&extension=ts&play_token=OV0di1zBqa
+#EXTINF:-1 tvg-id="" tvg-name="PB┃ MAHA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2fc9c46b0067534c.png" group-title="ASIA┃ PUNJABI" tvg-chno="19216" tvg-type="video",PB┃ MAHA
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908640&extension=ts&play_token=hph7fX8SK7
+#EXTINF:-1 tvg-id="" tvg-name="PB┃ MANORANJAN MOVIES" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ac4b65a8e43af4c1.png" group-title="ASIA┃ PUNJABI" tvg-chno="19217" tvg-type="video",PB┃ MANORANJAN MOVIES
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908625&extension=ts&play_token=d3pv2JFeKr
+#EXTINF:-1 tvg-id="" tvg-name="PB┃ MANORANJAN TV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d7b0ee4d6e1b7465.png" group-title="ASIA┃ PUNJABI" tvg-chno="19218" tvg-type="video",PB┃ MANORANJAN TV
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908626&extension=ts&play_token=VKHUQE6HFT
+#EXTINF:-1 tvg-id="" tvg-name="PB┃ MH1 MUSIC" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3131127dc4a249da.png" group-title="ASIA┃ PUNJABI" tvg-chno="19219" tvg-type="video",PB┃ MH1 MUSIC
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908627&extension=ts&play_token=Fb6WA1jBED
+#EXTINF:-1 tvg-id="" tvg-name="PB┃ MH1 NEWS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_bcf20ea411f202c2.png" group-title="ASIA┃ PUNJABI" tvg-chno="19220" tvg-type="video",PB┃ MH1 NEWS
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908628&extension=ts&play_token=RnwNQkIJGJ
+#EXTINF:-1 tvg-id="" tvg-name="PB┃ MH1 SHRADDHA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f967a9e24464faeb.png" group-title="ASIA┃ PUNJABI" tvg-chno="19221" tvg-type="video",PB┃ MH1 SHRADDHA
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908629&extension=ts&play_token=P4DgKUpbAW
+#EXTINF:-1 tvg-id="" tvg-name="PB┃ NEWS 18 PUNJAB HARYANA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c5673a6c20e4e1c3.png" group-title="ASIA┃ PUNJABI" tvg-chno="19222" tvg-type="video",PB┃ NEWS 18 PUNJAB HARYANA
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908630&extension=ts&play_token=TQonm9pShn
+#EXTINF:-1 tvg-id="" tvg-name="PB┃ PCHS TV HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_902851881c0d3e10.png" group-title="ASIA┃ PUNJABI" tvg-chno="19223" tvg-type="video",PB┃ PCHS TV HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908647&extension=ts&play_token=lnE8qmg37U
+#EXTINF:-1 tvg-id="" tvg-name="PB┃ PITAARA TV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3095791a6c11f612.png" group-title="ASIA┃ PUNJABI" tvg-chno="19224" tvg-type="video",PB┃ PITAARA TV
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908631&extension=ts&play_token=bF2PW0YktR
+#EXTINF:-1 tvg-id="" tvg-name="PB┃ PRIME ASIA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1a1d35b7ff2eccd9.png" group-title="ASIA┃ PUNJABI" tvg-chno="19225" tvg-type="video",PB┃ PRIME ASIA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908632&extension=ts&play_token=DVm4OKmHr6
+#EXTINF:-1 tvg-id="" tvg-name="PB┃ PTC CHAKDE" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_79630c05e0a12468.png" group-title="ASIA┃ PUNJABI" tvg-chno="19226" tvg-type="video",PB┃ PTC CHAKDE
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908633&extension=ts&play_token=F8XlK0SqWL
+#EXTINF:-1 tvg-id="" tvg-name="PB┃ PTC GOLD TV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2839938b44ff28d7.png" group-title="ASIA┃ PUNJABI" tvg-chno="19227" tvg-type="video",PB┃ PTC GOLD TV
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908613&extension=ts&play_token=lKfcIMRZF4
+#EXTINF:-1 tvg-id="" tvg-name="PB┃ PTC NEWS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_13a38e2fd48d8a7f.png" group-title="ASIA┃ PUNJABI" tvg-chno="19228" tvg-type="video",PB┃ PTC NEWS
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908634&extension=ts&play_token=VFgrNRK7Wj
+#EXTINF:-1 tvg-id="" tvg-name="PB┃ PTC PUNJABI" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0025b6a05a1b5f13.png" group-title="ASIA┃ PUNJABI" tvg-chno="19229" tvg-type="video",PB┃ PTC PUNJABI
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908616&extension=ts&play_token=5H4nJvK88M
+#EXTINF:-1 tvg-id="" tvg-name="PB┃ PTC PUNJABI" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0025b6a05a1b5f13.png" group-title="ASIA┃ PUNJABI" tvg-chno="19230" tvg-type="video",PB┃ PTC PUNJABI
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908635&extension=ts&play_token=7WqLuCVCVL
+#EXTINF:-1 tvg-id="" tvg-name="PB┃ PTC SIMRAN" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_bfa0b7e756605f49.png" group-title="ASIA┃ PUNJABI" tvg-chno="19231" tvg-type="video",PB┃ PTC SIMRAN
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908612&extension=ts&play_token=JXdX5K6KZ8
+#EXTINF:-1 tvg-id="" tvg-name="PB┃ PUNJABI TV HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_dd51e8db6fb19905.png" group-title="ASIA┃ PUNJABI" tvg-chno="19232" tvg-type="video",PB┃ PUNJABI TV HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908618&extension=ts&play_token=PP5Rdfrekl
+#EXTINF:-1 tvg-id="" tvg-name="PB┃ SANJHA TV HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6a1b78e3753a0751.png" group-title="ASIA┃ PUNJABI" tvg-chno="19233" tvg-type="video",PB┃ SANJHA TV HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908636&extension=ts&play_token=z1Jsdhr2LQ
+#EXTINF:-1 tvg-id="" tvg-name="PB┃ SSTV HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_71571718655dabec.png" group-title="ASIA┃ PUNJABI" tvg-chno="19234" tvg-type="video",PB┃ SSTV HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908637&extension=ts&play_token=wamOXNio6x
+#EXTINF:-1 tvg-id="" tvg-name="PB┃ TATA SKY PUNJAB DE RANG" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8df0a6b8866ed94f.png" group-title="ASIA┃ PUNJABI" tvg-chno="19235" tvg-type="video",PB┃ TATA SKY PUNJAB DE RANG
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908641&extension=ts&play_token=shD8YemE4i
+#EXTINF:-1 tvg-id="" tvg-name="PB┃ TV PUNJAB HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_842a2cc217a12d2e.png" group-title="ASIA┃ PUNJABI" tvg-chno="19236" tvg-type="video",PB┃ TV PUNJAB HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908619&extension=ts&play_token=CVTz5xN5X1
+#EXTINF:-1 tvg-id="" tvg-name="PB┃ VISION PUNJAB GURBANI HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_9090ea08a99f753f.png" group-title="ASIA┃ PUNJABI" tvg-chno="19237" tvg-type="video",PB┃ VISION PUNJAB GURBANI HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908620&extension=ts&play_token=6dhuWG0t7N
+#EXTINF:-1 tvg-id="" tvg-name="PB┃ ZEE PUNJAB HARYANA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_db48a1387ac8cd08.png" group-title="ASIA┃ PUNJABI" tvg-chno="19238" tvg-type="video",PB┃ ZEE PUNJAB HARYANA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908638&extension=ts&play_token=p7BPRxeFRy
+#EXTINF:-1 tvg-id="" tvg-name="PB┃ ZEE PUNJABI" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a5b3f493fad64ca4.png" group-title="ASIA┃ PUNJABI" tvg-chno="19239" tvg-type="video",PB┃ ZEE PUNJABI
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908639&extension=ts&play_token=5PF5vpWOBI
+#EXTINF:-1 tvg-id="" tvg-name="BANGLA┃ MY CINEMA TV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_89b79dd9797e8a8a.png" group-title="ASIA┃ BANGLA" tvg-chno="19351" tvg-type="video",BANGLA┃ MY CINEMA TV
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=883575&extension=ts&play_token=O9iAUfN9Vu
+#EXTINF:-1 tvg-id="" tvg-name="BANGLA┃ AAKAASH BANGLA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3dbd52ea862c3713.png" group-title="ASIA┃ BANGLA" tvg-chno="19352" tvg-type="video",BANGLA┃ AAKAASH BANGLA
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908658&extension=ts&play_token=vmbcyqhKWF
+#EXTINF:-1 tvg-id="" tvg-name="BANGLA┃ ABP ANANDA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d8238c19b633a97d.png" group-title="ASIA┃ BANGLA" tvg-chno="19353" tvg-type="video",BANGLA┃ ABP ANANDA
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908659&extension=ts&play_token=uJFj2s1tif
+#EXTINF:-1 tvg-id="" tvg-name="BANGLA┃ ANANDA TV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3368f4d972c00acd.png" group-title="ASIA┃ BANGLA" tvg-chno="19354" tvg-type="video",BANGLA┃ ANANDA TV
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908683&extension=ts&play_token=MrJalsqY7M
+#EXTINF:-1 tvg-id="" tvg-name="BANGLA┃ ATN BANGLA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1eb4c4d28ac2c23a.png" group-title="ASIA┃ BANGLA" tvg-chno="19355" tvg-type="video",BANGLA┃ ATN BANGLA
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908652&extension=ts&play_token=z7puCnxhrF
+#EXTINF:-1 tvg-id="" tvg-name="BANGLA┃ ATN BANGLA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1eb4c4d28ac2c23a.png" group-title="ASIA┃ BANGLA" tvg-chno="19356" tvg-type="video",BANGLA┃ ATN BANGLA
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908660&extension=ts&play_token=wj0UsgrS5t
+#EXTINF:-1 tvg-id="" tvg-name="BANGLA┃ ATN BANGLA USA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1eb4c4d28ac2c23a.png" group-title="ASIA┃ BANGLA" tvg-chno="19357" tvg-type="video",BANGLA┃ ATN BANGLA USA
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908677&extension=ts&play_token=IZCU8FMcHW
+#EXTINF:-1 tvg-id="" tvg-name="BANGLA┃ ATN NEWS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_94e158136af7780f.png" group-title="ASIA┃ BANGLA" tvg-chno="19358" tvg-type="video",BANGLA┃ ATN NEWS
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908661&extension=ts&play_token=aI7kA1IHAW
+#EXTINF:-1 tvg-id="" tvg-name="BANGLA┃ BTV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_59c7a15d0ad572c7.png" group-title="ASIA┃ BANGLA" tvg-chno="19359" tvg-type="video",BANGLA┃ BTV
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908663&extension=ts&play_token=e7dtFwdtBA
+#EXTINF:-1 tvg-id="" tvg-name="BANGLA┃ BTV WORLD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_5bbd151dcdc99777.png" group-title="ASIA┃ BANGLA" tvg-chno="19360" tvg-type="video",BANGLA┃ BTV WORLD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908662&extension=ts&play_token=GwSOnKXQ4a
+#EXTINF:-1 tvg-id="" tvg-name="BANGLA┃ CHANNEL S" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d66b2ea7aa00c3f5.png" group-title="ASIA┃ BANGLA" tvg-chno="19361" tvg-type="video",BANGLA┃ CHANNEL S
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908650&extension=ts&play_token=UDQ32e67HE
+#EXTINF:-1 tvg-id="" tvg-name="BANGLA┃ CHANNEL S" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d66b2ea7aa00c3f5.png" group-title="ASIA┃ BANGLA" tvg-chno="19362" tvg-type="video",BANGLA┃ CHANNEL S
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908664&extension=ts&play_token=hG4djj7IO7
+#EXTINF:-1 tvg-id="" tvg-name="BANGLA┃ COLORS BANGLA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ab9dd1b679b75dba.png" group-title="ASIA┃ BANGLA" tvg-chno="19363" tvg-type="video",BANGLA┃ COLORS BANGLA
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908665&extension=ts&play_token=iULb1QKRDU
+#EXTINF:-1 tvg-id="" tvg-name="BANGLA┃ COLORS BANGLA FHD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_7a980443837f9b87.png" group-title="ASIA┃ BANGLA" tvg-chno="19364" tvg-type="video",BANGLA┃ COLORS BANGLA FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908654&extension=ts&play_token=iYcRN9B8OD
+#EXTINF:-1 tvg-id="" tvg-name="BANGLA┃ DD BANGLA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_872df00139694891.png" group-title="ASIA┃ BANGLA" tvg-chno="19365" tvg-type="video",BANGLA┃ DD BANGLA
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908666&extension=ts&play_token=vCp7LeXYmF
+#EXTINF:-1 tvg-id="" tvg-name="BANGLA┃ DEEPTO TV HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_98512cfc0b55ce64.png" group-title="ASIA┃ BANGLA" tvg-chno="19366" tvg-type="video",BANGLA┃ DEEPTO TV HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908678&extension=ts&play_token=9IaIVvhNfl
+#EXTINF:-1 tvg-id="" tvg-name="BANGLA┃ DHOOM MUSIC" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_9214205d209bf2d4.png" group-title="ASIA┃ BANGLA" tvg-chno="19367" tvg-type="video",BANGLA┃ DHOOM MUSIC
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908667&extension=ts&play_token=rKy0FGlk5H
+#EXTINF:-1 tvg-id="" tvg-name="BANGLA┃ DISCOVERY HD BENGALI" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_7abeebe9011b8edd.png" group-title="ASIA┃ BANGLA" tvg-chno="19368" tvg-type="video",BANGLA┃ DISCOVERY HD BENGALI
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908684&extension=ts&play_token=FVWclfXFvb
+#EXTINF:-1 tvg-id="" tvg-name="BANGLA┃ ENTER 10 BANGLA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_251800a7a55bbe42.png" group-title="ASIA┃ BANGLA" tvg-chno="19369" tvg-type="video",BANGLA┃ ENTER 10 BANGLA
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908687&extension=ts&play_token=7wV1KJqbjP
+#EXTINF:-1 tvg-id="" tvg-name="BANGLA┃ ETV BANGLA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_126284b614b9f30b.png" group-title="ASIA┃ BANGLA" tvg-chno="19370" tvg-type="video",BANGLA┃ ETV BANGLA
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908668&extension=ts&play_token=gSbjrJJd5L
+#EXTINF:-1 tvg-id="" tvg-name="BANGLA┃ iTV UK" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6d8571966f4b9010.png" group-title="ASIA┃ BANGLA" tvg-chno="19371" tvg-type="video",BANGLA┃ iTV UK
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908686&extension=ts&play_token=MzO7oiXVYA
+#EXTINF:-1 tvg-id="" tvg-name="BANGLA┃ JALSHA MOVIES FHD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4515386e50423d1e.png" group-title="ASIA┃ BANGLA" tvg-chno="19372" tvg-type="video",BANGLA┃ JALSHA MOVIES FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908656&extension=ts&play_token=FhXcIhBxQN
+#EXTINF:-1 tvg-id="" tvg-name="BANGLA┃ KTV BANGLA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_341c433957513cc8.png" group-title="ASIA┃ BANGLA" tvg-chno="19373" tvg-type="video",BANGLA┃ KTV BANGLA
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908673&extension=ts&play_token=jlV3EuXo0H
+#EXTINF:-1 tvg-id="" tvg-name="BANGLA┃ NEWS 24 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d9e8579935b11b99.png" group-title="ASIA┃ BANGLA" tvg-chno="19374" tvg-type="video",BANGLA┃ NEWS 24 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908679&extension=ts&play_token=uSuRDpvzEJ
+#EXTINF:-1 tvg-id="" tvg-name="BANGLA┃ NEWS TIME" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4e05f00cf67976df.png" group-title="ASIA┃ BANGLA" tvg-chno="19375" tvg-type="video",BANGLA┃ NEWS TIME
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908669&extension=ts&play_token=pfj4LNGmzC
+#EXTINF:-1 tvg-id="" tvg-name="BANGLA┃ NTV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6bca21ef5eae7217.png" group-title="ASIA┃ BANGLA" tvg-chno="19376" tvg-type="video",BANGLA┃ NTV
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908651&extension=ts&play_token=jk90jkNeVp
+#EXTINF:-1 tvg-id="" tvg-name="BANGLA┃ NTV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6bca21ef5eae7217.png" group-title="ASIA┃ BANGLA" tvg-chno="19377" tvg-type="video",BANGLA┃ NTV
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908670&extension=ts&play_token=070SFZ5jlW
+#EXTINF:-1 tvg-id="" tvg-name="BANGLA┃ RUPOSHI BANGLA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_9532b598f82dd1b5.png" group-title="ASIA┃ BANGLA" tvg-chno="19378" tvg-type="video",BANGLA┃ RUPOSHI BANGLA
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908671&extension=ts&play_token=CEWCadLphD
+#EXTINF:-1 tvg-id="" tvg-name="BANGLA┃ SANGEET BANGLA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_94ef01e4cd592efe.png" group-title="ASIA┃ BANGLA" tvg-chno="19379" tvg-type="video",BANGLA┃ SANGEET BANGLA
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908672&extension=ts&play_token=Bi3G2cNNwF
+#EXTINF:-1 tvg-id="" tvg-name="BANGLA┃ SONY AATH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8ca1809c1b64d401.png" group-title="ASIA┃ BANGLA" tvg-chno="19380" tvg-type="video",BANGLA┃ SONY AATH
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908674&extension=ts&play_token=ZqMWJ09vQ0
+#EXTINF:-1 tvg-id="" tvg-name="BANGLA┃ STAR JALSHA+" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_388cac56e19a432f.png" group-title="ASIA┃ BANGLA" tvg-chno="19381" tvg-type="video",BANGLA┃ STAR JALSHA+
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908657&extension=ts&play_token=po1Wsg1omd
+#EXTINF:-1 tvg-id="" tvg-name="BANGLA┃ STAR JALSHA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_87e336fc563e9c50.png" group-title="ASIA┃ BANGLA" tvg-chno="19382" tvg-type="video",BANGLA┃ STAR JALSHA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908682&extension=ts&play_token=rnmLElC23M
+#EXTINF:-1 tvg-id="" tvg-name="BANGLA┃ STAR JALSHA MOVIES" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f66b7a1f15d1412f.png" group-title="ASIA┃ BANGLA" tvg-chno="19383" tvg-type="video",BANGLA┃ STAR JALSHA MOVIES
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908675&extension=ts&play_token=NkmgNACRp5
+#EXTINF:-1 tvg-id="" tvg-name="BANGLA┃ SUN BANGLA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_09d8113b38d7a020.png" group-title="ASIA┃ BANGLA" tvg-chno="19384" tvg-type="video",BANGLA┃ SUN BANGLA
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908685&extension=ts&play_token=ybBAfqK8B9
+#EXTINF:-1 tvg-id="" tvg-name="BANGLA┃ TIME TELEVISION" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_bb47c23aced41ef1.png" group-title="ASIA┃ BANGLA" tvg-chno="19385" tvg-type="video",BANGLA┃ TIME TELEVISION
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908676&extension=ts&play_token=ZtvVLacAyQ
+#EXTINF:-1 tvg-id="" tvg-name="BANGLA┃ T SPORTS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_7ba6c615ea7c4c6e.png" group-title="ASIA┃ BANGLA" tvg-chno="19386" tvg-type="video",BANGLA┃ T SPORTS
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908649&extension=ts&play_token=cJfGjD2yGS
+#EXTINF:-1 tvg-id="" tvg-name="BANGLA┃ UTV ONE" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_9d4ace8d8bb21217.png" group-title="ASIA┃ BANGLA" tvg-chno="19387" tvg-type="video",BANGLA┃ UTV ONE
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908653&extension=ts&play_token=bv1JMr1ITq
+#EXTINF:-1 tvg-id="" tvg-name="BANGLA┃ ZEE 24 GHANTA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_44df9841416e0bb5.png" group-title="ASIA┃ BANGLA" tvg-chno="19388" tvg-type="video",BANGLA┃ ZEE 24 GHANTA
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908655&extension=ts&play_token=mHyGqEPQk5
+#EXTINF:-1 tvg-id="" tvg-name="BANGLA┃ ZEE BANGLA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e15f44600daa41b5.png" group-title="ASIA┃ BANGLA" tvg-chno="19389" tvg-type="video",BANGLA┃ ZEE BANGLA
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908680&extension=ts&play_token=hN0XdCx3XE
+#EXTINF:-1 tvg-id="" tvg-name="BANGLA┃ ZEE BANGLA HD (Back-Up)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3cfa4e9a33589bb8.png" group-title="ASIA┃ BANGLA" tvg-chno="19390" tvg-type="video",BANGLA┃ ZEE BANGLA HD (Back-Up)
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=908681&extension=ts&play_token=hI5exdZvAz
+#EXTINF:-1 tvg-id="" tvg-name="BHOJPURI┃ DANGAL" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_eba9ba6ef2d5866b.png" group-title="ASIA┃ BHOJPURI" tvg-chno="19391" tvg-type="video",BHOJPURI┃ DANGAL
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373303&extension=ts&play_token=z5MruLWrTR
+#EXTINF:-1 tvg-id="" tvg-name="BHOJPURI┃ BHOJPURI CINEMA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_18a08e07542adab3.png" group-title="ASIA┃ BHOJPURI" tvg-chno="19392" tvg-type="video",BHOJPURI┃ BHOJPURI CINEMA
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373302&extension=ts&play_token=iqJIuTdvFR
+#EXTINF:-1 tvg-id="" tvg-name="BHOJPURI┃ B4U BHOJPURI SD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_bc1c428b3e78d32e.png" group-title="ASIA┃ BHOJPURI" tvg-chno="19393" tvg-type="video",BHOJPURI┃ B4U BHOJPURI SD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373301&extension=ts&play_token=gf5NmieEf0
+#EXTINF:-1 tvg-id="" tvg-name="ENGLISH┃ AND FLIX HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_5c524ad829000107.png" group-title="ASIA┃ ENGLISH" tvg-chno="19394" tvg-type="video",ENGLISH┃ AND FLIX HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373343&extension=ts&play_token=rp6CA1CZjo
+#EXTINF:-1 tvg-id="" tvg-name="ENGLISH┃ AND PRIVE HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f7597e9c68e1c86d.png" group-title="ASIA┃ ENGLISH" tvg-chno="19395" tvg-type="video",ENGLISH┃ AND PRIVE HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373342&extension=ts&play_token=dzBfVwIGWL
+#EXTINF:-1 tvg-id="" tvg-name="ENGLISH┃ BLOOMBERG INDIA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d1b2e50f3ccd5338.png" group-title="ASIA┃ ENGLISH" tvg-chno="19396" tvg-type="video",ENGLISH┃ BLOOMBERG INDIA
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373341&extension=ts&play_token=MXv2QRfViB
+#EXTINF:-1 tvg-id="" tvg-name="ENGLISH┃ CARTOON NETWORK" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0d34379cd3905dad.png" group-title="ASIA┃ ENGLISH" tvg-chno="19397" tvg-type="video",ENGLISH┃ CARTOON NETWORK
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373340&extension=ts&play_token=QRQG53MAt7
+#EXTINF:-1 tvg-id="" tvg-name="ENGLISH┃ CNBC TV18 NEWS HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b81d7594d99ae1a3.png" group-title="ASIA┃ ENGLISH" tvg-chno="19398" tvg-type="video",ENGLISH┃ CNBC TV18 NEWS HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373339&extension=ts&play_token=xQrUYyZGLp
+#EXTINF:-1 tvg-id="" tvg-name="ENGLISH┃ COLORS INFINITY HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a8066614f553efc8.png" group-title="ASIA┃ ENGLISH" tvg-chno="19399" tvg-type="video",ENGLISH┃ COLORS INFINITY HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373338&extension=ts&play_token=WQopyBUQ94
+#EXTINF:-1 tvg-id="" tvg-name="ENGLISH┃ COMEDY CENTRAL HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a8a45407d0211f0c.png" group-title="ASIA┃ ENGLISH" tvg-chno="19400" tvg-type="video",ENGLISH┃ COMEDY CENTRAL HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373337&extension=ts&play_token=Se1vCJVv5P
+#EXTINF:-1 tvg-id="" tvg-name="ENGLISH┃ DISNEY INTERNATIONAL HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6f785b2044aef14f.png" group-title="ASIA┃ ENGLISH" tvg-chno="19401" tvg-type="video",ENGLISH┃ DISNEY INTERNATIONAL HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373336&extension=ts&play_token=8J594pEXNx
+#EXTINF:-1 tvg-id="" tvg-name="ENGLISH┃ DISNEY XD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c482bf6d73314efe.png" group-title="ASIA┃ ENGLISH" tvg-chno="19402" tvg-type="video",ENGLISH┃ DISNEY XD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373335&extension=ts&play_token=qz0Kun569E
+#EXTINF:-1 tvg-id="" tvg-name="ENGLISH┃ ET NOW HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_892af3d5f4c9ad56.png" group-title="ASIA┃ ENGLISH" tvg-chno="19403" tvg-type="video",ENGLISH┃ ET NOW HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373334&extension=ts&play_token=2iWBN8EeoM
+#EXTINF:-1 tvg-id="" tvg-name="ENGLISH┃ FOX LIFE HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_9748f0db6e3e5484.png" group-title="ASIA┃ ENGLISH" tvg-chno="19404" tvg-type="video",ENGLISH┃ FOX LIFE HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373333&extension=ts&play_token=7s6w4jTqEr
+#EXTINF:-1 tvg-id="" tvg-name="ENGLISH┃ HBO INDIA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c2a13609aad2aff8.png" group-title="ASIA┃ ENGLISH" tvg-chno="19405" tvg-type="video",ENGLISH┃ HBO INDIA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373332&extension=ts&play_token=Uan3Fajy5i
+#EXTINF:-1 tvg-id="" tvg-name="ENGLISH┃ HISTORY TV 18 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4b93e7e6463c2e3a.png" group-title="ASIA┃ ENGLISH" tvg-chno="19406" tvg-type="video",ENGLISH┃ HISTORY TV 18 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373331&extension=ts&play_token=jNW8tqsJNY
+#EXTINF:-1 tvg-id="" tvg-name="ENGLISH┃ MN PLUS HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_7b2ba73d36c04b3b.png" group-title="ASIA┃ ENGLISH" tvg-chno="19407" tvg-type="video",ENGLISH┃ MN PLUS HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373330&extension=ts&play_token=wn2oftIOmN
+#EXTINF:-1 tvg-id="" tvg-name="ENGLISH┃ MNX HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3d51cfb374dbec71.png" group-title="ASIA┃ ENGLISH" tvg-chno="19408" tvg-type="video",ENGLISH┃ MNX HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373329&extension=ts&play_token=2f0W3iBjFE
+#EXTINF:-1 tvg-id="" tvg-name="ENGLISH┃ MOVIES NOW HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1a935e7772b302f5.png" group-title="ASIA┃ ENGLISH" tvg-chno="19409" tvg-type="video",ENGLISH┃ MOVIES NOW HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373328&extension=ts&play_token=9PLxtqqRNz
+#EXTINF:-1 tvg-id="" tvg-name="ENGLISH┃ ANIMAL PLANET WORLD HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_9b1684b6518e6ed0.png" group-title="ASIA┃ ENGLISH" tvg-chno="19410" tvg-type="video",ENGLISH┃ ANIMAL PLANET WORLD HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373327&extension=ts&play_token=eqICbwSDWH
+#EXTINF:-1 tvg-id="" tvg-name="ENGLISH┃ DISCOVERY WORLD HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e139ff3c9fa5222e.png" group-title="ASIA┃ ENGLISH" tvg-chno="19411" tvg-type="video",ENGLISH┃ DISCOVERY WORLD HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373326&extension=ts&play_token=lNWFscLO7b
+#EXTINF:-1 tvg-id="" tvg-name="ENGLISH┃ NAT GEO WILD HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_591f20dd5b2a0351.png" group-title="ASIA┃ ENGLISH" tvg-chno="19412" tvg-type="video",ENGLISH┃ NAT GEO WILD HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373325&extension=ts&play_token=R6Y49SYCeq
+#EXTINF:-1 tvg-id="" tvg-name="ENGLISH┃ NATIONAL GEOGRAPHIC HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_772b3f73e62dfdcc.png" group-title="ASIA┃ ENGLISH" tvg-chno="19413" tvg-type="video",ENGLISH┃ NATIONAL GEOGRAPHIC HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373324&extension=ts&play_token=n36MZzpMMO
+#EXTINF:-1 tvg-id="" tvg-name="ENGLISH┃ NAT GEO ENGLISH HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_179586bc6f51a0ed.png" group-title="ASIA┃ ENGLISH" tvg-chno="19414" tvg-type="video",ENGLISH┃ NAT GEO ENGLISH HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373323&extension=ts&play_token=SfWdaznLO9
+#EXTINF:-1 tvg-id="" tvg-name="ENGLISH┃ NEWS X" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_fde56e66c97bf997.png" group-title="ASIA┃ ENGLISH" tvg-chno="19415" tvg-type="video",ENGLISH┃ NEWS X
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373322&extension=ts&play_token=n0VQy0SUc7
+#EXTINF:-1 tvg-id="" tvg-name="ENGLISH┃ SONY BBC EARTH ENGLISH HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b919d201ab59b291.png" group-title="ASIA┃ ENGLISH" tvg-chno="19416" tvg-type="video",ENGLISH┃ SONY BBC EARTH ENGLISH HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373321&extension=ts&play_token=ctFCOuZCTT
+#EXTINF:-1 tvg-id="" tvg-name="ENGLISH┃ STAR MOVIES SELECT HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_227f6062f78ac7c3.png" group-title="ASIA┃ ENGLISH" tvg-chno="19417" tvg-type="video",ENGLISH┃ STAR MOVIES SELECT HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373320&extension=ts&play_token=hEAlNspcTA
+#EXTINF:-1 tvg-id="" tvg-name="ENGLISH┃ STAR WORLD PREMIER HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c50e0e420ac39076.png" group-title="ASIA┃ ENGLISH" tvg-chno="19418" tvg-type="video",ENGLISH┃ STAR WORLD PREMIER HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373319&extension=ts&play_token=CRl0X88d4T
+#EXTINF:-1 tvg-id="" tvg-name="ENGLISH┃ THE Q YOU HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4783dbcd96965e1c.png" group-title="ASIA┃ ENGLISH" tvg-chno="19419" tvg-type="video",ENGLISH┃ THE Q YOU HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373318&extension=ts&play_token=54k1JaeSBg
+#EXTINF:-1 tvg-id="" tvg-name="ENGLISH┃ TIMES NOW NEWS HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a4f5d4b78806d46c.png" group-title="ASIA┃ ENGLISH" tvg-chno="19420" tvg-type="video",ENGLISH┃ TIMES NOW NEWS HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373317&extension=ts&play_token=UpR4KDlRYl
+#EXTINF:-1 tvg-id="" tvg-name="ENGLISH┃ TLC WORLD HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_83650b33c8007a7e.png" group-title="ASIA┃ ENGLISH" tvg-chno="19421" tvg-type="video",ENGLISH┃ TLC WORLD HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373316&extension=ts&play_token=lTOpqTSl9L
+#EXTINF:-1 tvg-id="" tvg-name="ENGLISH┃ TRAVEL XP HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8038e31c5fec2d7e.png" group-title="ASIA┃ ENGLISH" tvg-chno="19422" tvg-type="video",ENGLISH┃ TRAVEL XP HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373315&extension=ts&play_token=SMaErsWe1l
+#EXTINF:-1 tvg-id="" tvg-name="ENGLISH┃ VH1 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_85810a19de153561.png" group-title="ASIA┃ ENGLISH" tvg-chno="19423" tvg-type="video",ENGLISH┃ VH1 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373314&extension=ts&play_token=ZWDe27kLwn
+#EXTINF:-1 tvg-id="" tvg-name="ENGLISH┃ WARNER BROS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d4ccc52c7326c677.png" group-title="ASIA┃ ENGLISH" tvg-chno="19424" tvg-type="video",ENGLISH┃ WARNER BROS
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373313&extension=ts&play_token=vadY2ikdKR
+#EXTINF:-1 tvg-id="" tvg-name="ENGLISH┃ ZEE CAFE HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_53a6ae6e7695b772.png" group-title="ASIA┃ ENGLISH" tvg-chno="19425" tvg-type="video",ENGLISH┃ ZEE CAFE HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373312&extension=ts&play_token=vITb6Hu1p4
+#EXTINF:-1 tvg-id="" tvg-name="ENGLISH┃ DISCOVERY SCIENCE" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6ba7bd9b550ccd6.png" group-title="ASIA┃ ENGLISH" tvg-chno="19426" tvg-type="video",ENGLISH┃ DISCOVERY SCIENCE
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373311&extension=ts&play_token=Juza0cmYNW
+#EXTINF:-1 tvg-id="" tvg-name="ENGLISH┃ DISCOVERY KIDS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b63800a3da6c3221.png" group-title="ASIA┃ ENGLISH" tvg-chno="19427" tvg-type="video",ENGLISH┃ DISCOVERY KIDS
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373310&extension=ts&play_token=rCs6AJYjhU
+#EXTINF:-1 tvg-id="" tvg-name="ENGLISH┃ DISCOVERY TURBO" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c6464ac4c7f22131.png" group-title="ASIA┃ ENGLISH" tvg-chno="19428" tvg-type="video",ENGLISH┃ DISCOVERY TURBO
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373309&extension=ts&play_token=VmkrAJ3FDj
+#EXTINF:-1 tvg-id="" tvg-name="ENGLISH┃ CNN NEWS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ce4c358d954162e7.png" group-title="ASIA┃ ENGLISH" tvg-chno="19429" tvg-type="video",ENGLISH┃ CNN NEWS
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373308&extension=ts&play_token=avYdhy3uY2
+#EXTINF:-1 tvg-id="" tvg-name="ENGLISH┃ ALJAZEERA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b69fd2608757f663.png" group-title="ASIA┃ ENGLISH" tvg-chno="19430" tvg-type="video",ENGLISH┃ ALJAZEERA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373307&extension=ts&play_token=NfjyfhrHCx
+#EXTINF:-1 tvg-id="" tvg-name="ENGLISH┃ ANIMAL PLANET HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_9b1684b6518e6ed0.png" group-title="ASIA┃ ENGLISH" tvg-chno="19431" tvg-type="video",ENGLISH┃ ANIMAL PLANET HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373306&extension=ts&play_token=EaKYfZ3lzp
+#EXTINF:-1 tvg-id="" tvg-name="ENGLISH┃ WION NEWS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_224f4f022b1e32c8.png" group-title="ASIA┃ ENGLISH" tvg-chno="19432" tvg-type="video",ENGLISH┃ WION NEWS
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373305&extension=ts&play_token=vXw5f05mwf
+#EXTINF:-1 tvg-id="" tvg-name="ENGLISH┃ STAR MOVIES HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_7c885304f50c1db2.png" group-title="ASIA┃ ENGLISH" tvg-chno="19433" tvg-type="video",ENGLISH┃ STAR MOVIES HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=373304&extension=ts&play_token=rFW3d8HGPu
