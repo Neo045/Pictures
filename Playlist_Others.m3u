@@ -1,1 +1,928 @@
-hlw
+#EXTM3U
+#EXTINF:-1 tvg-id="" tvg-name="DUBBED┃ ACTION DIGIPLEX CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_40119fd6bdc10d5a.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18287" tvg-type="video",DUBBED┃ ACTION DIGIPLEX CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431905&extension=ts&play_token=jxdtS02MNb
+#EXTINF:-1 tvg-id="" tvg-name="DUBBED┃ AD-WISE MEDIA ACTION CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f2ca4bf824583da6.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18288" tvg-type="video",DUBBED┃ AD-WISE MEDIA ACTION CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431906&extension=ts&play_token=bbX9xcP15P
+#EXTINF:-1 tvg-id="" tvg-name="DUBBED┃ CINEBOX PICTURES CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_49f0826df53e62c4.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18289" tvg-type="video",DUBBED┃ CINEBOX PICTURES CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431910&extension=ts&play_token=5PV0HMAoNu
+#EXTINF:-1 tvg-id="" tvg-name="DUBBED┃ DJR RECORDS DUBBED CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4a66f455a94582a5.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18290" tvg-type="video",DUBBED┃ DJR RECORDS DUBBED CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431907&extension=ts&play_token=WfBz59T8jC
+#EXTINF:-1 tvg-id="" tvg-name="DUBBED┃ PEN ACTION CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a78316fdc2c9bb44.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18291" tvg-type="video",DUBBED┃ PEN ACTION CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431904&extension=ts&play_token=zF5Cp1uIiO
+#EXTINF:-1 tvg-id="" tvg-name="DUBBED┃ South Hindi Box Office Collection HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c0712da1261180ca.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18292" tvg-type="video",DUBBED┃ South Hindi Box Office Collection HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431911&extension=ts&play_token=3n6OmZBFqh
+#EXTINF:-1 tvg-id="" tvg-name="DUBBED┃ VENUS DUBBED CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a67c4ef7baf3729e.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18293" tvg-type="video",DUBBED┃ VENUS DUBBED CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431908&extension=ts&play_token=j19CfIodJ2
+#EXTINF:-1 tvg-id="" tvg-name="DUBBED┃ WAM CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_039bfa00523ede9d.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18294" tvg-type="video",DUBBED┃ WAM CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431909&extension=ts&play_token=gpgugyZqWX
+#EXTINF:-1 tvg-id="" tvg-name="ENGLISH┃HINDI┃ DUBBED 2023 MOVIES HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6b67ccb0f2b11ee0.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18295" tvg-type="video",ENGLISH┃HINDI┃ DUBBED 2023 MOVIES HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431970&extension=ts&play_token=7gFIrmRDTX
+#EXTINF:-1 tvg-id="" tvg-name="ENGLISH┃HINDI┃ Dubbed Box Office Collection HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ca104a9272540a94.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18296" tvg-type="video",ENGLISH┃HINDI┃ Dubbed Box Office Collection HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431980&extension=ts&play_token=IFTwoqVwzG
+#EXTINF:-1 tvg-id="" tvg-name="ENGLISH┃HINDI┃ DUBBED CLASSIC MOVIES 1 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_9755f214e6597ec7.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18297" tvg-type="video",ENGLISH┃HINDI┃ DUBBED CLASSIC MOVIES 1 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431914&extension=ts&play_token=xnW4smqdm5
+#EXTINF:-1 tvg-id="" tvg-name="ENGLISH┃HINDI┃ DUBBED LATTEST MOVIES 2 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e7248db09a7c868c.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18298" tvg-type="video",ENGLISH┃HINDI┃ DUBBED LATTEST MOVIES 2 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431931&extension=ts&play_token=kW66yu3FDd
+#EXTINF:-1 tvg-id="" tvg-name="ENGLISH┃HINDI┃ DUBBED MOVIES 1 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a336408a847673c4.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18299" tvg-type="video",ENGLISH┃HINDI┃ DUBBED MOVIES 1 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431912&extension=ts&play_token=fUdHKXcPDr
+#EXTINF:-1 tvg-id="" tvg-name="ENGLISH┃HINDI┃ DUBBED MOVIES 2 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6e29ac576dda0eb1.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18300" tvg-type="video",ENGLISH┃HINDI┃ DUBBED MOVIES 2 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431913&extension=ts&play_token=nrSrswKLrU
+#EXTINF:-1 tvg-id="" tvg-name="ENGLISH┃HINDI┃ DUBBED MOVIES 3 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_003b592609662c03.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18301" tvg-type="video",ENGLISH┃HINDI┃ DUBBED MOVIES 3 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431916&extension=ts&play_token=Rz0B8Lsx0e
+#EXTINF:-1 tvg-id="" tvg-name="ENGLISH┃HINDI┃ DUBBED MOVIES 4 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8e3a89ce5b9a829d.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18302" tvg-type="video",ENGLISH┃HINDI┃ DUBBED MOVIES 4 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431915&extension=ts&play_token=WsGfzx0qvp
+#EXTINF:-1 tvg-id="" tvg-name="ENGLISH┃HINDI┃ DUBBED MOVIES 5 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2bd487044896521f.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18303" tvg-type="video",ENGLISH┃HINDI┃ DUBBED MOVIES 5 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431917&extension=ts&play_token=DaQLxuxVTH
+#EXTINF:-1 tvg-id="" tvg-name="ENGLISH┃HINDI┃ DUBBED MOVIES 6 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1793412359773235.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18304" tvg-type="video",ENGLISH┃HINDI┃ DUBBED MOVIES 6 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431918&extension=ts&play_token=ZiYMi0nmYq
+#EXTINF:-1 tvg-id="" tvg-name="ENGLISH┃HINDI┃ DUBBED MOVIES 7 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c2fd21eebba48ea5.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18305" tvg-type="video",ENGLISH┃HINDI┃ DUBBED MOVIES 7 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431919&extension=ts&play_token=qnwvl7P6rT
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ ABHAY DEOL HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_72ed42e8445ada4a.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18306" tvg-type="video",HINDI┃ACTOR┃ ABHAY DEOL HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431634&extension=ts&play_token=iSRESl7mQE
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ ABHISHEK BACHCHAN HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_9ce24e3004d55231.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18307" tvg-type="video",HINDI┃ACTOR┃ ABHISHEK BACHCHAN HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431633&extension=ts&play_token=7lQB1ZjLgh
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ AFTAB SHIVDASANI HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_fe4aa60e253d9880.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18308" tvg-type="video",HINDI┃ACTOR┃ AFTAB SHIVDASANI HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431632&extension=ts&play_token=sxDfyQjcjT
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ AJAY DEVGAN HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_da80cce7392b00ee.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18309" tvg-type="video",HINDI┃ACTOR┃ AJAY DEVGAN HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431631&extension=ts&play_token=GgrTuL7Wtw
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ AKSHAY KUMAR HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_499ac7b945e726cd.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18310" tvg-type="video",HINDI┃ACTOR┃ AKSHAY KUMAR HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431630&extension=ts&play_token=cShM3iMjHO
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ AMIR KHAN HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_fb570e7e9d0657d9.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18311" tvg-type="video",HINDI┃ACTOR┃ AMIR KHAN HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431628&extension=ts&play_token=EHnNLtRk4n
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ AMITABH BACHCHAN HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d67cec7c0a9808b4.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18312" tvg-type="video",HINDI┃ACTOR┃ AMITABH BACHCHAN HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431589&extension=ts&play_token=a4MUkeCVJA
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ AMRISH PURI" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f424715a02da90dc.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18313" tvg-type="video",HINDI┃ACTOR┃ AMRISH PURI
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431293&extension=ts&play_token=ojWHdKGF1n
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ ANIL KAPOOR HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a7619fede7d330b5.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18314" tvg-type="video",HINDI┃ACTOR┃ ANIL KAPOOR HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431587&extension=ts&play_token=DiAb19MEAz
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ ANUPAM KHER HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_5583fc1c2824e410.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18315" tvg-type="video",HINDI┃ACTOR┃ ANUPAM KHER HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431536&extension=ts&play_token=G0jgMj9svi
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ ASHUTOSH RANA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e376144a71a27c44.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18316" tvg-type="video",HINDI┃ACTOR┃ ASHUTOSH RANA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431586&extension=ts&play_token=e8A2slCWTV
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ AYUSHMANN KHURRANA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ab55b6108b066e29.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18317" tvg-type="video",HINDI┃ACTOR┃ AYUSHMANN KHURRANA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431585&extension=ts&play_token=Q5p3fbRgrT
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ BHARAT BHUSHAN HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_9064ffbfbc1c0462.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18318" tvg-type="video",HINDI┃ACTOR┃ BHARAT BHUSHAN HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431295&extension=ts&play_token=RoMLcvYc4T
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ BOBBY DEOL HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1f7b8cc9af46ee7e.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18319" tvg-type="video",HINDI┃ACTOR┃ BOBBY DEOL HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431584&extension=ts&play_token=ob8ASsOO02
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ BOMAN IRANI HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_dddcf6f80b887672.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18320" tvg-type="video",HINDI┃ACTOR┃ BOMAN IRANI HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431583&extension=ts&play_token=FZonKyBGn5
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ DEV ANAND HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3843ec98574f94cd.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18321" tvg-type="video",HINDI┃ACTOR┃ DEV ANAND HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431294&extension=ts&play_token=R34hNla3eX
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ DHARMENDRA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_5a76c7871d24bbc8.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18322" tvg-type="video",HINDI┃ACTOR┃ DHARMENDRA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431582&extension=ts&play_token=2zntWhrVnF
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ DILIP KUMAR HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6b02677d33e73f04.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18323" tvg-type="video",HINDI┃ACTOR┃ DILIP KUMAR HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431581&extension=ts&play_token=oD2G841Dsz
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ EMRAAN HASHMI HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_fcf1733ec31b072f.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18324" tvg-type="video",HINDI┃ACTOR┃ EMRAAN HASHMI HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431542&extension=ts&play_token=v8YwDYew4w
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ FARHAN AKHTAR HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_13d75b6cf7654fbe.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18325" tvg-type="video",HINDI┃ACTOR┃ FARHAN AKHTAR HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431541&extension=ts&play_token=InP7ilGbhQ
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ FEROZ KHAN HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0e7e2bbc45531174.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18326" tvg-type="video",HINDI┃ACTOR┃ FEROZ KHAN HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431537&extension=ts&play_token=jhx5i8kzLV
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ GOVINDA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f0f7708ea9f418af.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18327" tvg-type="video",HINDI┃ACTOR┃ GOVINDA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431540&extension=ts&play_token=H7Aua1mlYc
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ GULSHAN GROVER HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_986415818dc47e4f.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18328" tvg-type="video",HINDI┃ACTOR┃ GULSHAN GROVER HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431539&extension=ts&play_token=5gBSvW7ESM
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ HRITHIK ROSHAN HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d4f973eaba340509.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18329" tvg-type="video",HINDI┃ACTOR┃ HRITHIK ROSHAN HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431538&extension=ts&play_token=cy5rCHs9W0
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ JACKIE SHROFF HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_21d299d10e778b07.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18330" tvg-type="video",HINDI┃ACTOR┃ JACKIE SHROFF HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431535&extension=ts&play_token=MzZ9bV6cM2
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ JOHN ABRAHAM HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a950d01a3f4c6d3c.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18331" tvg-type="video",HINDI┃ACTOR┃ JOHN ABRAHAM HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431497&extension=ts&play_token=nLRxq8YPUj
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ JOHNY WALKER HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_96451b183ef717b6.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18332" tvg-type="video",HINDI┃ACTOR┃ JOHNY WALKER HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431588&extension=ts&play_token=0QHpPRLJd4
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ KADER KHAN HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_dbe0a52390872023.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18333" tvg-type="video",HINDI┃ACTOR┃ KADER KHAN HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431495&extension=ts&play_token=9hQmy2S7tw
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ KAY KAY MENON HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_db3edf2b0e48ba68.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18334" tvg-type="video",HINDI┃ACTOR┃ KAY KAY MENON HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431494&extension=ts&play_token=PMXIaVuDrL
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ KISHORE KUMAR" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_aa1ff80a53b27def.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18335" tvg-type="video",HINDI┃ACTOR┃ KISHORE KUMAR
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431335&extension=ts&play_token=42ts95rXvg
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ MITHUN CHAKRABORTY HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c718ab2a460c3f17.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18336" tvg-type="video",HINDI┃ACTOR┃ MITHUN CHAKRABORTY HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431493&extension=ts&play_token=D7M4PojTHr
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ NANA PATEKAR HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_874dd1daaa2a09a0.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18337" tvg-type="video",HINDI┃ACTOR┃ NANA PATEKAR HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431492&extension=ts&play_token=yavJtuuRUt
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ NASEERDDIN SHAH HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_154badb55513650f.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18338" tvg-type="video",HINDI┃ACTOR┃ NASEERDDIN SHAH HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431336&extension=ts&play_token=9CFMlCGW89
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ NAWAZUDDIN SIDDIQIU HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ebdc990f734a8d80.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18339" tvg-type="video",HINDI┃ACTOR┃ NAWAZUDDIN SIDDIQIU HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431491&extension=ts&play_token=bm1f86UHEr
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ OM PURI HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1c28b643036dd9f2.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18340" tvg-type="video",HINDI┃ACTOR┃ OM PURI HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431543&extension=ts&play_token=1chqC42ZO2
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ PANKAJ TRIPATHI HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_98354f227d04cf4a.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18341" tvg-type="video",HINDI┃ACTOR┃ PANKAJ TRIPATHI HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431490&extension=ts&play_token=2pcKEkTGxp
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ PARESH RAWAL HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6a4e18a5b2661ee0.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18342" tvg-type="video",HINDI┃ACTOR┃ PARESH RAWAL HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431489&extension=ts&play_token=IDWtVIMMds
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ PREM CHOPRA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2f1533e2cce46cb7.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18343" tvg-type="video",HINDI┃ACTOR┃ PREM CHOPRA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431488&extension=ts&play_token=8oThp8QhMX
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ RAAJ KUMAR HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_da1953712dca611e.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18344" tvg-type="video",HINDI┃ACTOR┃ RAAJ KUMAR HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431393&extension=ts&play_token=1McxY0k94V
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ RAJ BABBAR HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_aaf9c65a6dc46001.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18345" tvg-type="video",HINDI┃ACTOR┃ RAJ BABBAR HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431496&extension=ts&play_token=qbtgsYe2JF
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ RAJENDRA KUMAR HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_10a7a12cbcac399b.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18346" tvg-type="video",HINDI┃ACTOR┃ RAJENDRA KUMAR HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431344&extension=ts&play_token=2BhJUprvMH
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ RAJESH KHANNA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_fb26f6c1549010d2.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18347" tvg-type="video",HINDI┃ACTOR┃ RAJESH KHANNA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431448&extension=ts&play_token=pmPXg8ONUU
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ RAJKUMMAR RAO HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_7d887b842633f1ab.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18348" tvg-type="video",HINDI┃ACTOR┃ RAJKUMMAR RAO HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431447&extension=ts&play_token=NzxSuCzbxW
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ RANBIR KAPOOR HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0cb69f502f6cc24d.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18349" tvg-type="video",HINDI┃ACTOR┃ RANBIR KAPOOR HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431446&extension=ts&play_token=17oPjI7zjg
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ RANDEEP HOODA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_56af235f4561348d.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18350" tvg-type="video",HINDI┃ACTOR┃ RANDEEP HOODA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431445&extension=ts&play_token=2jF9XDkHaQ
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ RANVEER SINGH HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_599a8cda19d834e2.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18351" tvg-type="video",HINDI┃ACTOR┃ RANVEER SINGH HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431444&extension=ts&play_token=bf1Dtn7VQ1
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ RISHI KAPOOR HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_72a36419c8d5a5b7.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18352" tvg-type="video",HINDI┃ACTOR┃ RISHI KAPOOR HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431443&extension=ts&play_token=UJHZfF99mh
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ RITEISH DESHMUKH HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_16241574ba1560c7.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18353" tvg-type="video",HINDI┃ACTOR┃ RITEISH DESHMUKH HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431442&extension=ts&play_token=tPpdPEWu9T
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ SADASHIV AMRAPURKAR HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6105e7d9c183abdb.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18354" tvg-type="video",HINDI┃ACTOR┃ SADASHIV AMRAPURKAR HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431343&extension=ts&play_token=AV8R2ZPh8G
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ SAIF ALI KHAN HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0e1efd359e88162e.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18355" tvg-type="video",HINDI┃ACTOR┃ SAIF ALI KHAN HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431440&extension=ts&play_token=LnCCU8Gfa8
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ SALMAN KHAN HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af0aa937b2ac3f99.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18356" tvg-type="video",HINDI┃ACTOR┃ SALMAN KHAN HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431401&extension=ts&play_token=ViJgWjwRKT
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ SANJAY DUTT HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e2d466bbcb7fc797.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18357" tvg-type="video",HINDI┃ACTOR┃ SANJAY DUTT HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431400&extension=ts&play_token=shd0DxcGco
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ SANJAY MISHRA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a12cb9e1289c2151.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18358" tvg-type="video",HINDI┃ACTOR┃ SANJAY MISHRA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431399&extension=ts&play_token=qdK0PUOI3A
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ SHAHID KAPOOR HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3db63ba47a531fe6.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18359" tvg-type="video",HINDI┃ACTOR┃ SHAHID KAPOOR HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431398&extension=ts&play_token=QYUfb2u9sK
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ SHAHRUKH KHAN HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_36b4cd588f370031.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18360" tvg-type="video",HINDI┃ACTOR┃ SHAHRUKH KHAN HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431397&extension=ts&play_token=84wQfvjQQE
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ SHAKTI KAPOOR HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_510ed65d05a64af0.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18361" tvg-type="video",HINDI┃ACTOR┃ SHAKTI KAPOOR HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431396&extension=ts&play_token=Y6UzRplESz
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ SHAMMI KAPOOR HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_34fe0094c9863320.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18362" tvg-type="video",HINDI┃ACTOR┃ SHAMMI KAPOOR HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431629&extension=ts&play_token=2yk3zlI0iG
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ SHARMAN JOSHI HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a1022f28dc0302c7.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18363" tvg-type="video",HINDI┃ACTOR┃ SHARMAN JOSHI HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431395&extension=ts&play_token=eBr0M3FaDT
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ SHASHI KAPOOR HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_84c235e5eb22d899.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18364" tvg-type="video",HINDI┃ACTOR┃ SHASHI KAPOOR HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431636&extension=ts&play_token=VCEvAN9Bta
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ SHATRUGHAN SINHA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c07942f96717e67b.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18365" tvg-type="video",HINDI┃ACTOR┃ SHATRUGHAN SINHA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431394&extension=ts&play_token=JDy6gVyfTv
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ SONU SOOD HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_dbd27410b3d120c2.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18366" tvg-type="video",HINDI┃ACTOR┃ SONU SOOD HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431635&extension=ts&play_token=nsD7yO8p42
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ SUNIEL SHETTY HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_99ea368836d40d65.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18367" tvg-type="video",HINDI┃ACTOR┃ SUNIEL SHETTY HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431392&extension=ts&play_token=YqxXOSKET2
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ SUNNY DEOL HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0304f10d7af19c64.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18368" tvg-type="video",HINDI┃ACTOR┃ SUNNY DEOL HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431351&extension=ts&play_token=tpLPWWHIO7
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ SUSHANT SINGH RAJPUT HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_42017ef96014809f.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18369" tvg-type="video",HINDI┃ACTOR┃ SUSHANT SINGH RAJPUT HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431350&extension=ts&play_token=1yvsdQXZUP
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ TIGER SHROFF HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f462579d567f56f9.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18370" tvg-type="video",HINDI┃ACTOR┃ TIGER SHROFF HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431349&extension=ts&play_token=D4a2jRwc2O
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ VARUN DHAWAN HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f553725a0f3b40b5.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18371" tvg-type="video",HINDI┃ACTOR┃ VARUN DHAWAN HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431348&extension=ts&play_token=SKUakqFYpo
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ VIDUT JAMMWAL HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_79a274f038788207.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18372" tvg-type="video",HINDI┃ACTOR┃ VIDUT JAMMWAL HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431347&extension=ts&play_token=AWOmidwj4J
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ VINOD KHANNA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_7f42755a740df346.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18373" tvg-type="video",HINDI┃ACTOR┃ VINOD KHANNA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431346&extension=ts&play_token=NACDNiRkPL
+#EXTINF:-1 tvg-id="" tvg-name="HINDI┃ACTOR┃ VIVEK OBEROI HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_7d1d75ba237d7fbc.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18374" tvg-type="video",HINDI┃ACTOR┃ VIVEK OBEROI HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431345&extension=ts&play_token=Snp6jPzLXs
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃ SHAMROO ACTION CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6903d3df21ca5466.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18375" tvg-type="video",INDIAN┃ SHAMROO ACTION CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431180&extension=ts&play_token=iq5eRt4uLc
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃ SHAMROO COMEDY CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d0d3237b58e274c2.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18376" tvg-type="video",INDIAN┃ SHAMROO COMEDY CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431195&extension=ts&play_token=iadAQxjUEr
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃ SHAMROO CRIME CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_63dea1f62ad7be7f.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18377" tvg-type="video",INDIAN┃ SHAMROO CRIME CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431194&extension=ts&play_token=nop0iCLZom
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃ SHAMROO FAMILY CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d2a3088f3f4d19f0.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18378" tvg-type="video",INDIAN┃ SHAMROO FAMILY CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431197&extension=ts&play_token=ikwTwDwZwH
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃ SHAMROO FANTASY CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_da496f29c46d9e3a.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18379" tvg-type="video",INDIAN┃ SHAMROO FANTASY CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431198&extension=ts&play_token=dudIENIQSZ
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃ SHAMROO HISTORY CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_54c1ebe7d1a8a6b4.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18380" tvg-type="video",INDIAN┃ SHAMROO HISTORY CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431199&extension=ts&play_token=6nAv8dh7YF
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃ SHAMROO HORROR CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a59add6fac975024.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18381" tvg-type="video",INDIAN┃ SHAMROO HORROR CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431239&extension=ts&play_token=0WqSzKWlcb
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃ SHAMROO MUSICAL CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_189a2b41221485d7.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18382" tvg-type="video",INDIAN┃ SHAMROO MUSICAL CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431240&extension=ts&play_token=IjlQUitCrh
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃ SHAMROO MYSTERY CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8abca869d0982ae7.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18383" tvg-type="video",INDIAN┃ SHAMROO MYSTERY CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431241&extension=ts&play_token=lk3MzK3ijo
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃ SHAMROO ROMANCE CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_014cf16c356c3b06.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18384" tvg-type="video",INDIAN┃ SHAMROO ROMANCE CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431196&extension=ts&play_token=WcU2tMTrGW
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃ SHAMROO THRILLER CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_cfa8da70b92a74fc.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18385" tvg-type="video",INDIAN┃ SHAMROO THRILLER CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431242&extension=ts&play_token=XrYAavvXr1
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃ ULTRA ACTION CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ea45486170d5f8bc.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18386" tvg-type="video",INDIAN┃ ULTRA ACTION CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431087&extension=ts&play_token=J1WixwdwLW
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃ ULTRA CLASSIC ACTION COMEDY CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_93faf4ce346c82b0.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18387" tvg-type="video",INDIAN┃ ULTRA CLASSIC ACTION COMEDY CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431132&extension=ts&play_token=SWaZ9SRelo
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃ ULTRA CLASSIC ACTION CRIME CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d5a0f9a697d1f252.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18388" tvg-type="video",INDIAN┃ ULTRA CLASSIC ACTION CRIME CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431133&extension=ts&play_token=lgskPatoZo
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃ ULTRA CLASSIC COMEDY COMEDY CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ab5cec013a6e07ae.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18389" tvg-type="video",INDIAN┃ ULTRA CLASSIC COMEDY COMEDY CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431134&extension=ts&play_token=nHJ4O3ywjY
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃ ULTRA CLASSIC DRAMA CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b7084a172b998214.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18390" tvg-type="video",INDIAN┃ ULTRA CLASSIC DRAMA CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431135&extension=ts&play_token=o1LToXdPsi
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃ ULTRA CLASSIC DRAMA ROMANCE CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_9b336c9bed9bf5b1.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18391" tvg-type="video",INDIAN┃ ULTRA CLASSIC DRAMA ROMANCE CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431136&extension=ts&play_token=as2y6fFH1Q
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃ ULTRA CLASSIC FAMILY CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_546dae3b086e4c2d.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18392" tvg-type="video",INDIAN┃ ULTRA CLASSIC FAMILY CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431177&extension=ts&play_token=Wc4Yq2natZ
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃ ULTRA CLASSIC MUSICAL CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_93961262692a0202.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18393" tvg-type="video",INDIAN┃ ULTRA CLASSIC MUSICAL CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431178&extension=ts&play_token=9ylCyD2Qo5
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃ ULTRA CLASSIC ROMANCE CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a43f39f864dfee27.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18394" tvg-type="video",INDIAN┃ ULTRA CLASSIC ROMANCE CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431179&extension=ts&play_token=yqM6X92BEL
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃ ULTRA DRAMA CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_03f46131cdb17fc2.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18395" tvg-type="video",INDIAN┃ ULTRA DRAMA CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431129&extension=ts&play_token=3STORqbWtG
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃ ULTRA FAMILY CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_44e4059d965cb7c7.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18396" tvg-type="video",INDIAN┃ ULTRA FAMILY CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431130&extension=ts&play_token=46il6wIycH
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃ ULTRA MIX CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a3bcf808f3c73702.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18397" tvg-type="video",INDIAN┃ ULTRA MIX CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431128&extension=ts&play_token=RcRH495R6X
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃ ULTRA THRILLER CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a99f451c0c847ecd.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18398" tvg-type="video",INDIAN┃ ULTRA THRILLER CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431131&extension=ts&play_token=sg57QKiD8Z
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃BANGLA┃ ACTION CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_49aaed9428277fe0.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18399" tvg-type="video",INDIAN┃BANGLA┃ ACTION CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432013&extension=ts&play_token=8RTF75eG40
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃BANGLA┃ BANGLA 2020-2022 CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a690f6c9710e83c7.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18400" tvg-type="video",INDIAN┃BANGLA┃ BANGLA 2020-2022 CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432025&extension=ts&play_token=7YeD07WL8L
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃BANGLA┃ BANGLA ACTION CINEMA 1 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_278a09959b2cf4c7.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18401" tvg-type="video",INDIAN┃BANGLA┃ BANGLA ACTION CINEMA 1 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432026&extension=ts&play_token=qjqoN5UP61
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃BANGLA┃ BANGLA CINEMA 1 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d5389ef97c6f84ec.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18402" tvg-type="video",INDIAN┃BANGLA┃ BANGLA CINEMA 1 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432028&extension=ts&play_token=Zww1mGVS2u
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃BANGLA┃ BANGLA CLASSIC CINEMA 1 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3d9dbb892071ca23.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18403" tvg-type="video",INDIAN┃BANGLA┃ BANGLA CLASSIC CINEMA 1 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432024&extension=ts&play_token=fg259xOAes
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃BANGLA┃ BANGLA CLASSIC FAMILY HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_87aa190c720bedd6.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18404" tvg-type="video",INDIAN┃BANGLA┃ BANGLA CLASSIC FAMILY HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432027&extension=ts&play_token=7h6SciIbuL
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃BANGLA┃ BANGLA COMEDY CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b097f55cbc0eee90.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18405" tvg-type="video",INDIAN┃BANGLA┃ BANGLA COMEDY CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432023&extension=ts&play_token=RDN6OF62lN
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃BANGLA┃ BANGLA CRIME CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_79efeacdbe4ef5c1.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18406" tvg-type="video",INDIAN┃BANGLA┃ BANGLA CRIME CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432022&extension=ts&play_token=MKT5ecvOTw
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃BANGLA┃ BANGLA DRAMA CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_abbb32f3fcc40f17.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18407" tvg-type="video",INDIAN┃BANGLA┃ BANGLA DRAMA CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432018&extension=ts&play_token=nfkCtNHLVw
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃BANGLA┃ BANGLA FAMILY CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_12b5bd0a97cf8ac3.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18408" tvg-type="video",INDIAN┃BANGLA┃ BANGLA FAMILY CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432019&extension=ts&play_token=ZqZPyvp5Q1
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃BANGLA┃ BANGLA ROMANCE CINEMA 1 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ed8b2957515d710a.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18409" tvg-type="video",INDIAN┃BANGLA┃ BANGLA ROMANCE CINEMA 1 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432016&extension=ts&play_token=bGsXwbQHp7
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃BANGLA┃ BANGLA THRILLER CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ec0c7e651f098640.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18410" tvg-type="video",INDIAN┃BANGLA┃ BANGLA THRILLER CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432017&extension=ts&play_token=E15rl5PFxs
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃BANGLA┃ BENGALI CLASSIC ROMANCE CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0da1985bb71502b3.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18411" tvg-type="video",INDIAN┃BANGLA┃ BENGALI CLASSIC ROMANCE CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432020&extension=ts&play_token=oKQngNv6lt
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃BANGLA┃ BENGALI EROSNOW CLASSIC CINEMA 1" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a0e9f5d1659856ee.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18412" tvg-type="video",INDIAN┃BANGLA┃ BENGALI EROSNOW CLASSIC CINEMA 1
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432021&extension=ts&play_token=7wAZjOr2Un
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃BANGLA┃ CLASSIC DRAMA CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_7d1ba8128a18dc16.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18413" tvg-type="video",INDIAN┃BANGLA┃ CLASSIC DRAMA CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432015&extension=ts&play_token=RwUWGxBBbz
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃BANGLA┃ COMEDY CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_91e4a32fda88276e.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18414" tvg-type="video",INDIAN┃BANGLA┃ COMEDY CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432014&extension=ts&play_token=txLn11QoKP
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃BANGLA┃ CRIME CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_97b1e66d7c9e05a7.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18415" tvg-type="video",INDIAN┃BANGLA┃ CRIME CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432012&extension=ts&play_token=pjRdYfgY2g
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃BANGLA┃ DRAMA CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6c146e9fc6a3887.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18416" tvg-type="video",INDIAN┃BANGLA┃ DRAMA CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432011&extension=ts&play_token=aiFA5Dn9nX
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃BANGLA┃ FAMILY CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3d1969b6d68d50a8.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18417" tvg-type="video",INDIAN┃BANGLA┃ FAMILY CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432010&extension=ts&play_token=wLJYAzgrTD
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃BANGLA┃ MYSTERY CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3fe475670cb15312.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18418" tvg-type="video",INDIAN┃BANGLA┃ MYSTERY CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432009&extension=ts&play_token=QhDyyXvFGA
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃GUJRATI┃ CINEMA 1 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_81d1644eb7ae2315.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18419" tvg-type="video",INDIAN┃GUJRATI┃ CINEMA 1 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432029&extension=ts&play_token=VGpJGcgN2K
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃KANNADA┃ 2019-2020 CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a145032f03c3a313.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18420" tvg-type="video",INDIAN┃KANNADA┃ 2019-2020 CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432048&extension=ts&play_token=uzajM345tU
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃KANNADA┃ ACTION CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_19b9121fa5fb57d7.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18421" tvg-type="video",INDIAN┃KANNADA┃ ACTION CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432042&extension=ts&play_token=TvZYAogQ6a
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃KANNADA┃ ACTION DRAMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_04c6356a490610e6.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18422" tvg-type="video",INDIAN┃KANNADA┃ ACTION DRAMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432043&extension=ts&play_token=zZHsNsNU3I
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃KANNADA┃ CINEMA 1 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0f150e370b66b0b8.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18423" tvg-type="video",INDIAN┃KANNADA┃ CINEMA 1 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432049&extension=ts&play_token=stDTS358un
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃KANNADA┃ CLASSIC CINEMA 2 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_88a39db464a9d0ed.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18424" tvg-type="video",INDIAN┃KANNADA┃ CLASSIC CINEMA 2 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432047&extension=ts&play_token=ik0EOIMdVY
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃KANNADA┃ CLASSIC CINEMA 3 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4291b849a036c572.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18425" tvg-type="video",INDIAN┃KANNADA┃ CLASSIC CINEMA 3 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432044&extension=ts&play_token=EDoGFgszbR
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃KANNADA┃ CLASSIC CINEMA 4 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_9300b419be8cfa77.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18426" tvg-type="video",INDIAN┃KANNADA┃ CLASSIC CINEMA 4 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432045&extension=ts&play_token=FTNfvJbH18
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃KANNADA┃ CLASSIC CINEMA 5 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_bd84b1fb7e39174d.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18427" tvg-type="video",INDIAN┃KANNADA┃ CLASSIC CINEMA 5 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432046&extension=ts&play_token=vHuVkNcd6y
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃KANNADA┃ CLASSIC CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_408167fe42212781.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18428" tvg-type="video",INDIAN┃KANNADA┃ CLASSIC CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432041&extension=ts&play_token=wDzAgGWzRx
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃KANNADA┃ COMEDY HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_89ca7ce3957288ed.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18429" tvg-type="video",INDIAN┃KANNADA┃ COMEDY HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432036&extension=ts&play_token=uHjtq8DrrO
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃KANNADA┃ DRAMA CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_eb65c4d66686ed9c.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18430" tvg-type="video",INDIAN┃KANNADA┃ DRAMA CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432038&extension=ts&play_token=fCh469SEWM
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃KANNADA┃ EROSNOW CLASSIC CINEMA 1" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_cffb73a86ec1870d.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18431" tvg-type="video",INDIAN┃KANNADA┃ EROSNOW CLASSIC CINEMA 1
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432050&extension=ts&play_token=ABoSObjhRq
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃KANNADA┃ KANNADA DRAMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ea071749854ecc03.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18432" tvg-type="video",INDIAN┃KANNADA┃ KANNADA DRAMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432040&extension=ts&play_token=ZAy5JajEkS
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃KANNADA┃ MIX CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3987a9833213cc7b.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18433" tvg-type="video",INDIAN┃KANNADA┃ MIX CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432037&extension=ts&play_token=2lEEH3WByR
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃KANNADA┃ ROMANCE CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f4134c17136b75f5.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18434" tvg-type="video",INDIAN┃KANNADA┃ ROMANCE CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432039&extension=ts&play_token=qGyhUZWnzQ
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃KIDS┃ ANIMATED 2020-2022 CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1ab19863f6f6f1a2.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18435" tvg-type="video",INDIAN┃KIDS┃ ANIMATED 2020-2022 CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432004&extension=ts&play_token=b0Y6JJ0uRy
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃KIDS┃ ANIMATED CINEMA 1 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f0191c207fbf5961.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18436" tvg-type="video",INDIAN┃KIDS┃ ANIMATED CINEMA 1 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432008&extension=ts&play_token=kipM0hYj7Y
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃KIDS┃ ANIMATED CINEMA 3 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_eb6a0bdba5b76fe0.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18437" tvg-type="video",INDIAN┃KIDS┃ ANIMATED CINEMA 3 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432006&extension=ts&play_token=3zKpGZRp0q
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃KIDS┃ ANIMATED CINEMA 4 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a697bc09208f6fa9.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18438" tvg-type="video",INDIAN┃KIDS┃ ANIMATED CINEMA 4 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432005&extension=ts&play_token=JwzLRR7tVg
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃KIDS┃ ANIMATED CINMEA 2 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_09cb3c655cf6fce9.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18439" tvg-type="video",INDIAN┃KIDS┃ ANIMATED CINMEA 2 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432007&extension=ts&play_token=33SuUB9rCZ
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃KIDS┃ AVATAR THE LAST AIRBENDER" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_7edaa554a3334026.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18440" tvg-type="video",INDIAN┃KIDS┃ AVATAR THE LAST AIRBENDER
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432086&extension=ts&play_token=0ejpq0XiBA
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃KIDS┃ BEN 10 HINDI" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c9ba793b7757d3f5.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18441" tvg-type="video",INDIAN┃KIDS┃ BEN 10 HINDI
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432087&extension=ts&play_token=8LreHJOBAN
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃KIDS┃ DUCK TALES-2017" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6b8e76ba021b311.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18442" tvg-type="video",INDIAN┃KIDS┃ DUCK TALES-2017
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432088&extension=ts&play_token=yiebX6jqTv
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃KIDS┃ KIDS CINEMA 1 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6b3ce82f45064ec1.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18443" tvg-type="video",INDIAN┃KIDS┃ KIDS CINEMA 1 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432002&extension=ts&play_token=NnLVfy0lub
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃KIDS┃ KIDS CINEMA 2 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_dd5e6e37484e3f10.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18444" tvg-type="video",INDIAN┃KIDS┃ KIDS CINEMA 2 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432003&extension=ts&play_token=cO7nfmrLwQ
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃KIDS┃ KUNG FU PANDA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a6d9f031ba88e451.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18445" tvg-type="video",INDIAN┃KIDS┃ KUNG FU PANDA
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432089&extension=ts&play_token=JGrHuxLE48
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃KIDS┃ SPIDER MAN" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_7de4c0a06c1e4913.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18446" tvg-type="video",INDIAN┃KIDS┃ SPIDER MAN
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432090&extension=ts&play_token=ucazVRMmB4
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃MARATHI┃ CINEMA 1 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_633c1686b84a4890.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18447" tvg-type="video",INDIAN┃MARATHI┃ CINEMA 1 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432031&extension=ts&play_token=eagrWB4MLD
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃MARATHI┃ LATEST CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_94b7f43f1bc1fec5.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18448" tvg-type="video",INDIAN┃MARATHI┃ LATEST CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432030&extension=ts&play_token=VriBPC6r4O
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃SERIES┃ ALT BALAJI HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d86ce517812fedfc.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18449" tvg-type="video",INDIAN┃SERIES┃ ALT BALAJI HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432084&extension=ts&play_token=csYOGZw9No
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃SERIES┃ AMAZON HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_fbd4d55074f1904d.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18450" tvg-type="video",INDIAN┃SERIES┃ AMAZON HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432078&extension=ts&play_token=vuxlaoKyIk
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃SERIES┃ BREATHE INTO THE SHADOWS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6eda1c10ea075d3f.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18451" tvg-type="video",INDIAN┃SERIES┃ BREATHE INTO THE SHADOWS
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432077&extension=ts&play_token=b3FThFcrur
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃SERIES┃ EROSNOW HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_470d546a51641969.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18452" tvg-type="video",INDIAN┃SERIES┃ EROSNOW HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432085&extension=ts&play_token=UMDCWn25I2
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃SERIES┃ GULLAK HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_17f8cc237185dbad.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18453" tvg-type="video",INDIAN┃SERIES┃ GULLAK HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432076&extension=ts&play_token=1oxdaX55HI
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃SERIES┃ HOTSTAR HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ce146c73298dba3d.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18454" tvg-type="video",INDIAN┃SERIES┃ HOTSTAR HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432080&extension=ts&play_token=HAsNQMhJlB
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃SERIES┃ LITTEL THINGS HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_41aad2b75cd377e1.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18455" tvg-type="video",INDIAN┃SERIES┃ LITTEL THINGS HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432075&extension=ts&play_token=wM9a5pcCtR
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃SERIES┃ MXPLAYER HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_29f502de4a68476f.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18456" tvg-type="video",INDIAN┃SERIES┃ MXPLAYER HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432081&extension=ts&play_token=Wou4rYIkrK
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃SERIES┃ NETFLIX HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_59a568e6a5f89b0d.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18457" tvg-type="video",INDIAN┃SERIES┃ NETFLIX HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432082&extension=ts&play_token=xEWAoK73FV
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃SERIES┃ SONYLIV HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e0d512f3254e67a9.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18458" tvg-type="video",INDIAN┃SERIES┃ SONYLIV HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432079&extension=ts&play_token=qHteK42NQt
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃SERIES┃ ZEE5 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3cd83344899a760f.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18459" tvg-type="video",INDIAN┃SERIES┃ ZEE5 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432083&extension=ts&play_token=L6Lv9a4Oml
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃TELUGU┃ ACTION CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_982f22367c8eac13.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18460" tvg-type="video",INDIAN┃TELUGU┃ ACTION CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432051&extension=ts&play_token=rMA4JESTxp
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃TELUGU┃ CINEMA 1 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4912163fdc8ff39e.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18461" tvg-type="video",INDIAN┃TELUGU┃ CINEMA 1 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432068&extension=ts&play_token=heeXRRRPtI
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃TELUGU┃ CINEMA 2 SD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_9b448907f22c9892.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18462" tvg-type="video",INDIAN┃TELUGU┃ CINEMA 2 SD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432065&extension=ts&play_token=cWW3d2mekk
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃TELUGU┃ CINEMA 3 SD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_90668be3bcefcdc2.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18463" tvg-type="video",INDIAN┃TELUGU┃ CINEMA 3 SD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432066&extension=ts&play_token=rpwgDpsm10
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃TELUGU┃ CINEMA 4 SD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f468c2a356cbe7fd.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18464" tvg-type="video",INDIAN┃TELUGU┃ CINEMA 4 SD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432067&extension=ts&play_token=x7zZYWYhuC
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃TELUGU┃ CLASSIC CINEMA 1 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_92eee39a8387ffd7.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18465" tvg-type="video",INDIAN┃TELUGU┃ CLASSIC CINEMA 1 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432063&extension=ts&play_token=TscSZmh3T7
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃TELUGU┃ CLASSIC CINEMA 1 SD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c2541a69083a1cdb.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18466" tvg-type="video",INDIAN┃TELUGU┃ CLASSIC CINEMA 1 SD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432070&extension=ts&play_token=fEk78g6hOZ
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃TELUGU┃ CLASSIC CINEMA 2 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d4c170b75678b355.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18467" tvg-type="video",INDIAN┃TELUGU┃ CLASSIC CINEMA 2 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432062&extension=ts&play_token=D4vBJfGifS
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃TELUGU┃ COMEDY DRAMA CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_294e4733b7033c82.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18468" tvg-type="video",INDIAN┃TELUGU┃ COMEDY DRAMA CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432057&extension=ts&play_token=2E67iFSE5r
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃TELUGU┃ COMEDY ROMANCE CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_5f38085d9b65d031.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18469" tvg-type="video",INDIAN┃TELUGU┃ COMEDY ROMANCE CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432069&extension=ts&play_token=GQIBO8M7SH
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃TELUGU┃ CRIME CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_29f20ee7f449ae44.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18470" tvg-type="video",INDIAN┃TELUGU┃ CRIME CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432059&extension=ts&play_token=JVbFHe38lQ
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃TELUGU┃ CRIME DRAMA CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_febe3aedbbcba130.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18471" tvg-type="video",INDIAN┃TELUGU┃ CRIME DRAMA CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432054&extension=ts&play_token=OzsBRn9CcL
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃TELUGU┃ DRAMA CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_35b8e19f146312c6.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18472" tvg-type="video",INDIAN┃TELUGU┃ DRAMA CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432053&extension=ts&play_token=BeNAfYFh64
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃TELUGU┃ DRAMA ROMANCE CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_cc4815580b5c5ca8.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18473" tvg-type="video",INDIAN┃TELUGU┃ DRAMA ROMANCE CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432056&extension=ts&play_token=B71ZF094sT
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃TELUGU┃ DRAMA THRILLER CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f1ac15953429f7a0.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18474" tvg-type="video",INDIAN┃TELUGU┃ DRAMA THRILLER CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432058&extension=ts&play_token=wh8Vx3Fl4I
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃TELUGU┃ DUBBED 1 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_89da8616f738608b.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18475" tvg-type="video",INDIAN┃TELUGU┃ DUBBED 1 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432073&extension=ts&play_token=abvqllpVfu
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃TELUGU┃ EROSNOW CLASSIC CINEMA 1" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2c05fb36e55bb919.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18476" tvg-type="video",INDIAN┃TELUGU┃ EROSNOW CLASSIC CINEMA 1
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432071&extension=ts&play_token=nFP7FnWikK
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃TELUGU┃ FAMILY CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4677af8c4d09e7b8.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18477" tvg-type="video",INDIAN┃TELUGU┃ FAMILY CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432052&extension=ts&play_token=wgyFZzcTn3
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃TELUGU┃ LATEST CINEMA 1 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e587d3883b9154c9.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18478" tvg-type="video",INDIAN┃TELUGU┃ LATEST CINEMA 1 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432064&extension=ts&play_token=rbkXtpOw1k
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃TELUGU┃ LATEST CINEMA 2 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_be30ad715171454e.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18479" tvg-type="video",INDIAN┃TELUGU┃ LATEST CINEMA 2 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432072&extension=ts&play_token=GeZ8FGudAD
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃TELUGU┃ MYSTERY CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_70b767e2c677ca29.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18480" tvg-type="video",INDIAN┃TELUGU┃ MYSTERY CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432055&extension=ts&play_token=haXVyeOujd
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃TELUGU┃ ROMANCE CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c4480475e7ee3f4b.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18481" tvg-type="video",INDIAN┃TELUGU┃ ROMANCE CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432061&extension=ts&play_token=x3y9LqdWCK
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃TELUGU┃ THRILLER CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_37d54dca9beed833.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18482" tvg-type="video",INDIAN┃TELUGU┃ THRILLER CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432060&extension=ts&play_token=n5kEgOlD0m
+#EXTINF:-1 tvg-id="" tvg-name="INDIAN┃TELUGU┃ TOP MOVIES HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_53ed9c763c99a881.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18483" tvg-type="video",INDIAN┃TELUGU┃ TOP MOVIES HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432074&extension=ts&play_token=rGxNbZdSyE
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ 2020-2022 2 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ecc0840abcc81433.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18484" tvg-type="video",IN┃HINDI┃ 2020-2022 2 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430939&extension=ts&play_token=CsdMA5t0zr
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ 2020-2022 CINEMA 2 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0de517f31d017b20.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18485" tvg-type="video",IN┃HINDI┃ 2020-2022 CINEMA 2 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431083&extension=ts&play_token=hfV5XiFg7g
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ 2020-2022 CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_df4e0635afe5c576.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18486" tvg-type="video",IN┃HINDI┃ 2020-2022 CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430945&extension=ts&play_token=vaQMFCQIUX
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ ACTION ADVENTURE CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a2eeba2a1b1bb12a.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18487" tvg-type="video",IN┃HINDI┃ ACTION ADVENTURE CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430710&extension=ts&play_token=2FuuD4k2Xj
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ ACTION COMEDY HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6caca3f8c4196875.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18488" tvg-type="video",IN┃HINDI┃ ACTION COMEDY HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430754&extension=ts&play_token=of9l9B1067
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ ACTION CRIME HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c539ac394e83eb3f.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18489" tvg-type="video",IN┃HINDI┃ ACTION CRIME HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430755&extension=ts&play_token=U2pNXaL71a
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ ACTION DRAMA 2 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8793721f0458b3f7.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18490" tvg-type="video",IN┃HINDI┃ ACTION DRAMA 2 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430758&extension=ts&play_token=aIYEWHdTPW
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ ACTION DRAMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d4039772a6ed1bbf.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18491" tvg-type="video",IN┃HINDI┃ ACTION DRAMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430756&extension=ts&play_token=9xLOtO9RM7
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ ACTION MOVIES 1 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1b76a4c0cbc36d60.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18492" tvg-type="video",IN┃HINDI┃ ACTION MOVIES 1 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430845&extension=ts&play_token=rI2iIcvTyH
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ ACTION THRILLER HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_88067e05f212c70a.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18493" tvg-type="video",IN┃HINDI┃ ACTION THRILLER HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430757&extension=ts&play_token=FwH63kkhgQ
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ ADVENTURE CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c8f568462515ca2c.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18494" tvg-type="video",IN┃HINDI┃ ADVENTURE CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430846&extension=ts&play_token=edjv9OBEQk
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ ANIMATED CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e03ce87d6a7cdace.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18495" tvg-type="video",IN┃HINDI┃ ANIMATED CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430802&extension=ts&play_token=OMk21UgD52
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ AVERAGE CINEMA 1 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ac115e1669713a15.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18496" tvg-type="video",IN┃HINDI┃ AVERAGE CINEMA 1 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430663&extension=ts&play_token=lfx613T3KX
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ AVERAGE CINEMA 2 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_532723e09fd1c7b9.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18497" tvg-type="video",IN┃HINDI┃ AVERAGE CINEMA 2 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430623&extension=ts&play_token=a7FU9BpmCJ
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ AVERAGE CINEMA 3 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ef4e2a1765756b45.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18498" tvg-type="video",IN┃HINDI┃ AVERAGE CINEMA 3 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430622&extension=ts&play_token=JpdNoQqubQ
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ AVERAGE CINEMA 4 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1589716c52f74c22.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18499" tvg-type="video",IN┃HINDI┃ AVERAGE CINEMA 4 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430621&extension=ts&play_token=gB6rqyQubr
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ BOLLYWOOD CINEMA 1 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_404681ffdf120e02.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18500" tvg-type="video",IN┃HINDI┃ BOLLYWOOD CINEMA 1 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431292&extension=ts&play_token=Jva3IXPd1N
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ BOLLYWOOD CINEMA 2 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3b74728ee5a4e346.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18501" tvg-type="video",IN┃HINDI┃ BOLLYWOOD CINEMA 2 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431291&extension=ts&play_token=4puFxJ4wmG
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ BOLLYWOOD CINEMA 3 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0a558715e25576e2.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18502" tvg-type="video",IN┃HINDI┃ BOLLYWOOD CINEMA 3 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431290&extension=ts&play_token=mE8DjU9MyW
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ BOLLYWOOD CINEMA 4HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_314214dfa3af00e8.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18503" tvg-type="video",IN┃HINDI┃ BOLLYWOOD CINEMA 4HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431289&extension=ts&play_token=lWqcD1q4lS
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ CALSSIC ACTION DRAMA 2 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8f5a2cbcddfedff9.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18504" tvg-type="video",IN┃HINDI┃ CALSSIC ACTION DRAMA 2 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430890&extension=ts&play_token=lOCZXK7C89
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ CINEMA 1 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_9f55389b2e9ba7f9.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18505" tvg-type="video",IN┃HINDI┃ CINEMA 1 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430996&extension=ts&play_token=faYTsKiIuT
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ CINEMA 10 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b8a2bb6867d56219.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18506" tvg-type="video",IN┃HINDI┃ CINEMA 10 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430947&extension=ts&play_token=5ykgKohKkf
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ CINEMA 11 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_5cc68c320456ffb9.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18507" tvg-type="video",IN┃HINDI┃ CINEMA 11 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430946&extension=ts&play_token=iM4pfwf3mU
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ CINEMA 2 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_dadc1b0b5fc09002.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18508" tvg-type="video",IN┃HINDI┃ CINEMA 2 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430995&extension=ts&play_token=d23bfXmkpj
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ CINEMA 3 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c3108d611c87ee39.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18509" tvg-type="video",IN┃HINDI┃ CINEMA 3 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430994&extension=ts&play_token=XoYFKx9pax
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ CINEMA 4 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_26de819fad279c12.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18510" tvg-type="video",IN┃HINDI┃ CINEMA 4 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430993&extension=ts&play_token=AdGtyMr8uc
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ CINEMA 5 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_175203dc1fdfab88.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18511" tvg-type="video",IN┃HINDI┃ CINEMA 5 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430992&extension=ts&play_token=tFOLhFGq4f
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ CINEMA 6 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d2160099a363fff6.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18512" tvg-type="video",IN┃HINDI┃ CINEMA 6 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430991&extension=ts&play_token=FqOo307xJt
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ CINEMA 7 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_32138ec7c4d724ea.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18513" tvg-type="video",IN┃HINDI┃ CINEMA 7 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430990&extension=ts&play_token=Ez1fADtFEh
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ CINEMA 8 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e93202adac41863d.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18514" tvg-type="video",IN┃HINDI┃ CINEMA 8 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430949&extension=ts&play_token=DNrhrFqnRE
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ CINEMA 9 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_056e1b97b53b1465.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18515" tvg-type="video",IN┃HINDI┃ CINEMA 9 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430948&extension=ts&play_token=6OlWXanL8L
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ CINEMA BLOCKBUSTER 1 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_9a331f3d921b72a9.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18516" tvg-type="video",IN┃HINDI┃ CINEMA BLOCKBUSTER 1 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430668&extension=ts&play_token=aV2VXuvlzE
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ CLASSIC ACTION COMEDY HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c6b909a63e0f646b.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18517" tvg-type="video",IN┃HINDI┃ CLASSIC ACTION COMEDY HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430871&extension=ts&play_token=i9qdfQaUfP
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ CLASSIC ACTION CRIME HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_78058bc86e227923.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18518" tvg-type="video",IN┃HINDI┃ CLASSIC ACTION CRIME HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430889&extension=ts&play_token=brV6dmiPoq
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ CLASSIC ACTION DRAMA 2 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_cce134a83d2bd969.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18519" tvg-type="video",IN┃HINDI┃ CLASSIC ACTION DRAMA 2 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430997&extension=ts&play_token=DkAvDuytyX
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ CLASSIC ACTION DRAMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_cfe5e37ee9456503.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18520" tvg-type="video",IN┃HINDI┃ CLASSIC ACTION DRAMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430891&extension=ts&play_token=JTdVcqHHlC
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ CLASSIC ACTION HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_bab052e8f748df2a.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18521" tvg-type="video",IN┃HINDI┃ CLASSIC ACTION HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430853&extension=ts&play_token=OSGMw4JrVS
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ CLASSIC ACTION THRILLER HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e3e8e75132e108a6.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18522" tvg-type="video",IN┃HINDI┃ CLASSIC ACTION THRILLER HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430892&extension=ts&play_token=W9Pth7BoJk
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ CLASSIC ADVENTURE HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b62d680d5fe7b8f8.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18523" tvg-type="video",IN┃HINDI┃ CLASSIC ADVENTURE HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430893&extension=ts&play_token=MpgFy0TaiS
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ CLASSIC CINEMA 1 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_55874c59f9d889c5.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18524" tvg-type="video",IN┃HINDI┃ CLASSIC CINEMA 1 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431082&extension=ts&play_token=GR2RlJdjnE
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ CLASSIC CINEMA 10 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1fc2431c871726b3.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18525" tvg-type="video",IN┃HINDI┃ CLASSIC CINEMA 10 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431039&extension=ts&play_token=bkBQCBzuYz
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ CLASSIC CINEMA 11 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_68416d86d36b77a5.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18526" tvg-type="video",IN┃HINDI┃ CLASSIC CINEMA 11 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431038&extension=ts&play_token=FEMfFzdz9t
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ CLASSIC CINEMA 12 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_9ab0f47d8ca815ca.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18527" tvg-type="video",IN┃HINDI┃ CLASSIC CINEMA 12 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431037&extension=ts&play_token=0KjoSPQGRx
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ CLASSIC CINEMA 13 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d309bd9c0f784fb3.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18528" tvg-type="video",IN┃HINDI┃ CLASSIC CINEMA 13 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430998&extension=ts&play_token=tihT8ihmNl
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ CLASSIC CINEMA 2 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8d2f002754790285.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18529" tvg-type="video",IN┃HINDI┃ CLASSIC CINEMA 2 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431081&extension=ts&play_token=eB7eOUM5Lv
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ CLASSIC CINEMA 3 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_df0f9b83667e0c7b.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18530" tvg-type="video",IN┃HINDI┃ CLASSIC CINEMA 3 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431080&extension=ts&play_token=jyCXhZ0qWl
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ CLASSIC CINEMA 4 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_06f8666f9c79f6c9.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18531" tvg-type="video",IN┃HINDI┃ CLASSIC CINEMA 4 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431045&extension=ts&play_token=AD980E8v2W
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ CLASSIC CINEMA 5 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_fd38906be8ce9a7f.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18532" tvg-type="video",IN┃HINDI┃ CLASSIC CINEMA 5 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431044&extension=ts&play_token=syDLpvebKG
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ CLASSIC CINEMA 6 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_889d41f87e0d414e.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18533" tvg-type="video",IN┃HINDI┃ CLASSIC CINEMA 6 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431043&extension=ts&play_token=UJoAsowHJ6
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ CLASSIC CINEMA 7 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_7bcaa7a03e7936a6.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18534" tvg-type="video",IN┃HINDI┃ CLASSIC CINEMA 7 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431042&extension=ts&play_token=78UgkesBE3
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ CLASSIC CINEMA 8 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_bedf764db4add87b.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18535" tvg-type="video",IN┃HINDI┃ CLASSIC CINEMA 8 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431041&extension=ts&play_token=jMA4bDwXOM
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ CLASSIC CINEMA 9 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0464316f17744943.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18536" tvg-type="video",IN┃HINDI┃ CLASSIC CINEMA 9 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431040&extension=ts&play_token=SicHHluuNZ
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ CLASSIC COMEDY DRAMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_57f2c2bab711c214.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18537" tvg-type="video",IN┃HINDI┃ CLASSIC COMEDY DRAMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430895&extension=ts&play_token=D5b7IejDCW
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ CLASSIC COMEDY HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c6f4a0063b6ef7c0.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18538" tvg-type="video",IN┃HINDI┃ CLASSIC COMEDY HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430894&extension=ts&play_token=fhfS458XDt
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ CLASSIC DRAMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_08284fe19d3085cd.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18539" tvg-type="video",IN┃HINDI┃ CLASSIC DRAMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430896&extension=ts&play_token=QZqjgUXXHL
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ CLASSIC DRAMA ROMANCE 2 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a05477e229ce4d31.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18540" tvg-type="video",IN┃HINDI┃ CLASSIC DRAMA ROMANCE 2 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430917&extension=ts&play_token=CnzGIZeKHY
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ CLASSIC DRAMA ROMANCE HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e5f09fe0fb0a29c0.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18541" tvg-type="video",IN┃HINDI┃ CLASSIC DRAMA ROMANCE HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430936&extension=ts&play_token=nwpZMkvcYr
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ CLASSIC DRAMA THRILLER HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b3514f81b1b4c910.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18542" tvg-type="video",IN┃HINDI┃ CLASSIC DRAMA THRILLER HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430937&extension=ts&play_token=cEqvhYKEz0
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ CLASSIC MUSIC HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e39ee8a2a1dd63e1.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18543" tvg-type="video",IN┃HINDI┃ CLASSIC MUSIC HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430938&extension=ts&play_token=I4WFYgSuWm
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ COMEDY DRAMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2e225c623bc3a875.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18544" tvg-type="video",IN┃HINDI┃ COMEDY DRAMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430671&extension=ts&play_token=fcnRTGifc7
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ COMEDY MOVIES 1 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1a950253d3d92e81.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18545" tvg-type="video",IN┃HINDI┃ COMEDY MOVIES 1 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430806&extension=ts&play_token=uEhIofbNgq
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ COMEDY ROMANCE CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b5d12bdb5e45177d.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18546" tvg-type="video",IN┃HINDI┃ COMEDY ROMANCE CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430850&extension=ts&play_token=nZ1rVfMyTg
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ CRIME CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_5bd56e7e7c95bdae.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18547" tvg-type="video",IN┃HINDI┃ CRIME CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430805&extension=ts&play_token=eoQ2wQKqLA
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ DRAMA MOVIES 1 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_647d95f7191e3e85.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18548" tvg-type="video",IN┃HINDI┃ DRAMA MOVIES 1 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430804&extension=ts&play_token=GSHrxXX7UX
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ DRAMA ROMANCE 2 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4d987f6167e0ae97.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18549" tvg-type="video",IN┃HINDI┃ DRAMA ROMANCE 2 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430851&extension=ts&play_token=kAysWMl0AB
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ DRAMA ROMANCE CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_411d4b55cfdb5dea.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18550" tvg-type="video",IN┃HINDI┃ DRAMA ROMANCE CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430852&extension=ts&play_token=QXUtMdsBdY
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ DRAMA THRILLER HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_645679254fb0dad2.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18551" tvg-type="video",IN┃HINDI┃ DRAMA THRILLER HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430711&extension=ts&play_token=tQrjM6LQCp
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ EROSNOW CINEMA HD 1" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8725079a5413ed13.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18552" tvg-type="video",IN┃HINDI┃ EROSNOW CINEMA HD 1
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431084&extension=ts&play_token=Zu5TqpVD5n
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ EROSNOW CLASSIC CINEMA HD 1" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_44f26358d2cb7fe2.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18553" tvg-type="video",IN┃HINDI┃ EROSNOW CLASSIC CINEMA HD 1
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431086&extension=ts&play_token=9Fx6ErrsyP
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ EROSNOW CLASSIC CINEMA HD 2" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b38b117166f61936.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18554" tvg-type="video",IN┃HINDI┃ EROSNOW CLASSIC CINEMA HD 2
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431085&extension=ts&play_token=Wyid1MTDqz
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ FAMILY CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_20051de2740f68dc.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18555" tvg-type="video",IN┃HINDI┃ FAMILY CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430803&extension=ts&play_token=PAdTabnyhP
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ FANTASY CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ea49a1f5a80ce5d7.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18556" tvg-type="video",IN┃HINDI┃ FANTASY CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430849&extension=ts&play_token=XZjAzKcdI0
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ HISTORY CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_42c70042f85edbbc.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18557" tvg-type="video",IN┃HINDI┃ HISTORY CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430670&extension=ts&play_token=4kzQ05d9wX
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ HIT CINEMA 1 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d117a9dfbe7d3b10.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18558" tvg-type="video",IN┃HINDI┃ HIT CINEMA 1 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430666&extension=ts&play_token=PTgI47OuZV
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ HIT CINEMA 2 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e07984597cc340cc.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18559" tvg-type="video",IN┃HINDI┃ HIT CINEMA 2 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430665&extension=ts&play_token=hlppV8ya8N
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ HIT CINEMA 3 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0c75bc71e6292df8.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18560" tvg-type="video",IN┃HINDI┃ HIT CINEMA 3 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430664&extension=ts&play_token=Ozs5NPu0Os
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ HORROR CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_7811050530d93a56.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18561" tvg-type="video",IN┃HINDI┃ HORROR CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430801&extension=ts&play_token=KsLqSrQY0T
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ MOVIE CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3cbf6267239e7725.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18562" tvg-type="video",IN┃HINDI┃ MOVIE CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430669&extension=ts&play_token=7oupq2iTcm
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ MUSICAL MOVIES HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_fb6e57d5f2d20dcc.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18563" tvg-type="video",IN┃HINDI┃ MUSICAL MOVIES HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430800&extension=ts&play_token=rGe9G5dS5A
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ MYSTERY CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_7fc1478178f3a683.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18564" tvg-type="video",IN┃HINDI┃ MYSTERY CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430848&extension=ts&play_token=iQKSmfQBZY
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ PEN CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_031a5fb09424f01a.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18565" tvg-type="video",IN┃HINDI┃ PEN CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431249&extension=ts&play_token=BHou98UDxF
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ RAJSHRI CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_fcff5e56be505222.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18566" tvg-type="video",IN┃HINDI┃ RAJSHRI CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431245&extension=ts&play_token=6tqyglg1fv
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ ROMANCE CINEMA 1 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_9f4eb59acf505cb2.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18567" tvg-type="video",IN┃HINDI┃ ROMANCE CINEMA 1 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430712&extension=ts&play_token=lbw4T4cWUa
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ SCIFI CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d26eebccda46aa9d.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18568" tvg-type="video",IN┃HINDI┃ SCIFI CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430847&extension=ts&play_token=xF1w47dfp7
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ SHAMAROO CINEMA 1 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c32d51e616a1d4e6.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18569" tvg-type="video",IN┃HINDI┃ SHAMAROO CINEMA 1 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431288&extension=ts&play_token=zp7KNOG9aw
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ SHAMAROO CLASSIC CINEMA 1 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_9988a38df0b762ec.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18570" tvg-type="video",IN┃HINDI┃ SHAMAROO CLASSIC CINEMA 1 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431287&extension=ts&play_token=b1Zgs8fQtb
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ SHAMAROO CLASSIC CINEMA 2 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_cdf00129490db8d9.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18571" tvg-type="video",IN┃HINDI┃ SHAMAROO CLASSIC CINEMA 2 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431250&extension=ts&play_token=VsqNBMDlHu
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ SPORTS CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_aa5199a489e011e5.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18572" tvg-type="video",IN┃HINDI┃ SPORTS CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430799&extension=ts&play_token=GErh1E754t
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ SUPER HIT CINEMA 1 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_086868efa3dc2a53.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18573" tvg-type="video",IN┃HINDI┃ SUPER HIT CINEMA 1 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430667&extension=ts&play_token=WZ0YQ3hMoZ
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ THRILLER CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_744c2d91c687f372.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18574" tvg-type="video",IN┃HINDI┃ THRILLER CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430713&extension=ts&play_token=yvoj4l8FCP
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ ULTRA CLASSIC CINEMA MOVIES 1" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d12560a12de485d2.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18575" tvg-type="video",IN┃HINDI┃ ULTRA CLASSIC CINEMA MOVIES 1
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431244&extension=ts&play_token=gznlKd4fd1
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ ULTRA CLASSIC CINEMA MOVIES 2" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6946516a5d6f9407.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18576" tvg-type="video",IN┃HINDI┃ ULTRA CLASSIC CINEMA MOVIES 2
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431243&extension=ts&play_token=jmdwRwUKIT
+#EXTINF:-1 tvg-id="" tvg-name="IN┃HINDI┃ WAR CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_68481bfe28e57ac7.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18577" tvg-type="video",IN┃HINDI┃ WAR CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2430798&extension=ts&play_token=niBMZwZkC9
+#EXTINF:-1 tvg-id="" tvg-name="KANNADA┃ACTOR┃ LOKESH HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_624887b3c9dac4d3.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18578" tvg-type="video",KANNADA┃ACTOR┃ LOKESH HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432034&extension=ts&play_token=rlmiibmXk7
+#EXTINF:-1 tvg-id="" tvg-name="KANNADA┃ACTOR┃ RAJKUMAR HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d2f86e1bd65279e0.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18579" tvg-type="video",KANNADA┃ACTOR┃ RAJKUMAR HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432035&extension=ts&play_token=QP6mTYf1c5
+#EXTINF:-1 tvg-id="" tvg-name="KANNADA┃ACTOR┃ SHIVA RAJKUMAR HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8f674f8bc233a087.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18580" tvg-type="video",KANNADA┃ACTOR┃ SHIVA RAJKUMAR HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432032&extension=ts&play_token=duSn9C7QSy
+#EXTINF:-1 tvg-id="" tvg-name="KANNADA┃ACTOR┃ SUDEEPA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d4b463dd6e1338bc.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18581" tvg-type="video",KANNADA┃ACTOR┃ SUDEEPA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432033&extension=ts&play_token=ocsVCzYQl5
+#EXTINF:-1 tvg-id="" tvg-name="MALAYALAM ┃ MALAYALAM CINEMA 8 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_87ae784477eb27e2.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18582" tvg-type="video",MALAYALAM ┃ MALAYALAM CINEMA 8 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431897&extension=ts&play_token=nqeoZbjlUd
+#EXTINF:-1 tvg-id="" tvg-name="MALAYALAM ┃ MALAYALAM CINEMA 9 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0161455690b870f6.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18583" tvg-type="video",MALAYALAM ┃ MALAYALAM CINEMA 9 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431896&extension=ts&play_token=9Hxldx758y
+#EXTINF:-1 tvg-id="" tvg-name="MALAYALAM ┃ MALAYALAM CLASSIC CINEMA 2 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_35d49583540ede40.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18584" tvg-type="video",MALAYALAM ┃ MALAYALAM CLASSIC CINEMA 2 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431902&extension=ts&play_token=JUdas6oIHT
+#EXTINF:-1 tvg-id="" tvg-name="MALAYALAM ┃ MALAYALAM CLASSIC CINEMA 3 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_64093a6b91d4a6ae.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18585" tvg-type="video",MALAYALAM ┃ MALAYALAM CLASSIC CINEMA 3 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431901&extension=ts&play_token=7jJEIQXdsB
+#EXTINF:-1 tvg-id="" tvg-name="MALAYALAM ┃ MALAYALAM CLASSIC CINEMA 4 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_177ccc04f0579892.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18586" tvg-type="video",MALAYALAM ┃ MALAYALAM CLASSIC CINEMA 4 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431900&extension=ts&play_token=amD9XepSBe
+#EXTINF:-1 tvg-id="" tvg-name="MALAYALAM ┃ MALAYALAM CLASSIC CINEMA 5 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_eb4810657c8a5328.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18587" tvg-type="video",MALAYALAM ┃ MALAYALAM CLASSIC CINEMA 5 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431899&extension=ts&play_token=rShKmyhVux
+#EXTINF:-1 tvg-id="" tvg-name="MALAYALAM ┃ MALAYALAM CLASSIC CINEMA 6 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_898fc0b3cb500e2a.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18588" tvg-type="video",MALAYALAM ┃ MALAYALAM CLASSIC CINEMA 6 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431898&extension=ts&play_token=Xrht3ndNS5
+#EXTINF:-1 tvg-id="" tvg-name="MALAYALAM ┃ MALAYALM CLASSIC CINEMA 1 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1f5625dfb92656f0.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18589" tvg-type="video",MALAYALAM ┃ MALAYALM CLASSIC CINEMA 1 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431903&extension=ts&play_token=5JSTGzgmYa
+#EXTINF:-1 tvg-id="" tvg-name="MALAYALAM ┃ACTOR┃ ADOOR BHASI HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_652d17c89d676987.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18590" tvg-type="video",MALAYALAM ┃ACTOR┃ ADOOR BHASI HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431879&extension=ts&play_token=GCM984wcse
+#EXTINF:-1 tvg-id="" tvg-name="MALAYALAM ┃ACTOR┃ BIRJU MENON HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_00a40988deaada9d.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18591" tvg-type="video",MALAYALAM ┃ACTOR┃ BIRJU MENON HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431895&extension=ts&play_token=bC2twWeML7
+#EXTINF:-1 tvg-id="" tvg-name="MALAYALAM ┃ACTOR┃ DILEEP HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_fbc08e1482d815d7.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18592" tvg-type="video",MALAYALAM ┃ACTOR┃ DILEEP HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431894&extension=ts&play_token=6gbS1wcRuG
+#EXTINF:-1 tvg-id="" tvg-name="MALAYALAM ┃ACTOR┃ JAYAN HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c4967740bbf98fb8.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18593" tvg-type="video",MALAYALAM ┃ACTOR┃ JAYAN HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431878&extension=ts&play_token=fIzBuovVuv
+#EXTINF:-1 tvg-id="" tvg-name="MALAYALAM ┃ACTOR┃ JAYASURYA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d6a4692030667e36.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18594" tvg-type="video",MALAYALAM ┃ACTOR┃ JAYASURYA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431893&extension=ts&play_token=qcHU6BjIZ4
+#EXTINF:-1 tvg-id="" tvg-name="MALAYALAM ┃ACTOR┃ KALABHAVAN MANI HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_04d6cc1f24980c09.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18595" tvg-type="video",MALAYALAM ┃ACTOR┃ KALABHAVAN MANI HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431886&extension=ts&play_token=UW9NJEHz8P
+#EXTINF:-1 tvg-id="" tvg-name="MALAYALAM ┃ACTOR┃ MADHU HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c7a088eca82fd966.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18596" tvg-type="video",MALAYALAM ┃ACTOR┃ MADHU HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431891&extension=ts&play_token=JCZV1iKt46
+#EXTINF:-1 tvg-id="" tvg-name="MALAYALAM ┃ACTOR┃ MAMMOOTHY HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_feaaf483bfbee648.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18597" tvg-type="video",MALAYALAM ┃ACTOR┃ MAMMOOTHY HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431890&extension=ts&play_token=qNozCAcfw7
+#EXTINF:-1 tvg-id="" tvg-name="MALAYALAM ┃ACTOR┃ MOHANLAL HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c0f234d42df1ac1d.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18598" tvg-type="video",MALAYALAM ┃ACTOR┃ MOHANLAL HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431892&extension=ts&play_token=j8BqrgCvMT
+#EXTINF:-1 tvg-id="" tvg-name="MALAYALAM ┃ACTOR┃ MUKESH HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8f5d4c32acdc022f.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18599" tvg-type="video",MALAYALAM ┃ACTOR┃ MUKESH HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431889&extension=ts&play_token=46KCeO31AZ
+#EXTINF:-1 tvg-id="" tvg-name="MALAYALAM ┃ACTOR┃ MURALI HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1cf52e8d5a900266.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18600" tvg-type="video",MALAYALAM ┃ACTOR┃ MURALI HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431885&extension=ts&play_token=EpN7uqGao3
+#EXTINF:-1 tvg-id="" tvg-name="MALAYALAM ┃ACTOR┃ PREM NAZIR HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e665ce24e52688e6.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18601" tvg-type="video",MALAYALAM ┃ACTOR┃ PREM NAZIR HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431881&extension=ts&play_token=8zvlhfMsQo
+#EXTINF:-1 tvg-id="" tvg-name="MALAYALAM ┃ACTOR┃ SIDDIQUE HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_dd1c684c93271724.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18602" tvg-type="video",MALAYALAM ┃ACTOR┃ SIDDIQUE HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431888&extension=ts&play_token=v7ulhhtd7l
+#EXTINF:-1 tvg-id="" tvg-name="MALAYALAM ┃ACTOR┃ SURESH GOPI HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_71c803b6f5d49b02.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18603" tvg-type="video",MALAYALAM ┃ACTOR┃ SURESH GOPI HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431887&extension=ts&play_token=6wDfL8goT7
+#EXTINF:-1 tvg-id="" tvg-name="MALAYALAM ┃ACTOR┃ THILAKAN HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_9ec3e1da5042db5c.png" group-title="HINDI┃ INDIA PREMIUM" tvg-chno="18604" tvg-type="video",MALAYALAM ┃ACTOR┃ THILAKAN HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431880&extension=ts&play_token=pupExsasSo
+#EXTINF:-1 tvg-id="" tvg-name="PUNJABI┃ PUNJABI ACTION THRILLER CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_5a8e0425465b32c2.png" group-title="ASIA┃ PUNJABI PREMIUM" tvg-chno="19183" tvg-type="video",PUNJABI┃ PUNJABI ACTION THRILLER CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431996&extension=ts&play_token=X6EFg3acy9
+#EXTINF:-1 tvg-id="" tvg-name="PUNJABI┃ PUNJABI BOX OFFICE COLLECTION HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e40ed909a76ae319.png" group-title="ASIA┃ PUNJABI PREMIUM" tvg-chno="19184" tvg-type="video",PUNJABI┃ PUNJABI BOX OFFICE COLLECTION HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432001&extension=ts&play_token=wZEMhvVz3o
+#EXTINF:-1 tvg-id="" tvg-name="PUNJABI┃ PUNJABI CINEMA 1 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_5899ef1747234192.png" group-title="ASIA┃ PUNJABI PREMIUM" tvg-chno="19185" tvg-type="video",PUNJABI┃ PUNJABI CINEMA 1 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2432000&extension=ts&play_token=xG5tc7vQR3
+#EXTINF:-1 tvg-id="" tvg-name="PUNJABI┃ PUNJABI CINEMA LATEST HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_76875d9c81992a1b.png" group-title="ASIA┃ PUNJABI PREMIUM" tvg-chno="19186" tvg-type="video",PUNJABI┃ PUNJABI CINEMA LATEST HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431999&extension=ts&play_token=cTZWqsBSWk
+#EXTINF:-1 tvg-id="" tvg-name="PUNJABI┃ PUNJABI CLASSIC 1 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_5b86afc0653260ca.png" group-title="ASIA┃ PUNJABI PREMIUM" tvg-chno="19187" tvg-type="video",PUNJABI┃ PUNJABI CLASSIC 1 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431998&extension=ts&play_token=8kDBwcW5BB
+#EXTINF:-1 tvg-id="" tvg-name="PUNJABI┃ PUNJABI CLASSIC MOVIES HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_12abb95e033b9206.png" group-title="ASIA┃ PUNJABI PREMIUM" tvg-chno="19188" tvg-type="video",PUNJABI┃ PUNJABI CLASSIC MOVIES HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431997&extension=ts&play_token=KzzWwFEUMQ
+#EXTINF:-1 tvg-id="" tvg-name="PUNJABI┃ PUNJABI COMEDY 1 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_79f1db559b572cc9.png" group-title="ASIA┃ PUNJABI PREMIUM" tvg-chno="19189" tvg-type="video",PUNJABI┃ PUNJABI COMEDY 1 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431995&extension=ts&play_token=77r1zdeOtS
+#EXTINF:-1 tvg-id="" tvg-name="PUNJABI┃ PUNJABI CRIME HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6eaecff5fbd8dfa.png" group-title="ASIA┃ PUNJABI PREMIUM" tvg-chno="19190" tvg-type="video",PUNJABI┃ PUNJABI CRIME HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431994&extension=ts&play_token=zqSlEUsovc
+#EXTINF:-1 tvg-id="" tvg-name="PUNJABI┃ PUNJABI DRAMA ROMANCE CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_fab9810012602a52.png" group-title="ASIA┃ PUNJABI PREMIUM" tvg-chno="19191" tvg-type="video",PUNJABI┃ PUNJABI DRAMA ROMANCE CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431993&extension=ts&play_token=5WCJpBe4rk
+#EXTINF:-1 tvg-id="" tvg-name="PUNJABI┃ PUNJABI MIX HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_032da1301c82c8a9.png" group-title="ASIA┃ PUNJABI PREMIUM" tvg-chno="19192" tvg-type="video",PUNJABI┃ PUNJABI MIX HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431992&extension=ts&play_token=rJe54RExjW
+#EXTINF:-1 tvg-id="" tvg-name="PUNJABI┃ACTOR┃ AMMY VIRK HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_bb5ffce6873c07aa.png" group-title="ASIA┃ PUNJABI PREMIUM" tvg-chno="19193" tvg-type="video",PUNJABI┃ACTOR┃ AMMY VIRK HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431991&extension=ts&play_token=TLW5mHHA2m
+#EXTINF:-1 tvg-id="" tvg-name="PUNJABI┃ACTOR┃ AMRINDER GILL HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_54860818cce70e60.png" group-title="ASIA┃ PUNJABI PREMIUM" tvg-chno="19194" tvg-type="video",PUNJABI┃ACTOR┃ AMRINDER GILL HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431990&extension=ts&play_token=9G1diUeU2D
+#EXTINF:-1 tvg-id="" tvg-name="PUNJABI┃ACTOR┃ B N SHARMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_59dcb169789504c8.png" group-title="ASIA┃ PUNJABI PREMIUM" tvg-chno="19195" tvg-type="video",PUNJABI┃ACTOR┃ B N SHARMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431988&extension=ts&play_token=1ZJ7rjEzdN
+#EXTINF:-1 tvg-id="" tvg-name="PUNJABI┃ACTOR┃ BINNU DHILLON HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_cd0d8311b06b7f21.png" group-title="ASIA┃ PUNJABI PREMIUM" tvg-chno="19196" tvg-type="video",PUNJABI┃ACTOR┃ BINNU DHILLON HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431989&extension=ts&play_token=erH8rndbs3
+#EXTINF:-1 tvg-id="" tvg-name="PUNJABI┃ACTOR┃ DILJIT DOSANJH HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_72a83d16b28c7b31.png" group-title="ASIA┃ PUNJABI PREMIUM" tvg-chno="19197" tvg-type="video",PUNJABI┃ACTOR┃ DILJIT DOSANJH HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431987&extension=ts&play_token=MGJVTWBU4i
+#EXTINF:-1 tvg-id="" tvg-name="PUNJABI┃ACTOR┃ GIPPY GREWAL HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_343dc508ce748cef.png" group-title="ASIA┃ PUNJABI PREMIUM" tvg-chno="19198" tvg-type="video",PUNJABI┃ACTOR┃ GIPPY GREWAL HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431986&extension=ts&play_token=ERyHRqE0O0
+#EXTINF:-1 tvg-id="" tvg-name="PUNJABI┃ACTOR┃ GUGU GILL HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_259ca6883ad0e62d.png" group-title="ASIA┃ PUNJABI PREMIUM" tvg-chno="19199" tvg-type="video",PUNJABI┃ACTOR┃ GUGU GILL HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431985&extension=ts&play_token=2SOuq5r8AD
+#EXTINF:-1 tvg-id="" tvg-name="PUNJABI┃ACTOR┃ GURPREET GHUGGI HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e67df4dc0fd16358.png" group-title="ASIA┃ PUNJABI PREMIUM" tvg-chno="19200" tvg-type="video",PUNJABI┃ACTOR┃ GURPREET GHUGGI HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431984&extension=ts&play_token=kHrJvwR08v
+#EXTINF:-1 tvg-id="" tvg-name="PUNJABI┃ACTOR┃ HOBBY DHALIWAL HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c86bcf11f37de8f6.png" group-title="ASIA┃ PUNJABI PREMIUM" tvg-chno="19201" tvg-type="video",PUNJABI┃ACTOR┃ HOBBY DHALIWAL HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431982&extension=ts&play_token=ivAJINDdab
+#EXTINF:-1 tvg-id="" tvg-name="PUNJABI┃ACTOR┃ JIMMY SHERGILL MOVIES HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8e99317d5fa44817.png" group-title="ASIA┃ PUNJABI PREMIUM" tvg-chno="19202" tvg-type="video",PUNJABI┃ACTOR┃ JIMMY SHERGILL MOVIES HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431983&extension=ts&play_token=yzRiA5Z5we
+
+
+
+
+
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃ PAKISTANI LATEST HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3001cee63fb6b186.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18914" tvg-type="video",PAKISTANI┃ PAKISTANI LATEST HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431677&extension=ts&play_token=qlEq8U6Yjv
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃ PUNJABI CLASSIC CINEMA 1 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e92ca81385bf8397.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18915" tvg-type="video",PAKISTANI┃ PUNJABI CLASSIC CINEMA 1 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431679&extension=ts&play_token=bgf68AUmGg
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃ SHAHID MOVIES HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0587e280110c3e96.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18916" tvg-type="video",PAKISTANI┃ SHAHID MOVIES HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431675&extension=ts&play_token=9TKU2C1W9f
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃ SINDHI CINEMA 1 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_fe00465addff2e87.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18917" tvg-type="video",PAKISTANI┃ SINDHI CINEMA 1 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431680&extension=ts&play_token=P2EkTiE0UM
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃ SUDHIR MOVIES HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3261070ba6f9af42.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18918" tvg-type="video",PAKISTANI┃ SUDHIR MOVIES HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431676&extension=ts&play_token=GsgDk5oBcg
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃ URDU CINEMA 1 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_510a5df25f8892d3.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18919" tvg-type="video",PAKISTANI┃ URDU CINEMA 1 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2431678&extension=ts&play_token=JGne9XHz1G
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃ URDU CINEMA 2000s HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a543379e31c0a33a.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18920" tvg-type="video",PAKISTANI┃ URDU CINEMA 2000s HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434242&extension=ts&play_token=wK4nHTNd0V
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃ URDU CLASSIC CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_730ee5b829b61eb3.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18921" tvg-type="video",PAKISTANI┃ URDU CLASSIC CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434241&extension=ts&play_token=En7lUuzQVS
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃ URDU NEW CINEMA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_aa4570ed0cd846b1.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18922" tvg-type="video",PAKISTANI┃ URDU NEW CINEMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434243&extension=ts&play_token=0P5Z3PB1ns
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ AAP KI IZZAT HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_cafb10a600248772.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18923" tvg-type="video",PAKISTANI┃SERIES┃ AAP KI IZZAT HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434297&extension=ts&play_token=ra8KAoysyI
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ ADHOORI ADHOORI MOHABBAT HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_7c93415cacbd74c0.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18924" tvg-type="video",PAKISTANI┃SERIES┃ ADHOORI ADHOORI MOHABBAT HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434337&extension=ts&play_token=iwBjm9wx2q
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ AFSHAN BINT E RAHEEL HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_378c34a4a6bb6511.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18925" tvg-type="video",PAKISTANI┃SERIES┃ AFSHAN BINT E RAHEEL HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434257&extension=ts&play_token=tRgyS7QrYr
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ AI CHALAKIAN WITH SAJJAD JANI HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_105a4bee8147ae54.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18926" tvg-type="video",PAKISTANI┃SERIES┃ AI CHALAKIAN WITH SAJJAD JANI HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434281&extension=ts&play_token=dorom4F6uw
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ AIK MOHABBAT AUR HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3aaf8f56a2ee873e.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18927" tvg-type="video",PAKISTANI┃SERIES┃ AIK MOHABBAT AUR HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434314&extension=ts&play_token=9OeGMJPclu
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ AIN SE ISHQ HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f0bdfd143b5fd85f.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18928" tvg-type="video",PAKISTANI┃SERIES┃ AIN SE ISHQ HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434351&extension=ts&play_token=wu34qqzRTh
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ ALAJA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_46215661b48e77fd.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18929" tvg-type="video",PAKISTANI┃SERIES┃ ALAJA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434292&extension=ts&play_token=KoMQwY9Ari
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ AY DUSHMAN-E-JAAN HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_5d91fa77e42f7da0.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18930" tvg-type="video",PAKISTANI┃SERIES┃ AY DUSHMAN-E-JAAN HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434342&extension=ts&play_token=SGpGtEzHbR
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ AYE DIL AAZMA NAHIN HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ec53b402cdf676cc.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18931" tvg-type="video",PAKISTANI┃SERIES┃ AYE DIL AAZMA NAHIN HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434344&extension=ts&play_token=8kUXgwyGFf
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ BANO HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_fcf14027d1f3e50a.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18932" tvg-type="video",PAKISTANI┃SERIES┃ BANO HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434249&extension=ts&play_token=NRPiLK37WJ
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ BAS TERA SAATH HO HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_620e68d1dd77bc69.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18933" tvg-type="video",PAKISTANI┃SERIES┃ BAS TERA SAATH HO HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434329&extension=ts&play_token=AY9YGyzztW
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ BETI KA GHAR KONSA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b921afbef3525a61.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18934" tvg-type="video",PAKISTANI┃SERIES┃ BETI KA GHAR KONSA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434298&extension=ts&play_token=n9n8M1tDkp
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ BHANWAR HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_35c1f0def72b8edb.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18935" tvg-type="video",PAKISTANI┃SERIES┃ BHANWAR HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434319&extension=ts&play_token=h0QtWYBBQ5
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ BHOLI SI MOHABBAT HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2cd855384eb2d1ea.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18936" tvg-type="video",PAKISTANI┃SERIES┃ BHOLI SI MOHABBAT HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434301&extension=ts&play_token=KvYfqtvHnr
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ BOMBAY TAILORS HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6dc31dea65f08471.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18937" tvg-type="video",PAKISTANI┃SERIES┃ BOMBAY TAILORS HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434300&extension=ts&play_token=EdNGyNF78Q
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ BREAKUP KAY BAAD HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ce8e83e3d29e2854.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18938" tvg-type="video",PAKISTANI┃SERIES┃ BREAKUP KAY BAAD HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434247&extension=ts&play_token=IGSVl2GeYm
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ BULBULAY HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3a502e9c05b429f2.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18939" tvg-type="video",PAKISTANI┃SERIES┃ BULBULAY HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434363&extension=ts&play_token=qOkpwgT7xf
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ BUZZ HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_26a2aa676b3fa46c.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18940" tvg-type="video",PAKISTANI┃SERIES┃ BUZZ HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434355&extension=ts&play_token=r44IBgBD2Z
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ CHOTAY MIAN BADAY USTAAD HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_108e02a3e4fe87cf.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18941" tvg-type="video",PAKISTANI┃SERIES┃ CHOTAY MIAN BADAY USTAAD HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434328&extension=ts&play_token=TvqIvDqXrw
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ CIRCLE HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_143df599789d2244.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18942" tvg-type="video",PAKISTANI┃SERIES┃ CIRCLE HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434261&extension=ts&play_token=S3K5C7CJSr
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ DAR E NIJAAT HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_18207652f01047fd.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18943" tvg-type="video",PAKISTANI┃SERIES┃ DAR E NIJAAT HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434289&extension=ts&play_token=8e6FeBd2TD
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ DASTOOR HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_fe30fefd129a4bd2.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18944" tvg-type="video",PAKISTANI┃SERIES┃ DASTOOR HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434283&extension=ts&play_token=ppmW5HJTQd
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ DEEWAR HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_77b577a2a67368ac.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18945" tvg-type="video",PAKISTANI┃SERIES┃ DEEWAR HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434310&extension=ts&play_token=WvMq6e69IP
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ DHOKA COMPANY HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d682722350b82ac3.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18946" tvg-type="video",PAKISTANI┃SERIES┃ DHOKA COMPANY HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434309&extension=ts&play_token=IU6iQZEBXO
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ DIL KE ANSOO HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_acd50c4326da975d.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18947" tvg-type="video",PAKISTANI┃SERIES┃ DIL KE ANSOO HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434306&extension=ts&play_token=bhK5hvARLx
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ DO DIL DO RAHAIN HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1fb572f11b4bca47.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18948" tvg-type="video",PAKISTANI┃SERIES┃ DO DIL DO RAHAIN HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434288&extension=ts&play_token=LqY3geEbX7
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ DOCTOR BAHU HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_fb2f11297a3b5a26.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18949" tvg-type="video",PAKISTANI┃SERIES┃ DOCTOR BAHU HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434346&extension=ts&play_token=CmvKWn28cs
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ DOUBLE STOREY HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0f22c4fdd8c84ce8.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18950" tvg-type="video",PAKISTANI┃SERIES┃ DOUBLE STOREY HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434259&extension=ts&play_token=s3vBut6ul8
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ EK ALBELI HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_84ed27c509db8b98.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18951" tvg-type="video",PAKISTANI┃SERIES┃ EK ALBELI HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434352&extension=ts&play_token=QNLhsBrgxt
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ FITOOR E ISHQ HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_5de1dcbcf00dfd77.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18952" tvg-type="video",PAKISTANI┃SERIES┃ FITOOR E ISHQ HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434263&extension=ts&play_token=8fiTNo5cGa
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ GHUNDI RAAJ HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6edc563e96380469.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18953" tvg-type="video",PAKISTANI┃SERIES┃ GHUNDI RAAJ HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434304&extension=ts&play_token=BuituNVRbf
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ GOLDEN BOY HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_354fb2be3e995a87.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18954" tvg-type="video",PAKISTANI┃SERIES┃ GOLDEN BOY HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434356&extension=ts&play_token=5SVIAXhTs6
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ GOOD MORNING PAKISTAN HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f8c4467cd8f4ab1f.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18955" tvg-type="video",PAKISTANI┃SERIES┃ GOOD MORNING PAKISTAN HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434362&extension=ts&play_token=86QYMfOFvs
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ GULBAHAR HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c2a97a63a59f7631.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18956" tvg-type="video",PAKISTANI┃SERIES┃ GULBAHAR HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434275&extension=ts&play_token=5x4snPAqw2
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ HADD HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4088297bf09e51e6.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18957" tvg-type="video",PAKISTANI┃SERIES┃ HADD HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434348&extension=ts&play_token=9oEPr0xvpS
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ HAMARI FAMILY HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a57417a627db6085.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18958" tvg-type="video",PAKISTANI┃SERIES┃ HAMARI FAMILY HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434339&extension=ts&play_token=1RYKH86gKI
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ HASNA MANA HAI HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_9729226e69659e21.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18959" tvg-type="video",PAKISTANI┃SERIES┃ HASNA MANA HAI HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434358&extension=ts&play_token=78wcfSJcSC
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ HEY FAM HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_42be5d5cd83cf37b.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18960" tvg-type="video",PAKISTANI┃SERIES┃ HEY FAM HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434278&extension=ts&play_token=Oaygbfh9vP
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ HOSLA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_eefe5b775514c85d.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18961" tvg-type="video",PAKISTANI┃SERIES┃ HOSLA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434324&extension=ts&play_token=s32OmlMyEX
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ HUM BHI JI LAIN HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0ee50e37f2f0fe8b.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18962" tvg-type="video",PAKISTANI┃SERIES┃ HUM BHI JI LAIN HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434265&extension=ts&play_token=jz78c2aZo9
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ HUM KE THEHRE AJNABI HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_bcd5ac051b203525.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18963" tvg-type="video",PAKISTANI┃SERIES┃ HUM KE THEHRE AJNABI HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434248&extension=ts&play_token=jlXC7c3Let
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ HUMRAHI HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0b7c8512acaed595.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18964" tvg-type="video",PAKISTANI┃SERIES┃ HUMRAHI HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434347&extension=ts&play_token=RQ69sWz0F3
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ HURMAT HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_fda8d8563e074e8a.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18965" tvg-type="video",PAKISTANI┃SERIES┃ HURMAT HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434252&extension=ts&play_token=fJ2an2ZVGb
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ INTEKHAB HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_fbf1242e9d0acacd.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18966" tvg-type="video",PAKISTANI┃SERIES┃ INTEKHAB HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434312&extension=ts&play_token=CvpmQTjKwY
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ IZZAT HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_edcc388f94a1589c.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18967" tvg-type="video",PAKISTANI┃SERIES┃ IZZAT HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434279&extension=ts&play_token=iwoIzrdc3O
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ JAAN SAY BHI ZIYADA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_702066e13119995d.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18968" tvg-type="video",PAKISTANI┃SERIES┃ JAAN SAY BHI ZIYADA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434268&extension=ts&play_token=8oPjbV6if5
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ JANASHEEN HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2a7c69a39148c5c1.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18969" tvg-type="video",PAKISTANI┃SERIES┃ JANASHEEN HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434317&extension=ts&play_token=zK1hxX9qTL
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ JEETO PAKISTAN HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_abac30e0096d3c8c.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18970" tvg-type="video",PAKISTANI┃SERIES┃ JEETO PAKISTAN HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434361&extension=ts&play_token=sop9mQw6dO
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ JUNOON HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6df64fc9fe9f80f8.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18971" tvg-type="video",PAKISTANI┃SERIES┃ JUNOON HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434251&extension=ts&play_token=aGzzkbx26O
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ KAISA YEH ISHQ HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6b656aeb3c0e83b4.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18972" tvg-type="video",PAKISTANI┃SERIES┃ KAISA YEH ISHQ HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434286&extension=ts&play_token=PMSuLq73u7
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ KHAFA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c3ba175fcda1dc1e.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18973" tvg-type="video",PAKISTANI┃SERIES┃ KHAFA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434287&extension=ts&play_token=N5WbijYW7M
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ KHUDA GAWAH HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d92289346f1e46e6.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18974" tvg-type="video",PAKISTANI┃SERIES┃ KHUDA GAWAH HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434327&extension=ts&play_token=VDz0UWG4W5
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ KHUSHI HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_9dd4f562fcbf0d6c.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18975" tvg-type="video",PAKISTANI┃SERIES┃ KHUSHI HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434274&extension=ts&play_token=HiI9MgBU2u
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ KHUWAB THA MERA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_db3fef512aa8214c.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18976" tvg-type="video",PAKISTANI┃SERIES┃ KHUWAB THA MERA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434303&extension=ts&play_token=DKEuUxvjTv
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ KUZEY GUNEY HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a44dd9cbeffd857f.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18977" tvg-type="video",PAKISTANI┃SERIES┃ KUZEY GUNEY HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434307&extension=ts&play_token=eoUL4AoGPG
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ LAAJ HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_09d77d5c8df31b2b.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18978" tvg-type="video",PAKISTANI┃SERIES┃ LAAJ HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434323&extension=ts&play_token=Orxtypzp3h
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ LAGAN LAGI HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_43a778695aa4f41c.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18979" tvg-type="video",PAKISTANI┃SERIES┃ LAGAN LAGI HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434246&extension=ts&play_token=57ndhUjwuz
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ LEADER HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1f0595e7aa5fa957.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18980" tvg-type="video",PAKISTANI┃SERIES┃ LEADER HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434345&extension=ts&play_token=z0iOdwHhea
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ MADAAR HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_5f9b98336c5d743f.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18981" tvg-type="video",PAKISTANI┃SERIES┃ MADAAR HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434267&extension=ts&play_token=LkGSL6422X
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ MAHNOOR HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_dfd15747d029dbe4.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18982" tvg-type="video",PAKISTANI┃SERIES┃ MAHNOOR HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434333&extension=ts&play_token=vSdij6Hfsy
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ MAIN TERA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_13c798f548dcac32.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18983" tvg-type="video",PAKISTANI┃SERIES┃ MAIN TERA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434293&extension=ts&play_token=y2LL3eRG8n
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ MAMLA GARBAR HAI HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_98119a25e18931e3.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18984" tvg-type="video",PAKISTANI┃SERIES┃ MAMLA GARBAR HAI HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434290&extension=ts&play_token=epYkCSLVlZ
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ MANHOOS HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_98db8cc819664d09.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18985" tvg-type="video",PAKISTANI┃SERIES┃ MANHOOS HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434359&extension=ts&play_token=hh112gzQ6D
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ MARG E WAFA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_745e2d0ae6ab3c64.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18986" tvg-type="video",PAKISTANI┃SERIES┃ MARG E WAFA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434311&extension=ts&play_token=S4rrHa3NIJ
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ MASEEHA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f6e3f35aead1535a.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18987" tvg-type="video",PAKISTANI┃SERIES┃ MASEEHA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434280&extension=ts&play_token=KOrjkpyF5S
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ MAZAQ RAAT HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_700e00b4db5d72d7.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18988" tvg-type="video",PAKISTANI┃SERIES┃ MAZAQ RAAT HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434357&extension=ts&play_token=ABVCZVGoPW
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ MERA GHAR HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2a1be075c22aa7ec.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18989" tvg-type="video",PAKISTANI┃SERIES┃ MERA GHAR HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434244&extension=ts&play_token=swZrzGabqT
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ MERE PASS RAHO TUM HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_411696e2c5707ca9.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18990" tvg-type="video",PAKISTANI┃SERIES┃ MERE PASS RAHO TUM HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434340&extension=ts&play_token=Co5Smtxixx
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ MILKIYAT HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_dc39ab34a5d3a2ce.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18991" tvg-type="video",PAKISTANI┃SERIES┃ MILKIYAT HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434326&extension=ts&play_token=LAPlW36skX
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ MIRZA KI HEER HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_edb69cee9f856ca5.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18992" tvg-type="video",PAKISTANI┃SERIES┃ MIRZA KI HEER HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434336&extension=ts&play_token=cyStByzhJo
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ MISSING DARLING HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c725f1d76bdd1af7.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18993" tvg-type="video",PAKISTANI┃SERIES┃ MISSING DARLING HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434338&extension=ts&play_token=SSU6HakqvW
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ MITTI DE BAWAY HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_55335cbbf17b8882.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18994" tvg-type="video",PAKISTANI┃SERIES┃ MITTI DE BAWAY HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434266&extension=ts&play_token=GxOb7eUc4n
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ MOHABBAT AB NAHI HOGI HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_558d5dde6cb8f87f.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18995" tvg-type="video",PAKISTANI┃SERIES┃ MOHABBAT AB NAHI HOGI HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434260&extension=ts&play_token=RdaamSU2fb
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ MOHABBAT HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_7535a351d297f12e.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18996" tvg-type="video",PAKISTANI┃SERIES┃ MOHABBAT HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434253&extension=ts&play_token=7v2eMd6R2l
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ MOHABBAT MUKHTASIR HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_65e2d78bee5a0ea4.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18997" tvg-type="video",PAKISTANI┃SERIES┃ MOHABBAT MUKHTASIR HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434255&extension=ts&play_token=OZvohSnf48
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ MOHABBAT YA VIRASAT HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a7e4ff7231f36726.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18998" tvg-type="video",PAKISTANI┃SERIES┃ MOHABBAT YA VIRASAT HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434272&extension=ts&play_token=6HKAyqOsOI
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ MUHABBAT AUR BESAKHI HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_79ee464ef48b1ab5.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="18999" tvg-type="video",PAKISTANI┃SERIES┃ MUHABBAT AUR BESAKHI HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434318&extension=ts&play_token=62zLUEWhKO
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ MUHABBAT IK SAZA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_9580a42a99bdd8fb.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="19000" tvg-type="video",PAKISTANI┃SERIES┃ MUHABBAT IK SAZA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434325&extension=ts&play_token=zmJZbKIZWc
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ MUHAFIZ HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_379308fdaf4bfabd.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="19001" tvg-type="video",PAKISTANI┃SERIES┃ MUHAFIZ HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434305&extension=ts&play_token=SYkc4UiXyk
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ NADO HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0fb4e02d2018beab.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="19002" tvg-type="video",PAKISTANI┃SERIES┃ NADO HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434294&extension=ts&play_token=oEywVOeX51
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ NARAZ HAI ZINDAGI HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ad8ed4bc40c856de.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="19003" tvg-type="video",PAKISTANI┃SERIES┃ NARAZ HAI ZINDAGI HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434291&extension=ts&play_token=Uf4hgRyPV6
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ NASHTAR HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af1a1760b5b0f645.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="19004" tvg-type="video",PAKISTANI┃SERIES┃ NASHTAR HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434285&extension=ts&play_token=cWVXPNkYBt
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ NIZAAM HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_734e15897997c485.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="19005" tvg-type="video",PAKISTANI┃SERIES┃ NIZAAM HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434258&extension=ts&play_token=F2JkirNiCy
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ PAKISTAN GOT TALENT HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_25952791ba7dd95d.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="19006" tvg-type="video",PAKISTANI┃SERIES┃ PAKISTAN GOT TALENT HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434296&extension=ts&play_token=xCyyG7hxjW
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ PEHLI BARISH HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_5cbdbbc8332a18cd.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="19007" tvg-type="video",PAKISTANI┃SERIES┃ PEHLI BARISH HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434354&extension=ts&play_token=8qacUlC92o
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ QAUL QARAR HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3479199af8e41ec7.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="19008" tvg-type="video",PAKISTANI┃SERIES┃ QAUL QARAR HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434245&extension=ts&play_token=kBBewPFmtQ
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ RAHGUZAR HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_87eff0c3597b9a92.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="19009" tvg-type="video",PAKISTANI┃SERIES┃ RAHGUZAR HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434353&extension=ts&play_token=wF3WV8NWpu
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ RAJA LONDON KA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d3f221047d6d7de9.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="19010" tvg-type="video",PAKISTANI┃SERIES┃ RAJA LONDON KA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434320&extension=ts&play_token=q6Y6UXYlz9
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ RANJISH HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f97509e60392c956.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="19011" tvg-type="video",PAKISTANI┃SERIES┃ RANJISH HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434277&extension=ts&play_token=7w2RnHjGys
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ RAP ICON PAKISTAN HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_dc51dd67e4e0220b.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="19012" tvg-type="video",PAKISTANI┃SERIES┃ RAP ICON PAKISTAN HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434315&extension=ts&play_token=vNHPlv50dc
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ RAQAAS HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f9c3bd6211186dc2.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="19013" tvg-type="video",PAKISTANI┃SERIES┃ RAQAAS HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434250&extension=ts&play_token=g1GSiZs9Vh
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ REHMAT HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a25ac746c432a80d.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="19014" tvg-type="video",PAKISTANI┃SERIES┃ REHMAT HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434343&extension=ts&play_token=JTGKm0Xre3
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ RUTBA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_5f701d59ba5b4b94.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="19015" tvg-type="video",PAKISTANI┃SERIES┃ RUTBA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434254&extension=ts&play_token=OlJSFGHOfa
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ SAMBHAL JAA AYE DIL HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f87c0e9c9c7f7259.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="19016" tvg-type="video",PAKISTANI┃SERIES┃ SAMBHAL JAA AYE DIL HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434269&extension=ts&play_token=rHCBtnvZc4
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ SHAANDAAR HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0dd6a3ed7ea797e9.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="19017" tvg-type="video",PAKISTANI┃SERIES┃ SHAANDAAR HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434302&extension=ts&play_token=LlzGC0P5uf
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ SHAIDAI HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3c4546f145af5c9d.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="19018" tvg-type="video",PAKISTANI┃SERIES┃ SHAIDAI HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434332&extension=ts&play_token=cFMCR4Vu67
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ SILLA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_5ec6fa1557e56482.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="19019" tvg-type="video",PAKISTANI┃SERIES┃ SILLA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434295&extension=ts&play_token=uZqeRv6ddq
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ SIRF SHABANA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a1ac4775654658fe.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="19020" tvg-type="video",PAKISTANI┃SERIES┃ SIRF SHABANA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434350&extension=ts&play_token=QRS9OrONVz
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ SONAY KI CHIRIYA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ebbddcc0b5ebb674.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="19021" tvg-type="video",PAKISTANI┃SERIES┃ SONAY KI CHIRIYA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434316&extension=ts&play_token=sEbpd47t8I
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ TAMASHA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_bbe4cf50ef7f32ce.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="19022" tvg-type="video",PAKISTANI┃SERIES┃ TAMASHA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434360&extension=ts&play_token=Llx4ffAomM
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ TAPISH HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b1d578b6c438a1c9.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="19023" tvg-type="video",PAKISTANI┃SERIES┃ TAPISH HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434322&extension=ts&play_token=UfWVQ1iP53
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ TARK E TAMANNA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1aac29d50b850a70.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="19024" tvg-type="video",PAKISTANI┃SERIES┃ TARK E TAMANNA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434273&extension=ts&play_token=Jo6B94mTBZ
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ TOOTA HUWA DIL HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_140a70f9e18a6e2b.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="19025" tvg-type="video",PAKISTANI┃SERIES┃ TOOTA HUWA DIL HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434308&extension=ts&play_token=MXcwSrDArN
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ UMER HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_24b68b350e95830a.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="19026" tvg-type="video",PAKISTANI┃SERIES┃ UMER HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434364&extension=ts&play_token=e3o8oj5NYv
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ UNDEKHA ISHQ HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1250eefbe0364d74.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="19027" tvg-type="video",PAKISTANI┃SERIES┃ UNDEKHA ISHQ HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434264&extension=ts&play_token=2Ogndwa5cm
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ UPAR NEECHE LOVE STORY HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_235845b58eb5b2ee.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="19028" tvg-type="video",PAKISTANI┃SERIES┃ UPAR NEECHE LOVE STORY HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434334&extension=ts&play_token=wZJFdouf4A
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ USWAH HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0d55d23320c71ad5.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="19029" tvg-type="video",PAKISTANI┃SERIES┃ USWAH HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434276&extension=ts&play_token=JzqTgZbnPq
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ WINTER LOVE HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1a121e60cb741620.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="19030" tvg-type="video",PAKISTANI┃SERIES┃ WINTER LOVE HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434335&extension=ts&play_token=MvUGmjkScy
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ YAARIYAN HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2e0b7424d117b939.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="19031" tvg-type="video",PAKISTANI┃SERIES┃ YAARIYAN HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434271&extension=ts&play_token=sjcHs1kpXt
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ YEH DIL HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8bdfc14db096e603.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="19032" tvg-type="video",PAKISTANI┃SERIES┃ YEH DIL HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434341&extension=ts&play_token=HTPaVLqxIg
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ ZABT HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_64c634cc164a8145.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="19033" tvg-type="video",PAKISTANI┃SERIES┃ ZABT HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434321&extension=ts&play_token=uSIRRR8qdo
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ ZANJEERAIN HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a9c1d7efb96e595e.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="19034" tvg-type="video",PAKISTANI┃SERIES┃ ZANJEERAIN HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434330&extension=ts&play_token=YLeYEbhyip
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ ZEHAR E MOHABBAT HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_9479f7f17db29962.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="19035" tvg-type="video",PAKISTANI┃SERIES┃ ZEHAR E MOHABBAT HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434282&extension=ts&play_token=qVmBLAPcRK
+#EXTINF:-1 tvg-id="" tvg-name="PAKISTANI┃SERIES┃ ZINDAGI ZARA ZARA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_23d12176dbc1fa34.png" group-title="PK┃ PAKISTAN PREMIUM" tvg-chno="19036" tvg-type="video",PAKISTANI┃SERIES┃ ZINDAGI ZARA ZARA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:32:C3:F0&stream=2434262&extension=ts&play_token=T7ZmCbc3IQ
